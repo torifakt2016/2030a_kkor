@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Történelem tesztmotor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Terv: lapis-kék tinta halvány hideg lapon, aranylevél kiemelés; modulkártyák "iniciálé" négyzettel; mobil-első, egy oszlop, tanári nézet szélesebb. */
+:root{
+  --paper:#f1f3f9; --card:#ffffff; --ink:#141a3a; --muted:#566086; --line:#d5daea;
+  --lapis:#2641a0; --lapis-ink:#ffffff; --lapis-soft:#e4e9fa;
+  --gold:#8a6410; --gold-leaf:#d9aa3a; --gold-soft:#faf0d4;
+  --good:#1d7757; --good-soft:#dff2ea; --bad:#b0282b; --bad-soft:#fae3e1; --warn:#946000; --warn-soft:#fbefd0;
+  --font-display:"Alegreya",Georgia,"Times New Roman",serif;
+  --font-body:"Alegreya Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --radius:12px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#0e1126; --card:#171b38; --ink:#e8eaf8; --muted:#a2abd0; --line:#2b3260;
+    --lapis:#8ea6ff; --lapis-ink:#0e1126; --lapis-soft:#1f2650;
+    --gold:#e6bd5a; --gold-leaf:#e6bd5a; --gold-soft:#2f2813;
+    --good:#5fcf9e; --good-soft:#12342a; --bad:#ff8f89; --bad-soft:#3d1c1d; --warn:#f2bb55; --warn-soft:#332809;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#0e1126; --card:#171b38; --ink:#e8eaf8; --muted:#a2abd0; --line:#2b3260;
+  --lapis:#8ea6ff; --lapis-ink:#0e1126; --lapis-soft:#1f2650;
+  --gold:#e6bd5a; --gold-leaf:#e6bd5a; --gold-soft:#2f2813;
+  --good:#5fcf9e; --good-soft:#12342a; --bad:#ff8f89; --bad-soft:#3d1c1d; --warn:#f2bb55; --warn-soft:#332809;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.45;min-height:100%}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--lapis);outline-offset:2px;border-radius:6px}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+.wrap.wide{max-width:1180px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+
+<style>
+/* Második réteg: kézirat-hangulat. Modulonként saját színezet (--acc), "iniciálé" és útvonal-nézet. */
+:root{
+  --lapis-deep:#17286b; --acc1:#2641a0; --acc2:#16727f; --acc3:#7a3f97; --acc4:#b0282b; --acc5:#a06c12;
+  --shadow:0 1px 2px rgba(20,26,58,.08),0 6px 18px rgba(20,26,58,.07);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--lapis-deep:#0b1340;--acc1:#8ea6ff;--acc2:#58cbd8;--acc3:#c996e6;--acc4:#ff8f89;--acc5:#e6bd5a;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 22px rgba(0,0,0,.3)}}
+:root[data-theme="dark"]{--lapis-deep:#0b1340;--acc1:#8ea6ff;--acc2:#58cbd8;--acc3:#c996e6;--acc4:#ff8f89;--acc5:#e6bd5a;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 22px rgba(0,0,0,.3)}
+.acc1{--acc:var(--acc1)}.acc2{--acc:var(--acc2)}.acc3{--acc:var(--acc3)}.acc4{--acc:var(--acc4)}.acc5{--acc:var(--acc5)}
+body{background-image:radial-gradient(circle at 12% -10%,color-mix(in srgb,var(--lapis) 10%,transparent),transparent 45%),radial-gradient(circle at 100% 8%,color-mix(in srgb,var(--gold-leaf) 12%,transparent),transparent 40%);background-attachment:fixed}
+.ic{display:inline-grid;place-items:center;line-height:0}
+.ic svg{display:block}
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:18px;padding:22px 20px 44px;color:#fff;background:linear-gradient(135deg,var(--lapis-deep),#2d4bb8 70%);box-shadow:var(--shadow);display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.hero::before{content:"";position:absolute;inset:0;opacity:.16;background-image:linear-gradient(45deg,#fff 25%,transparent 25%,transparent 75%,#fff 75%),linear-gradient(45deg,#fff 25%,transparent 25%,transparent 75%,#fff 75%);background-size:22px 22px;background-position:0 0,11px 11px;mask-image:linear-gradient(120deg,transparent 35%,#000);-webkit-mask-image:linear-gradient(120deg,transparent 35%,#000)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--gold-leaf),#f3d98b,var(--gold-leaf))}
+.hero>*{position:relative}
+.hero{flex-wrap:nowrap}.hero .seal{flex:none;width:90px;height:90px}.hero .seal b{font-size:1rem}.hero .seal small{font-size:.6rem}
+.hero h1{font-size:2.15rem;font-weight:800;color:#fff;letter-spacing:.2px}
+.hero .eyebrow{font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#f3d98b}
+.hero .lead{margin:6px 0 0;color:#dfe5ff;max-width:34ch}
+.seal{display:grid;place-items:center;text-align:center;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f7e2a0,var(--gold-leaf) 60%,#b88a1e);color:#3a2a00;box-shadow:0 0 0 3px rgba(255,255,255,.25),0 0 0 6px rgba(217,170,58,.45),0 8px 18px rgba(0,0,0,.25);transform:rotate(-6deg)}
+.seal b{font-family:var(--font-display);font-size:1.12rem;line-height:1.05;font-weight:800;display:block}
+.seal small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.tiles.lift{margin-top:-26px;padding:0 10px;position:relative}
+.tile{box-shadow:var(--shadow)}
+/* útvonal */
+.road{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;position:relative}
+.road::before{content:"";position:absolute;left:27px;top:20px;bottom:20px;width:3px;border-radius:3px;background:repeating-linear-gradient(to bottom,var(--line) 0 8px,transparent 8px 14px)}
+.stop{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:start;position:relative}
+.node{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--paper);border:4px solid var(--paper);box-shadow:0 0 0 2px var(--acc)}
+.stop.done .node{background:var(--good);box-shadow:0 0 0 2px var(--good);color:#fff}
+.mcard{display:flex;flex-direction:column;gap:3px;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:var(--radius);padding:12px 14px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+.mcard:hover{transform:translateY(-2px);border-color:var(--acc)}
+.mcard .num{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.mcard .tag{font-family:var(--font-display);font-style:italic;color:var(--gold);font-size:1.02rem}
+.mcard h3{font-size:1.35rem}
+.mcard .sub{color:var(--muted);font-size:.95rem}
+.mcard .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
+.mcard .go{font-weight:800;color:var(--acc)}
+/* bejelentkezés */
+.gate{max-width:460px;margin:8px auto 0}
+.gate .hero{padding-bottom:30px;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.gate .hero .lead{margin-inline:auto}
+.initial{width:84px;height:84px;border-radius:14px;display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:3.4rem;color:var(--lapis-deep);background:linear-gradient(145deg,#f7e2a0,var(--gold-leaf));border:3px double #8a6410;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:4px}
+.chips span{font-size:.82rem;font-weight:700;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff}
+.gate .card{margin-top:-18px;position:relative;box-shadow:var(--shadow)}
+/* modul bevezető */
+.mhead{display:flex;gap:14px;align-items:center}
+.mhead .badge{width:64px;height:64px;border-radius:16px;background:var(--acc);color:var(--paper);display:grid;place-items:center;flex:none;border-bottom:4px solid var(--gold-leaf)}
+.mhead .tag{font-family:var(--font-display);font-style:italic;color:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.steps div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.steps b{display:block;font-family:var(--font-display);font-size:1.5rem;color:var(--acc)}
+.steps span{font-size:.85rem;color:var(--muted)}
+/* kérdés */
+.segs{display:flex;gap:6px;margin:6px 0 14px}
+.seg{flex:1;height:10px;border-radius:99px;background:var(--line)}
+.seg.ok{background:var(--good)}.seg.no{background:var(--bad)}
+.seg.cur{background:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 30%,transparent)}
+.seg.ex{background:transparent;border:2px dashed var(--gold-leaf)}
+.seg.ex.cur{background:var(--gold-leaf);border-style:solid}
+.seg.wide{flex:.7}
+.qcard{border-top:5px solid var(--acc);box-shadow:var(--shadow)}
+.qcard.k-source{border-top-color:var(--gold-leaf)}
+.qcard.k-bonus{border-top-color:var(--gold-leaf);background:linear-gradient(180deg,var(--gold-soft),var(--card) 90px)}
+.qcard.k-hard{border-top-color:var(--bad);background:linear-gradient(180deg,var(--bad-soft),var(--card) 90px)}
+.opt{box-shadow:0 1px 0 var(--line);transition:transform .12s,border-color .12s}
+.opt:hover:not([disabled]){transform:translateX(3px)}
+.opt .k{background:var(--acc);color:var(--paper);width:30px;height:30px;font-family:var(--font-display);font-size:1.05rem}
+.opt.right .k{background:var(--good);color:#fff}.opt.wrong .k{background:var(--bad);color:#fff}
+.src{position:relative}
+.src::before{content:"„";position:absolute;right:12px;top:-6px;font-family:var(--font-display);font-size:4.5rem;line-height:1;color:var(--gold-leaf);opacity:.45}
+.fb{animation:pop .28s ease-out}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
+.timerpill{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:4px 12px;background:var(--card);border:1px solid var(--line);font-weight:800;font-variant-numeric:tabular-nums}
+/* választó */
+.choice{position:relative;overflow:hidden;box-shadow:var(--shadow);padding:16px}
+.choice .ic{width:48px;height:48px;border-radius:12px;justify-content:center;margin-bottom:8px}
+.choice.bon .ic{background:var(--gold-soft);color:var(--gold)}
+.choice.har .ic{background:var(--bad-soft);color:var(--bad)}
+.choice[aria-pressed="true"]::after{content:"✓ vállalom";position:absolute;right:10px;top:10px;font-weight:800;font-size:.8rem;color:var(--lapis);background:var(--lapis-soft);border-radius:99px;padding:2px 10px}
+/* eredmény */
+.rhead{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.rhead h2{font-size:1.9rem}
+.rhead .seal{transform:rotate(-4deg)}
+.spark{position:absolute;pointer-events:none}
+.ring b{color:var(--ink)}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:800;font-size:1.25rem}
+.brand .mark{width:34px;height:34px;border-radius:8px;background:var(--lapis);color:var(--lapis-ink);display:grid;place-items:center;font-size:1.3rem;border-bottom:3px solid var(--gold-leaf)}
+.who{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.95rem}
+main{padding:20px 0 56px}
+.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:700;background:var(--lapis);color:var(--lapis-ink);min-height:46px}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--lapis);border:2px solid var(--lapis)}
+.btn.quiet{background:var(--lapis-soft);color:var(--lapis)}
+.btn.small{padding:6px 12px;min-height:34px;font-size:.92rem}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.muted{color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 12px;font-weight:700;font-size:.9rem;background:var(--lapis-soft);color:var(--lapis)}
+.pill.gold{background:var(--gold-soft);color:var(--gold)}
+.pill.good{background:var(--good-soft);color:var(--good)}
+.pill.bad{background:var(--bad-soft);color:var(--bad)}
+.pill.warn{background:var(--warn-soft);color:var(--warn)}
+/* Belépés */
+.login{max-width:440px;margin:36px auto 0}
+.login h1{font-size:2.2rem;margin-bottom:6px}
+.login input{width:100%;font-size:1.6rem;letter-spacing:.18em;text-transform:uppercase;text-align:center;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--paper);font-family:var(--font-display);font-weight:700}
+.login input:focus{border-color:var(--lapis);outline:none}
+.err{color:var(--bad);font-weight:700;min-height:1.4em}
+/* Kezdőlap */
+.hello{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.hello h1{font-size:1.9rem}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px}
+.tile b{display:block;font-family:var(--font-display);font-size:1.7rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.tile span{font-size:.88rem;color:var(--muted)}
+.mods{display:flex;flex-direction:column;gap:12px}
+.mod{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}
+.mod:hover{border-color:var(--lapis)}
+.mod .ini{width:56px;height:56px;border-radius:10px;background:var(--lapis);color:var(--lapis-ink);font-family:var(--font-display);font-weight:800;font-size:2rem;display:grid;place-items:center;border-bottom:4px solid var(--gold-leaf)}
+.mod.done .ini{background:var(--good);color:#fff}
+.mod h3{font-size:1.2rem}
+.mod .sub{color:var(--muted);font-size:.95rem}
+.mod .go{font-weight:700;color:var(--lapis);white-space:nowrap}
+@media(max-width:480px){.mod{grid-template-columns:48px 1fr}.mod .go{grid-column:1/-1}.mod .ini{width:48px;height:48px;font-size:1.7rem}}
+/* Kérdés */
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.bar{height:8px;border-radius:99px;background:var(--lapis-soft);overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:var(--lapis)}
+.timer{font-variant-numeric:tabular-nums;font-weight:800}
+.qcard{display:flex;flex-direction:column;gap:14px}
+.qtext{font-family:var(--font-display);font-size:1.4rem;font-weight:700;line-height:1.25}
+.src{border-left:5px solid var(--gold-leaf);background:var(--gold-soft);border-radius:0 var(--radius) var(--radius) 0;padding:12px 14px;font-size:1rem}
+.src .t{font-weight:800;color:var(--gold);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.src blockquote{margin:0;font-family:var(--font-display);font-size:1.12rem;line-height:1.35}
+.src .cite{margin-top:6px;font-size:.88rem;color:var(--muted)}
+.src table{border-collapse:collapse;width:100%;font-size:.95rem;margin-top:4px}
+.src th,.src td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.src th{background:var(--card)}
+.qimg{max-width:100%;max-height:240px;border-radius:10px;border:1px solid var(--line);align-self:center}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;text-align:left;width:100%;border:2px solid var(--line);background:var(--card);border-radius:10px;padding:11px 12px;min-height:50px}
+.opt .k{width:28px;height:28px;border-radius:7px;background:var(--lapis-soft);color:var(--lapis);font-weight:800;display:grid;place-items:center;font-size:.95rem}
+.opt:hover:not([disabled]){border-color:var(--lapis)}
+.opt.sel{border-color:var(--lapis);background:var(--lapis-soft)}
+.opt.right{border-color:var(--good);background:var(--good-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt[disabled]{cursor:default}
+.tfrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match{display:flex;flex-direction:column;gap:10px}
+.mrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center}
+.mrow select{width:100%;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--card);min-height:46px}
+.mrow.right select{border-color:var(--good);background:var(--good-soft)}
+.mrow.wrong select{border-color:var(--bad);background:var(--bad-soft)}
+.mrow .ans{grid-column:1/-1;font-size:.92rem;color:var(--good);font-weight:700}
+@media(max-width:480px){.mrow{grid-template-columns:1fr}}
+.fb{border-radius:10px;padding:12px 14px}
+.fb.ok{background:var(--good-soft);color:var(--ink);border:1px solid var(--good)}
+.fb.no{background:var(--bad-soft);color:var(--ink);border:1px solid var(--bad)}
+.fb b{font-family:var(--font-display);font-size:1.15rem}
+.tag{font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.choices{grid-template-columns:1fr}}
+.choice{text-align:left;border:2px solid var(--line);background:var(--card);border-radius:var(--radius);padding:14px}
+.choice[aria-pressed="true"]{border-color:var(--lapis);background:var(--lapis-soft)}
+.choice .pts{font-family:var(--font-display);font-weight:800;font-size:1.6rem;color:var(--gold)}
+/* Eredmény */
+.ring{display:grid;place-items:center;position:relative;width:150px;height:150px;margin:0 auto}
+.ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.ring b{font-family:var(--font-display);font-size:2.3rem;font-weight:800;font-variant-numeric:tabular-nums}
+.review{display:flex;flex-direction:column;gap:8px}
+.rv{display:grid;grid-template-columns:26px 1fr;gap:10px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card)}
+.rv .m{font-weight:800}
+.rv.ok .m{color:var(--good)}.rv.no .m{color:var(--bad)}
+.rv small{color:var(--muted)}
+textarea.code{width:100%;min-height:96px;font-family:ui-monospace,Consolas,monospace;font-size:.82rem;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--paper);resize:vertical}
+/* Tanár */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{border:0;background:var(--lapis-soft);color:var(--lapis);font-weight:700;border-radius:10px;padding:9px 16px}
+.tabs button[aria-selected="true"]{background:var(--lapis);color:var(--lapis-ink)}
+.tscroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table.res{border-collapse:collapse;width:100%;font-size:.95rem;font-variant-numeric:tabular-nums}
+table.res th,table.res td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}
+table.res th{background:var(--lapis-soft);color:var(--ink);position:sticky;top:0}
+table.res td:first-child,table.res th:first-child{text-align:left}
+table.res tr.avg td{font-weight:800;background:var(--paper)}
+.cell{display:inline-block;min-width:54px;border-radius:7px;padding:2px 8px;font-weight:700}
+.cell.g{background:var(--good-soft);color:var(--good)}
+.cell.w{background:var(--warn-soft);color:var(--warn)}
+.cell.b{background:var(--bad-soft);color:var(--bad)}
+.cell sup{font-size:.7rem;color:var(--gold);margin-left:3px}
+.na{color:var(--muted)}
+.ctl{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap}
+.ctl label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted);gap:3px}
+.ctl select,.ctl input{padding:8px 10px;border-radius:8px;border:2px solid var(--line);background:var(--card);min-height:40px}
+.ctl input[type=number]{width:90px}
+.qrow{display:grid;grid-template-columns:1fr 130px;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.qrow:last-child{border-bottom:0}
+.qrow .qa{font-size:.92rem;color:var(--good);font-weight:700}
+.meter{height:10px;background:var(--bad-soft);border-radius:99px;overflow:hidden;margin-top:4px}
+.meter i{display:block;height:100%;background:var(--good)}
+@media(max-width:560px){.qrow{grid-template-columns:1fr}}
+pre.schema{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto;font-size:.82rem;line-height:1.35}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.names label{display:grid;grid-template-columns:44px 1fr;gap:8px;align-items:center}
+.names input{padding:7px 9px;border-radius:8px;border:2px solid var(--line);background:var(--card);min-width:0}
+</style>
+
+<header class="top"><div class="wrap" id="topbar"></div></header>
+<main><div class="wrap" id="app"><p class="muted">Betöltés…</p></div></main>
+<noscript>A tesztmotorhoz JavaScript szükséges.</noscript>
+
+<script src="config.js"></script>
+<script>
+"use strict";
+/* ============ Eszközök ============ */
+const CHK_SALT = "tm1-ch3ck-q7";
+const NORMAL_SECONDS = 60;
+const $app = document.getElementById("app");
+const $top = document.getElementById("topbar");
+
+function h(tag, props, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (k === "class") e.className = v;
+    else if (k === "on") for (const [ev, fn] of Object.entries(v)) e.addEventListener(ev, fn);
+    else if (k === "text") e.textContent = v;
+    else if (v === true) e.setAttribute(k, "");
+    else if (v !== false && v != null) e.setAttribute(k, v);
+  }
+  kids.flat(Infinity).forEach(c => { if (c == null || c === false) return; e.append(c.nodeType ? c : document.createTextNode(String(c))); });
+  return e;
+}
+function hash32(s) { let x = 2166136261 >>> 0; for (let i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619) >>> 0; } return x >>> 0; }
+function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffle(arr, r) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function cyrb53(str, seed = 0) { let h1 = 0xdeadbeef ^ seed, h2 = 0x41c6ce57 ^ seed; for (let i = 0, ch; i < str.length; i++) { ch = str.charCodeAt(i); h1 = Math.imul(h1 ^ ch, 2654435761); h2 = Math.imul(h2 ^ ch, 1597334677); } h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909); h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909); return 4294967296 * (2097151 & h2) + (h1 >>> 0); }
+async function sha256(s) { const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join(""); }
+const b64e = s => btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const b64d = s => atob(s.replace(/-/g, "+").replace(/_/g, "/"));
+const pct = (a, b) => b ? Math.round(100 * a / b) : null;
+const fmtTime = s => { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+
+const mem = {};
+const LS = {
+  get(k) { try { const v = localStorage.getItem(k); return v == null ? (mem[k] ?? null) : JSON.parse(v); } catch (e) { return mem[k] ?? null; } },
+  set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+  del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+};
+async function copyText(text, ta) {
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+  if (ta) { ta.focus(); ta.select(); try { return document.execCommand("copy"); } catch (e) {} }
+  return false;
+}
+
+/* ============ Automatikus feltöltés a Google-táblázatba ============ */
+const CFG = window.TM_CONFIG || {};
+function outbox() { return LS.get("tm1:outbox") || []; }
+const rowId = r => r.sid + "|" + r.pack + "|" + r.mod + "|" + r.ts;
+async function sendRow(row) {
+  const body = JSON.stringify(row), hd = { "Content-Type": "text/plain;charset=utf-8" };
+  try { const r = await fetch(CFG.sheetUrl, { method: "POST", headers: hd, body }); const t = await r.text(); return r.ok && t.trim() === "ok"; }
+  catch (e) { /* ha a böngésző nem engedi olvasni a választ, megerősítés nélkül küldjük el */ }
+  try { await fetch(CFG.sheetUrl, { method: "POST", mode: "no-cors", headers: hd, body }); return true; } catch (e) { return false; }
+}
+let flushing = false;
+async function flushOutbox() {
+  if (!CFG.sheetUrl || flushing) return; flushing = true;
+  try {
+    const sent = new Set();
+    for (const row of outbox()) {
+      if (await sendRow(row)) { sent.add(rowId(row)); const k = `tm1:run:${row.sid}:${row.pack}:${row.mod}`; const r = LS.get(k); if (r) { r.sent = true; LS.set(k, r); } }
+    }
+    LS.set("tm1:outbox", outbox().filter(r => !sent.has(rowId(r))));
+  } finally { flushing = false; }
+}
+function queueResult(run, pack, mod) {
+  if (!CFG.sheetUrl) return;
+  const s = runSummary(run, pack, mod);
+  const f = ids => ids.filter(id => run.ans[id]).map(id => id + ":" + (run.ans[id].ok ? 1 : 0)).join(",");
+  const row = { secret: CFG.secret || "", sid: S.sid, pack: pack.id, mod: mod.id, ts: run.finishedAt, ok: s.ok, total: s.total, p: s.p, bPts: s.bPts, hPts: s.hPts,
+    dur: Math.round(Object.values(run.qt || {}).reduce((a, b) => a + b, 0)), detail: f(run.normal) + "|" + f(run.bonus) + "|" + f(run.hard), code: run.code };
+  LS.set("tm1:outbox", [...outbox(), row]); flushOutbox();
+}
+
+/* ============ Állapot ============ */
+const S = { roster: null, packs: [], role: null, sid: null, timer: null };
+function clearTimer() { if (S.timer) { clearInterval(S.timer); S.timer = null; } }
+function mount(...nodes) { clearTimer(); $app.className = "wrap"; $app.replaceChildren(...nodes.flat()); window.scrollTo(0, 0); }
+
+async function boot() {
+  try {
+    S.roster = await (await fetch("roster.json")).json();
+    const idx = await (await fetch("packs/index.json")).json();
+    S.packs = await Promise.all(idx.map(async p => await (await fetch(p.file)).json()));
+  } catch (e) {
+    mount(h("div", { class: "card" }, h("h2", { text: "A tananyag nem tölthető be" }), h("p", { class: "muted", text: "Ellenőrizd az internetkapcsolatot, majd frissítsd az oldalt." })));
+    return;
+  }
+  flushOutbox();
+  const ses = LS.get("tm1:session");
+  if (ses && ses.role === "teacher") { S.role = "teacher"; return renderTeacher(); }
+  if (ses && ses.role === "student" && S.roster.students.some(s => s.id === ses.sid)) { S.role = "student"; S.sid = ses.sid; return renderHome(); }
+  renderLogin();
+}
+
+function renderTop() {
+  const items = [h("div", { class: "brand" }, h("span", { class: "mark", text: "H" }), h("span", { text: "Történelem tesztmotor" }))];
+  if (S.role) {
+    items.push(h("div", { class: "who" }, h("span", { text: S.role === "teacher" ? "Tanári felület" : "Diák " + S.sid.slice(1) }),
+      h("button", { class: "btn quiet small", on: { click: logout } }, "Kilépés")));
+  }
+  $top.replaceChildren(...items);
+}
+function logout() { LS.del("tm1:session"); S.role = null; S.sid = null; renderLogin(); }
+
+/* ============ Belépés ============ */
+/* ===== Ikonok, rangok ===== */
+const ICONS = {
+  book: '<path d="M12 6c-2-1.5-5-2-8-1.5V18c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V4.5C17 4 14 4.5 12 6z"/><path d="M12 6v13.5"/>',
+  split: '<path d="M3 20V10a4.5 4.5 0 0 1 9 0v10"/><path d="M12 20V10a4.5 4.5 0 0 1 9 0v10"/><path d="M2 20h20"/>',
+  key: '<circle cx="8.5" cy="8.5" r="4"/><path d="M11.5 11.5L20 20"/><path d="M16.5 16.5l2.5-2.5"/><path d="M14 14l2-2"/>',
+  swords: '<path d="M4 4l11 11"/><path d="M20 4L9 15"/><path d="M13 17l-3 3"/><path d="M11 17l-1 1"/><path d="M17.5 13.5l2.5 2.5"/><path d="M6.5 13.5L4 16"/>',
+  crown: '<path d="M3 18h18l-1.5-10-4.5 4-3-6-3 6-4.5-4z"/><path d="M3 21h18"/>',
+  check: '<path d="M5 12.5l5 5 9-11"/>',
+  coin: '<circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5c0-1 1-1.5 2.5-1.5s2.5.5 2.5 1.5-1 1.3-2.5 1.5-2.5.5-2.5 1.5 1 1.5 2.5 1.5 2.5-.5 2.5-1.5"/>',
+  flame: '<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 .3 1.5 1 2 1.5 2C10.5 8 11 5.5 12 3z"/>',
+  clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/>'
+};
+function icon(name, size = 24) {
+  const s = h("span", { class: "ic", "aria-hidden": "true" });
+  s.innerHTML = `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICONS[name] || ICONS.book}</svg>`;
+  return s;
+}
+const accOf = i => "acc" + ((i % 5) + 1);
+function rank(p) {
+  if (p == null) return { name: "Újonc", note: "még nem kezdted" };
+  if (p >= 100) return { name: "Apát", note: "hibátlan!" };
+  if (p >= 75) return { name: "Prior", note: "remek munka" };
+  if (p >= 50) return { name: "Szerzetes", note: "jó úton jársz" };
+  return { name: "Novícius", note: "gyakorolj még" };
+}
+const sealEl = (r) => h("div", { class: "seal", "aria-label": "Rang: " + r.name }, h("div", {}, h("b", { text: r.name }), h("small", { text: r.note })));
+
+function renderLogin() {
+  renderTop();
+  const input = h("input", { id: "code", type: "text", inputmode: "text", autocomplete: "off", autocapitalize: "characters", spellcheck: "false", maxlength: "12", placeholder: "XXXX-XXXX", "aria-label": "Belépési kód" });
+  const err = h("div", { class: "err", role: "alert" });
+  const pk = S.packs[0];
+  const form = h("form", { class: "stack", on: { submit: async ev => {
+    ev.preventDefault();
+    const code = input.value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+    if (code.length < 8) { err.textContent = "A kód 8 karakter hosszú."; return; }
+    const hh = await sha256(S.roster.salt + ":" + code);
+    if (hh === S.roster.teacher.h) { S.role = "teacher"; LS.set("tm1:session", { role: "teacher" }); return renderTeacher(); }
+    const st = S.roster.students.find(s => s.h === hh);
+    if (!st) { err.textContent = "Ismeretlen kód. Ellenőrizd, és próbáld újra."; return; }
+    S.role = "student"; S.sid = st.id; LS.set("tm1:session", { role: "student", sid: st.id }); renderHome();
+  } } },
+    h("label", { for: "code", class: "muted", text: "Írd be a személyes belépési kódodat" }), input, err,
+    h("button", { class: "btn", type: "submit" }, "Belépés →"));
+  mount(h("div", { class: "gate" },
+    h("section", { class: "hero" }, h("div", { class: "initial", "aria-hidden": "true", text: "H" }),
+      h("div", {}, h("div", { class: "eyebrow", text: pk.grade + " · történelem" }), h("h1", { text: "Gyors átismétlés" }),
+        h("p", { class: "lead", text: "Modulonként 4 kérdés, kb. 1 perc. Utána extra pontot is szerezhetsz." })),
+      h("div", { class: "chips" }, pk.modules.map(m => h("span", { text: m.tag || m.title })))),
+    h("div", { class: "card" }, form)));
+  input.focus();
+}
+
+/* ============ Közös: kérdéshúzás, pontozás ============ */
+const poolOf = (mod, kind) => mod.bank[kind] || [];
+const qById = (mod, id) => Object.values(mod.bank).flat().find(q => q.id === id);
+function drawIds(pack, mod, seedStr) {
+  const r = rng(hash32(seedStr)); const d = pack.draw;
+  const pick = (kind, n) => shuffle(poolOf(mod, kind), r).slice(0, n).map(q => q.id);
+  const normal = shuffle([...pick("source", d.source), ...pick("normal", d.normal)], r);
+  return { normal, bonus: pick("bonus", d.bonus), hard: pick("hard", d.hard) };
+}
+function kindOf(mod, id) { for (const [k, l] of Object.entries(mod.bank)) if (l.some(q => q.id === id)) return k; return "normal"; }
+function runKey(pack, mod) { return `tm1:run:${S.sid}:${pack.id}:${mod.id}`; }
+function runSummary(run, pack, mod) {
+  const ok = run.normal.filter(id => run.ans[id] && run.ans[id].ok).length;
+  const bAns = run.bonus.filter(id => run.ans[id]);
+  const hAns = run.hard.filter(id => run.ans[id]);
+  const bPts = bAns.filter(id => run.ans[id].ok).length * pack.points.bonus;
+  const hPts = hAns.filter(id => run.ans[id].ok).length * pack.points.hard;
+  return { ok, total: run.normal.length, p: pct(ok, run.normal.length), bTaken: bAns.length, hTaken: hAns.length, bPts, hPts, extra: bPts + hPts };
+}
+function buildCode(run, pack, mod) {
+  const f = ids => ids.filter(id => run.ans[id]).map(id => id + "." + (run.ans[id].ok ? 1 : 0)).join(",");
+  const dur = Math.round(Object.values(run.qt || {}).reduce((a, b) => a + b, 0));
+  const payload = ["1", S.sid, pack.id, mod.id, run.finishedAt.toString(36), dur, f(run.normal), f(run.bonus), f(run.hard)].join("|");
+  const chk = cyrb53(payload + CHK_SALT).toString(36).slice(-7);
+  return "TM1." + b64e(payload) + "." + chk;
+}
+function parseCode(tok) {
+  const m = /^TM1\.([A-Za-z0-9_-]+)\.([a-z0-9]+)$/.exec(tok);
+  if (!m) return { err: "formátum" };
+  let payload; try { payload = b64d(m[1]); } catch (e) { return { err: "formátum" }; }
+  if (cyrb53(payload + CHK_SALT).toString(36).slice(-7) !== m[2]) return { err: "ellenőrző összeg" };
+  const p = payload.split("|"); if (p.length !== 9 || p[0] !== "1") return { err: "verzió" };
+  const lst = s => s ? s.split(",").map(x => { const [id, o] = x.split("."); return [id, o === "1" ? 1 : 0]; }) : [];
+  return { e: { sid: p[1], pack: p[2], mod: p[3], ts: parseInt(p[4], 36), dur: +p[5], n: lst(p[6]), b: lst(p[7]), h: lst(p[8]) } };
+}
+
+/* ============ Kérdés megjelenítése ============ */
+function renderSource(src) {
+  const body = [];
+  if (src.table) {
+    const t = src.table;
+    body.push(h("table", {}, h("thead", {}, h("tr", {}, t.head.map(c => h("th", { text: c })))), h("tbody", {}, t.rows.map(r => h("tr", {}, r.map((c, i) => h(i === 0 && t.head[0] === "" ? "th" : "td", { text: c })))))));
+  } else body.push(h("blockquote", { text: src.text }));
+  return h("div", { class: "src" }, h("div", { class: "t", text: "Forrás · " + src.title }), body, h("div", { class: "cite", text: src.cite }));
+}
+const LETTERS = ["A", "B", "C", "D", "E", "F"];
+/* Visszaad egy kártyát; onDone({ok, resp}) egyszer hívódik. */
+function renderQuestion(q, seed, onDone, kindLabel) {
+  const r = rng(hash32(seed + q.id));
+  const fb = h("div", { "aria-live": "polite" });
+  const nodes = [];
+  let finished = false;
+  const finish = (ok, resp) => { if (finished) return; finished = true; onDone({ ok, resp }); };
+  const head = h("div", { class: "row" }, kindLabel ? h("span", { class: "pill gold", text: kindLabel }) : null);
+  if (q.source) nodes.push(renderSource(q.source));
+  if (q.img) nodes.push(h("img", { class: "qimg", src: q.img, alt: "Kép a kérdéshez" }));
+  nodes.push(h("div", { class: "qtext", text: q.q }));
+  const showFb = (ok, extra) => {
+    fb.replaceChildren(h("div", { class: "fb " + (ok ? "ok" : "no") }, h("b", { text: ok ? "Helyes! " : "Nem egészen. " }), extra ? h("span", { text: extra + " " }) : null, h("span", { text: q.explain })));
+  };
+  if (q.type === "mc" || q.type === "tf") {
+    const order = q.type === "mc" ? shuffle(q.options.map((_, i) => i), r) : [1, 0];
+    const label = i => q.type === "mc" ? q.options[i] : (i === 1 ? "Igaz" : "Hamis");
+    const isRight = i => q.type === "mc" ? i === q.answer : (i === 1) === q.answer;
+    const btns = order.map((i, pos) => h("button", { class: "opt", type: "button", on: { click: () => {
+      btns.forEach((b, p) => { b.disabled = true; if (isRight(order[p])) b.classList.add("right"); });
+      const ok = isRight(i); if (!ok) btns[pos].classList.add("wrong");
+      showFb(ok); finish(ok, i);
+    } } }, h("span", { class: "k", text: q.type === "mc" ? LETTERS[pos] : (i === 1 ? "✓" : "✗") }), h("span", { text: label(i) })));
+    nodes.push(h("div", { class: q.type === "tf" ? "tfrow" : "opts" }, btns));
+  } else if (q.type === "multi") {
+    const order = shuffle(q.options.map((_, i) => i), r); const chosen = new Set();
+    const btns = order.map((i, pos) => h("button", { class: "opt", type: "button", "aria-pressed": "false", on: { click: () => {
+      if (chosen.has(i)) chosen.delete(i); else chosen.add(i);
+      btns[pos].classList.toggle("sel", chosen.has(i)); btns[pos].setAttribute("aria-pressed", chosen.has(i));
+      go.disabled = chosen.size === 0;
+    } } }, h("span", { class: "k", text: LETTERS[pos] }), h("span", { text: q.options[i] })));
+    const go = h("button", { class: "btn", type: "button", disabled: true, on: { click: () => {
+      go.remove(); btns.forEach((b, p) => { b.disabled = true; b.classList.remove("sel"); const i = order[p]; const right = q.answers.includes(i);
+        if (right) b.classList.add("right"); else if (chosen.has(i)) b.classList.add("wrong"); });
+      const ok = q.answers.length === chosen.size && q.answers.every(i => chosen.has(i));
+      showFb(ok, ok ? "" : "A zölddel jelölt állítások igazak."); finish(ok, [...chosen]);
+    } } }, "Ellenőrzés");
+    nodes.push(h("div", { class: "muted", text: "Több válasz is lehet helyes." }), h("div", { class: "opts" }, btns), go);
+  } else if (q.type === "match") {
+    const rights = [...new Set(q.pairs.map(p => p[1]))]; const ropts = shuffle(rights, r);
+    const lorder = shuffle(q.pairs.map((_, i) => i), r);
+    const sels = lorder.map(i => h("select", { id: "m-" + q.id + "-" + i, "aria-label": q.pairs[i][0] }, h("option", { value: "", text: "Válassz…" }), ropts.map(o => h("option", { value: o, text: o }))));
+    const rows = lorder.map((i, k) => h("div", { class: "mrow" }, h("label", { for: "m-" + q.id + "-" + i, text: q.pairs[i][0] }), sels[k]));
+    const go = h("button", { class: "btn", type: "button", on: { click: () => {
+      if (sels.some(s => !s.value)) return;
+      go.remove(); let all = true; const resp = {};
+      lorder.forEach((i, k) => { const good = sels[k].value === q.pairs[i][1]; resp[i] = sels[k].value; sels[k].disabled = true; rows[k].classList.add(good ? "right" : "wrong");
+        if (!good) { all = false; rows[k].append(h("div", { class: "ans", text: "Helyes: " + q.pairs[i][1] })); } });
+      showFb(all); finish(all, resp);
+    } } }, "Ellenőrzés");
+    nodes.push(h("div", { class: "match" }, rows), go);
+  }
+  nodes.push(fb);
+  return h("div", { class: "card qcard" }, head, nodes);
+}
+
+/* ============ Diák: kezdőlap ============ */
+function loadRun(pack, mod) { return LS.get(runKey(pack, mod)); }
+function renderHome() {
+  renderTop(); flushOutbox();
+  const packs = S.packs;
+  let cur = LS.get("tm1:pack") && packs.find(p => p.id === LS.get("tm1:pack")) || packs[0];
+  const body = [];
+  if (packs.length > 1) {
+    body.push(h("div", { class: "ctl", style: "margin-bottom:12px" }, h("label", {}, "Téma", h("select", { id: "packsel", on: { change: e => { LS.set("tm1:pack", e.target.value); renderHome(); } } }, packs.map(p => h("option", { value: p.id, selected: p.id === cur.id }, p.title))))));
+  }
+  let ok = 0, tot = 0, ext = 0, nd = 0; const stops = [];
+  cur.modules.forEach((mod, i) => {
+    const run = loadRun(cur, mod); const done = run && run.stage === "done";
+    let chip = h("span", { class: "pill", text: "Új" }), go = "Indítás";
+    if (run && !done) { chip = h("span", { class: "pill warn", text: "Folyamatban" }); go = "Folytatás"; }
+    if (done) { const s = runSummary(run, cur, mod); ok += s.ok; tot += s.total; ext += s.extra; nd++; go = "Eredmény";
+      chip = h("span", { class: "pill " + (s.p >= 75 ? "good" : s.p >= 50 ? "warn" : "bad"), text: s.p + "% · " + s.ok + "/" + s.total + (s.extra ? " · +" + s.extra + " extra" : "") }); }
+    stops.push(h("li", { class: "stop " + accOf(i) + (done ? " done" : "") },
+      h("span", { class: "node" }, icon(done ? "check" : (mod.icon || "book"), 26)),
+      h("button", { class: "mcard", type: "button", on: { click: () => openModule(cur, mod) } },
+        h("span", { class: "num", text: (i + 1) + ". modul" }), mod.tag ? h("span", { class: "tag", text: mod.tag }) : null,
+        h("h3", { text: mod.title }), h("div", { class: "sub", text: mod.subtitle }),
+        h("div", { class: "foot" }, chip, h("span", { class: "go", text: go + " →" })))));
+  });
+  const rk = rank(tot ? pct(ok, tot) : null);
+  body.push(h("section", { class: "hero" },
+    h("div", {}, h("div", { class: "eyebrow", text: cur.grade + " · történelem" }), h("h1", { text: cur.title }), h("p", { class: "lead", text: cur.modules.length + " modul, modulonként kb. 1 perc. Haladj végig az úton!" })),
+    sealEl(rk)));
+  body.push(h("div", { class: "tiles lift" },
+    h("div", { class: "tile" }, h("b", { text: tot ? pct(ok, tot) + "%" : "–" }), h("span", { text: "alap eredmény" })),
+    h("div", { class: "tile" }, h("b", { text: String(ext) }), h("span", { text: "extra pont" })),
+    h("div", { class: "tile" }, h("b", { text: nd + "/" + cur.modules.length }), h("span", { text: "kész modul" }))));
+  body.push(h("ol", { class: "road", style: "margin-top:6px" }, stops));
+  if (!CFG.sheetUrl) body.push(h("div", { class: "card stack", style: "margin-top:20px" }, h("h3", { text: "Eredménykódjaim" }), h("p", { class: "muted", text: "Minden modul végén kapsz egy kódot. Ha a tanárod kéri, küldd el neki, így számít be az eredményed." }), codesBox(cur)));
+  mount(body);
+}
+function codesBox(pack) {
+  const codes = pack.modules.map(m => { const r = loadRun(pack, m); return r && r.stage === "done" ? r.code : null; }).filter(Boolean);
+  if (!codes.length) return h("p", { class: "muted", text: "Még nincs kész modulod." });
+  const ta = h("textarea", { class: "code", readonly: true, "aria-label": "Eredménykódok" }); ta.value = codes.join("\n");
+  const msg = h("span", { class: "muted" });
+  return h("div", { class: "stack" }, ta, h("div", { class: "row" }, h("button", { class: "btn", type: "button", on: { click: async () => { msg.textContent = (await copyText(ta.value, ta)) ? "Kimásolva." : "Jelöld ki a szöveget, és másold ki kézzel."; } } }, "Összes kód másolása"), msg));
+}
+
+/* ============ Diák: modul futtatás ============ */
+function openModule(pack, mod) {
+  const run = loadRun(pack, mod);
+  if (run && run.stage === "done") return renderResult(pack, mod, run, false);
+  renderIntro(pack, mod, run);
+}
+function renderIntro(pack, mod, run) {
+  const d = pack.draw; const nN = d.normal + d.source; const i = pack.modules.findIndex(m => m.id === mod.id);
+  mount(h("div", { class: accOf(i) }, h("div", { class: "card stack" },
+    h("div", { class: "mhead" }, h("span", { class: "badge" }, icon(mod.icon || "book", 32)),
+      h("div", {}, h("span", { class: "pill", text: (i + 1) + ". modul" }), h("h1", { text: mod.title }), mod.tag ? h("div", { class: "tag", text: mod.tag }) : null)),
+    h("p", { class: "muted", text: mod.subtitle }),
+    h("div", { class: "steps" },
+      h("div", {}, h("b", { text: String(nN) }), h("span", { text: "alapkérdés, köztük 1 forrásos" })),
+      h("div", {}, h("b", { text: "1:00" }), h("span", { text: "ajánlott idő" })),
+      h("div", {}, h("b", { text: "+" + (pack.points.bonus + pack.points.hard) }), h("span", { text: "pont a bónusszal és a nehézzel" }))),
+    h("p", { class: "muted", text: "Minden válasz után azonnal látod a megoldást. Az eredményért a modult egyszer töltheted ki." }),
+    h("div", { class: "row" }, h("button", { class: "btn", type: "button", on: { click: () => startRun(pack, mod, run, false) } }, run ? "Folytatás →" : "Indítás →"), h("button", { class: "btn ghost", type: "button", on: { click: renderHome } }, "Vissza")))));
+}
+function startRun(pack, mod, run, practice) {
+  if (!run) {
+    const seed = practice ? "p" + Math.random() + Date.now() : `${S.sid}|${pack.id}|${mod.id}`;
+    const ids = drawIds(pack, mod, seed);
+    run = { v: 1, practice, normal: ids.normal, bonus: ids.bonus, hard: ids.hard, stage: "normal", i: 0, xi: 0, ans: {}, qt: {}, picks: { b: false, h: false }, startedAt: Date.now() };
+    if (!practice) LS.set(runKey(pack, mod), run);
+  }
+  stepRun(pack, mod, run);
+}
+function saveRun(pack, mod, run) { if (!run.practice) LS.set(runKey(pack, mod), run); }
+function extraList(run) { return [...(run.picks.b ? run.bonus : []), ...(run.picks.h ? run.hard : [])]; }
+
+function stepRun(pack, mod, run) {
+  if (run.stage === "normal") {
+    if (run.i >= run.normal.length) { run.stage = "choose"; saveRun(pack, mod, run); return stepRun(pack, mod, run); }
+    return showQuestion(pack, mod, run, run.normal[run.i], "normal");
+  }
+  if (run.stage === "choose") return renderChoose(pack, mod, run);
+  if (run.stage === "extra") {
+    const nextId = extraList(run).find(id => !run.ans[id]);
+    if (nextId) return showQuestion(pack, mod, run, nextId, "extra");
+    if ((!run.picks.b || !run.picks.h) && !run.offer2) { run.offer2 = true; run.stage = "choose"; saveRun(pack, mod, run); return stepRun(pack, mod, run); }
+    return finishRun(pack, mod, run);
+  }
+  if (run.stage === "done") return renderResult(pack, mod, run, run.practice);
+}
+function showQuestion(pack, mod, run, id, phase) {
+  const q = qById(mod, id); const kind = kindOf(mod, id); const mi = pack.modules.findIndex(m => m.id === mod.id);
+  const list = phase === "normal" ? run.normal : extraList(run);
+  const idx = phase === "normal" ? run.i : list.indexOf(id);
+  const label = { normal: "Kérdés", source: "Forrásos kérdés", bonus: "Bónusz +" + pack.points.bonus, hard: "Nehéz +" + pack.points.hard }[kind];
+  const shownAt = Date.now();
+  const used = () => run.normal.reduce((a, x) => a + (run.qt[x] || 0), 0);
+  const timerEl = h("span", { class: "timer" });
+  const timerPill = h("span", { class: "timerpill", role: "timer", "aria-label": "Hátralévő idő" }, icon("clock", 18), timerEl);
+  const tick = () => { if (phase !== "normal") { timerPill.style.visibility = "hidden"; return; }
+    const left = NORMAL_SECONDS - used() - (Date.now() - shownAt) / 1000;
+    timerEl.textContent = left > 0 ? fmtTime(left) : "lejárt, nyugodtan fejezd be";
+    timerPill.style.color = left > 0 ? "" : "var(--warn)"; };
+  const next = h("button", { class: "btn", type: "button", on: { click: () => {
+    if (phase === "normal") run.i++;
+    saveRun(pack, mod, run); stepRun(pack, mod, run); } } }, "Tovább →");
+  const nextWrap = h("div", { class: "row" });
+  const card = renderQuestion(q, (run.practice ? run.startedAt : S.sid) + "|", res => {
+    run.ans[id] = { ok: res.ok, resp: res.resp }; run.qt[id] = Math.min(120, (Date.now() - shownAt) / 1000);
+    saveRun(pack, mod, run); clearTimer(); nextWrap.append(next); next.focus();
+    const sg = segs.children[phase === "normal" ? idx : run.normal.length + (kind === "bonus" ? 0 : 1)];
+    if (sg) { sg.classList.remove("cur"); sg.classList.add(res.ok ? "ok" : "no"); }
+  }, label);
+  card.classList.add("k-" + kind);
+  const st = id2 => { const a = run.ans[id2]; return a ? (a.ok ? "ok" : "no") : ""; };
+  const segs = h("div", { class: "segs", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": run.normal.length + 2, "aria-valuenow": idx },
+    run.normal.map((n, k) => h("i", { class: "seg " + (st(n) || (phase === "normal" && k === run.i ? "cur" : "")) })),
+    [["bonus", run.bonus[0]], ["hard", run.hard[0]]].map(([k, n]) => h("i", { class: "seg wide " + (st(n) || (phase === "extra" && kind === k ? "cur ex" : "ex")), title: k === "bonus" ? "bónusz" : "nehéz" })));
+  const head = h("div", { class: "qhead" }, h("span", { class: "tag muted", text: mod.title + (run.practice ? " · gyakorlás" : "") }), timerPill);
+  mount(h("div", { class: accOf(mi) }, head, segs, card, nextWrap));
+  tick(); if (phase === "normal") S.timer = setInterval(tick, 500);
+}
+function renderChoose(pack, mod, run) {
+  const mi = pack.modules.findIndex(m => m.id === mod.id);
+  const fin = key => run.picks[key] && (key === "b" ? run.bonus : run.hard).every(id => run.ans[id]);
+  const mk = (key, cls, ic, title, pts, text) => {
+    const isDone = fin(key);
+    const b = h("button", { class: "choice " + cls, type: "button", disabled: isDone, "aria-pressed": String(!!run.picks[key]), on: { click: () => { run.picks[key] = !run.picks[key]; b.setAttribute("aria-pressed", String(run.picks[key])); upd(); } } },
+      icon(ic, 28), h("div", { class: "pts", text: "+" + pts + " pont" }), h("h3", { text: title }), h("div", { class: "muted", text: isDone ? "Ezt már megoldottad." : text }));
+    return b; };
+  const cb = mk("b", "bon", "coin", "Bónusz kérdés", pack.points.bonus, "Egy plusz kérdés az órai anyagból.");
+  const ch = mk("h", "har", "flame", "Nehéz kérdés", pack.points.hard, "Részletesebb tudást kér. A rossz válasz nem von le pontot.");
+  const anyNew = () => (run.picks.b && !run.bonus.every(id => run.ans[id])) || (run.picks.h && !run.hard.every(id => run.ans[id]));
+  const go = h("button", { class: "btn", type: "button", on: { click: () => { if (anyNew()) { run.stage = "extra"; saveRun(pack, mod, run); stepRun(pack, mod, run); } else finishRun(pack, mod, run); } } });
+  const upd = () => { go.textContent = anyNew() ? "Mehet →" : "Befejezem"; };
+  upd();
+  const s = runSummary(run, pack, mod);
+  mount(h("div", { class: accOf(mi) }, h("div", { class: "card stack" }, h("span", { class: "pill good", text: `Alapkérdések kész: ${s.ok}/${s.total}` }),
+    h("h2", { text: run.offer2 ? "Vállalod a másik extra feladatot is?" : "Vállalsz extra feladatot?" }),
+    h("p", { class: "muted", text: run.offer2 ? "Még választhatsz a másikból, vagy befejezheted a modult." : "Szabadon választhatsz: bármelyiket, mindkettőt vagy egyiket sem." }), h("div", { class: "choices" }, cb, ch), h("div", { class: "row" }, go))));
+}
+function finishRun(pack, mod, run) {
+  run.stage = "done"; run.finishedAt = Date.now();
+  if (!run.practice) { run.code = buildCode(run, pack, mod); queueResult(run, pack, mod); }
+  saveRun(pack, mod, run); renderResult(pack, mod, run, run.practice);
+}
+function answerText(q) {
+  if (q.type === "mc") return q.options[q.answer];
+  if (q.type === "tf") return q.answer ? "Igaz" : "Hamis";
+  if (q.type === "multi") return q.answers.map(i => q.options[i]).join("; ");
+  return q.pairs.map(p => p[0] + " → " + p[1]).join("; ");
+}
+function renderResult(pack, mod, run, practice) {
+  const s = runSummary(run, pack, mod); const mi = pack.modules.findIndex(m => m.id === mod.id);
+  const R = 62, C = 2 * Math.PI * R; const rk = rank(s.p);
+  const ring = h("div", { class: "ring" });
+  ring.innerHTML = `<svg viewBox="0 0 150 150" width="150" height="150" aria-hidden="true"><circle cx="75" cy="75" r="${R}" fill="none" stroke="var(--lapis-soft)" stroke-width="12"/><circle cx="75" cy="75" r="${R}" fill="none" stroke="var(--acc)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(C * s.p / 100).toFixed(1)} ${C.toFixed(1)}"/></svg>`;
+  ring.append(h("b", { text: s.p + "%" }));
+  const all = [...run.normal, ...run.bonus.filter(i => run.ans[i]), ...run.hard.filter(i => run.ans[i])];
+  const review = all.map(id => { const q = qById(mod, id); const a = run.ans[id]; const k = kindOf(mod, id);
+    return h("div", { class: "rv " + (a && a.ok ? "ok" : "no") }, h("span", { class: "m", text: a && a.ok ? "✓" : "✗" }),
+      h("div", {}, h("div", { text: q.q }), h("small", { text: (k === "bonus" ? "Bónusz · " : k === "hard" ? "Nehéz · " : k === "source" ? "Forrásos · " : "") + "Helyes válasz: " + answerText(q) }))); });
+  let codeBox;
+  if (practice) codeBox = h("p", { class: "muted", text: "Ez gyakorlás volt, nem kapsz kódot, és nem számít az eredménybe." });
+  else if (CFG.sheetUrl) {
+    codeBox = h("div", { class: "row", "aria-live": "polite" });
+  } else {
+    const ta = h("textarea", { class: "code", readonly: true, "aria-label": "Eredménykód" }); ta.value = run.code; const msg = h("span", { class: "muted" });
+    codeBox = h("div", { class: "stack" }, h("h3", { text: "Az eredménykódod" }), h("p", { class: "muted", text: "Küldd el ezt a kódot a tanárodnak (üzenetben vagy a megadott módon)." }), ta,
+      h("div", { class: "row" }, h("button", { class: "btn", type: "button", on: { click: async () => { msg.textContent = (await copyText(run.code, ta)) ? "Kimásolva." : "Jelöld ki a szöveget, és másold ki kézzel."; } } }, "Kód másolása"), msg));
+  }
+  const nextMod = pack.modules[mi + 1];
+  mount(h("div", { class: accOf(mi) }, h("div", { class: "card stack" },
+    h("div", { class: "rhead" }, h("span", { class: "pill", text: mod.title + (practice ? " · gyakorlás" : "") }), h("h2", { text: s.p >= 100 ? "Hibátlan! Apáti munka." : s.p >= 75 ? "Remek, így tovább!" : s.p >= 50 ? "Jó alap, még finomíthatod." : "Ismételd át, és próbáld újra gyakorlásban!" }), sealEl(rk)), ring,
+    h("div", { class: "row", style: "justify-content:center" }, h("span", { class: "pill good", text: `${s.ok}/${s.total} helyes` }),
+      s.bTaken ? h("span", { class: "pill gold", text: "Bónusz: " + (s.bPts ? "+" + s.bPts : "0") }) : null,
+      s.hTaken ? h("span", { class: "pill gold", text: "Nehéz: " + (s.hPts ? "+" + s.hPts : "0") }) : null),
+    h("div", { class: "review" }, review), codeBox,
+    h("div", { class: "row" }, h("button", { class: "btn", type: "button", on: { click: renderHome } }, "Vissza az útvonalhoz"),
+      !practice ? h("button", { class: "btn ghost", type: "button", on: { click: () => startRun(pack, mod, null, true) } }, "Gyakorlás újabb kérdésekkel") : null,
+      !practice && nextMod && !(loadRun(pack, nextMod) && loadRun(pack, nextMod).stage === "done") ? h("button", { class: "btn quiet", type: "button", on: { click: () => openModule(pack, nextMod) } }, "Következő modul →") : null))));
+  if (!practice && CFG.sheetUrl) {
+    const box = $app.querySelector('[aria-live="polite"]');
+    const upd = () => { const r = loadRun(pack, mod); const ok = r && r.sent;
+      box.replaceChildren(ok ? h("span", { class: "pill good", text: "✓ Az eredményed feltöltődött a tanár táblázatába" }) : h("span", { class: "pill warn", text: "Feltöltés folyamatban… Ha nincs net, később magától megtörténik." })); return ok; };
+    if (!upd()) { let n = 0; flushOutbox(); S.timer = setInterval(() => { if (upd() || ++n > 40) clearTimer(); }, 800); }
+  }
+}
+
+/* ============ Tanár ============ */
+const T = { data: { entries: {}, names: {}, settings: { policy: "first", threshold: 90 } }, db: null, store: "local", tab: "res", pack: null, sort: "id", onlySent: false, importMsg: null, wipe: false };
+let saving = Promise.resolve();
+function withTimeout(p, ms) { return Promise.race([p, new Promise(r => setTimeout(() => r(null), ms))]); }
+async function teacherLoad() {
+  const local = LS.get("tm1:teacher");
+  if (local) T.data = Object.assign(T.data, local);
+  try {
+    if (window.claude && window.claude.use) {
+      const db = await withTimeout(window.claude.use("db"), 4000);
+      if (db) {
+        T.db = db;
+        const snap = await withTimeout(db.doc("teacher/data").get(), 5000);
+        if (snap && snap.exists) { T.data = Object.assign({ entries: {}, names: {}, settings: { policy: "first", threshold: 90 } }, JSON.parse(snap.data().d)); T.store = "db"; }
+        else if (snap) T.store = "db";
+      }
+    }
+  } catch (e) { T.db = null; T.store = "local"; }
+}
+function teacherSave() {
+  LS.set("tm1:teacher", T.data);
+  if (T.db) saving = saving.then(() => T.db.doc("teacher/data").set({ d: JSON.stringify(T.data), t: Date.now() })).catch(() => { T.store = "local"; });
+}
+async function renderTeacher() {
+  renderTop();
+  mount(h("p", { class: "muted", text: "Betöltés…" }));
+  await teacherLoad();
+  if (!T.pack) T.pack = S.packs[0].id;
+  drawTeacher();
+}
+const curPack = () => S.packs.find(p => p.id === T.pack) || S.packs[0];
+function drawTeacher() {
+  clearTimer();
+  const tabs = [["res", "Eredmények"], ["q", "Kérdések"], ["names", "Névsor"], ["new", "Új téma"]];
+  const bar = h("div", { class: "tabs", role: "tablist" }, tabs.map(([k, t]) => h("button", { type: "button", role: "tab", "aria-selected": String(T.tab === k), on: { click: () => { T.tab = k; drawTeacher(); } } }, t)));
+  const body = T.tab === "res" ? tabResults() : T.tab === "q" ? tabQuestions() : T.tab === "names" ? tabNames() : tabNew();
+  $app.className = "wrap wide"; $app.replaceChildren(bar, body);
+}
+/* összesítés: diák → modul → választott kísérlet */
+function chosenEntries(packId) {
+  const by = {};
+  Object.values(T.data.entries).filter(e => e.pack === packId).forEach(e => { ((by[e.sid] ||= {})[e.mod] ||= []).push(e); });
+  const pol = T.data.settings.policy; const out = {};
+  for (const sid in by) for (const mid in by[sid]) {
+    const l = by[sid][mid].slice(); const okc = e => e.n.reduce((a, x) => a + x[1], 0);
+    l.sort((a, b) => a.ts - b.ts);
+    const pick = pol === "first" ? l[0] : pol === "last" ? l[l.length - 1] : l.slice().sort((a, b) => okc(b) - okc(a) || a.ts - b.ts)[0];
+    (out[sid] ||= {})[mid] = pick;
+  }
+  return out;
+}
+function entryCalc(pack, e) {
+  const ok = e.n.reduce((a, x) => a + x[1], 0);
+  const extra = e.b.reduce((a, x) => a + x[1], 0) * pack.points.bonus + e.h.reduce((a, x) => a + x[1], 0) * pack.points.hard;
+  return { ok, tot: e.n.length, extra, p: pct(ok, e.n.length) };
+}
+function studentRows(pack) {
+  const ch = chosenEntries(pack.id);
+  const rows = S.roster.students.map(st => {
+    const mods = {}; let ok = 0, tot = 0, extra = 0, n = 0;
+    pack.modules.forEach(m => { const e = ch[st.id] && ch[st.id][m.id]; if (e) { const c = entryCalc(pack, e); mods[m.id] = c; ok += c.ok; tot += c.tot; extra += c.extra; n++; } });
+    return { id: st.id, name: T.data.names[st.id] || "", mods, n, ok, tot, extra, p: pct(ok, tot), pe: pct(ok + extra, tot) };
+  });
+  return rows;
+}
+const cellClass = p => p >= 80 ? "g" : p >= 50 ? "w" : "b";
+function tabResults() {
+  const pack = curPack(); const set = T.data.settings;
+  let rows = studentRows(pack);
+  const sent = rows.filter(r => r.n > 0);
+  if (T.onlySent) rows = sent;
+  const sorters = { id: (a, b) => a.id.localeCompare(b.id), p: (a, b) => (b.p ?? -1) - (a.p ?? -1), extra: (a, b) => b.extra - a.extra, name: (a, b) => (a.name || "~").localeCompare(b.name || "~", "hu") };
+  rows.sort(sorters[T.sort]);
+  const avg = m => { const v = sent.map(r => r.mods[m]).filter(Boolean); return v.length ? pct(v.reduce((a, c) => a + c.ok, 0), v.reduce((a, c) => a + c.tot, 0)) : null; };
+  const classTot = sent.reduce((a, r) => a + r.tot, 0);
+  const classAvg = classTot ? pct(sent.reduce((a, r) => a + r.ok, 0), classTot) : null;
+  const ta = h("textarea", { class: "code", id: "imp", placeholder: "Illeszd be a diákok eredménykódjait (soronként egyet, vagy szóközzel elválasztva)…", "aria-label": "Eredménykódok beillesztése" });
+  const msg = h("div", { "aria-live": "polite" });
+  if (T.importMsg) { const m = T.importMsg; msg.append(h("div", { class: "row" }, h("span", { class: "pill good", text: m.added + " új" }), m.dup ? h("span", { class: "pill", text: m.dup + " már megvolt" }) : null, m.bad.length ? h("span", { class: "pill bad", text: m.bad.length + " hibás: " + m.bad.slice(0, 3).join(", ") }) : null)); }
+  const imp = h("button", { class: "btn", type: "button", on: { click: () => importCodes(ta.value) } }, "Betöltés");
+  const tbl = h("table", { class: "res" },
+    h("thead", {}, h("tr", {}, h("th", { text: "Diák" }), pack.modules.map((m, i) => h("th", { title: m.title, text: (i + 1) + ". " + m.title.replace(/^Pápaság és császárság/, "Pápaság–császárság").slice(0, 22) })), h("th", { text: "Kész" }), h("th", { text: "Alap %" }), h("th", { text: "Extra pont" }), h("th", { text: "Összesített %" }), h("th", { text: "" }))),
+    h("tbody", {}, rows.map(r => h("tr", {}, h("td", {}, h("b", { text: r.id }), r.name ? " " + r.name : ""),
+      pack.modules.map(m => { const c = r.mods[m.id]; return h("td", {}, c ? h("span", { class: "cell " + cellClass(c.p) }, c.p + "%", c.extra ? h("sup", { text: "+" + c.extra }) : null) : h("span", { class: "na", text: "–" })); }),
+      h("td", { text: r.n + "/" + pack.modules.length }), h("td", {}, r.p == null ? h("span", { class: "na", text: "–" }) : h("span", { class: "cell " + cellClass(r.p), text: r.p + "%" })),
+      h("td", { text: r.n ? String(r.extra) : "–" }), h("td", { text: r.pe == null ? "–" : r.pe + "%" }),
+      h("td", {}, r.p != null && r.p >= set.threshold ? h("span", { class: "pill gold", text: "ötös" }) : null))),
+      h("tr", { class: "avg" }, h("td", { text: "Osztályátlag" }), pack.modules.map(m => h("td", { text: avg(m.id) == null ? "–" : avg(m.id) + "%" })), h("td", { text: "" }), h("td", { text: classAvg == null ? "–" : classAvg + "%" }), h("td", { text: "" }), h("td", { text: "" }), h("td", { text: "" }))));
+  const tsv = () => ["Azonosító\tNév\t" + pack.modules.map(m => m.title + " %").join("\t") + "\tKész modul\tAlap %\tExtra pont\tÖsszesített %",
+    ...rows.map(r => [r.id, r.name, ...pack.modules.map(m => r.mods[m.id] ? r.mods[m.id].p : ""), r.n, r.p ?? "", r.extra, r.pe ?? ""].join("\t"))].join("\n");
+  const cpmsg = h("span", { class: "muted" });
+  const stored = T.store === "db" ? "Az eredmények a Claude-fiókodban tárolódnak." : "Az eredmények ebben a böngészőben tárolódnak. Más eszközön nem látszanak.";
+  return h("div", { class: "stack" },
+    S.packs.length > 1 ? h("div", { class: "ctl" }, h("label", {}, "Téma", h("select", { on: { change: e => { T.pack = e.target.value; drawTeacher(); } } }, S.packs.map(p => h("option", { value: p.id, selected: p.id === pack.id }, p.title))))) : null,
+    h("div", { class: "tiles" }, h("div", { class: "tile" }, h("b", { text: sent.length + "/" + S.roster.students.length }), h("span", { text: "diák küldött eredményt" })),
+      h("div", { class: "tile" }, h("b", { text: classAvg == null ? "–" : classAvg + "%" }), h("span", { text: "osztály alap átlaga" })),
+      h("div", { class: "tile" }, h("b", { text: String(Object.keys(T.data.entries).filter(k => T.data.entries[k].pack === pack.id).length) }), h("span", { text: "beolvasott modulkód" }))),
+    h("div", { class: "card stack" }, h("h3", { text: "Eredménykódok beolvasása" }), ta, h("div", { class: "row" }, imp, msg)),
+    h("div", { class: "ctl" },
+      h("label", {}, "Több kísérlet esetén", h("select", { on: { change: e => { set.policy = e.target.value; teacherSave(); drawTeacher(); } } }, [["first", "az első számít"], ["best", "a legjobb számít"], ["last", "az utolsó számít"]].map(([v, t]) => h("option", { value: v, selected: set.policy === v }, t)))),
+      h("label", {}, "Ötös ponthatár (alap %)", h("input", { type: "number", min: "0", max: "100", value: set.threshold, on: { change: e => { set.threshold = Math.max(0, Math.min(100, +e.target.value || 0)); teacherSave(); drawTeacher(); } } })),
+      h("label", {}, "Rendezés", h("select", { on: { change: e => { T.sort = e.target.value; drawTeacher(); } } }, [["id", "azonosító"], ["name", "név"], ["p", "alap %"], ["extra", "extra pont"]].map(([v, t]) => h("option", { value: v, selected: T.sort === v }, t)))),
+      h("label", { class: "row", style: "flex-direction:row;align-items:center;gap:8px" }, h("input", { type: "checkbox", checked: T.onlySent, on: { change: e => { T.onlySent = e.target.checked; drawTeacher(); } } }), "csak a beküldők")),
+    h("div", { class: "tscroll" }, tbl),
+    h("div", { class: "row" }, h("button", { class: "btn quiet", type: "button", on: { click: async () => { cpmsg.textContent = (await copyText(tsv())) ? "Táblázat kimásolva, beilleszthető Excelbe vagy Google Táblázatba." : "A másolás nem sikerült."; } } }, "Táblázat másolása"), cpmsg),
+    h("p", { class: "muted", text: "Alap %: a helyes alapkérdések aránya a kitöltött modulokban. Összesített %: az extra pontokkal együtt, az alap maximumhoz mérve, így 100% fölé is mehet. " + stored }),
+    h("div", { class: "row" }, T.wipe ? [h("span", { class: "pill bad", text: "Biztosan törlöd az összes beolvasott eredményt?" }), h("button", { class: "btn small", type: "button", on: { click: () => { T.data.entries = {}; T.wipe = false; T.importMsg = null; teacherSave(); drawTeacher(); } } }, "Igen, törlés"), h("button", { class: "btn quiet small", type: "button", on: { click: () => { T.wipe = false; drawTeacher(); } } }, "Mégsem")]
+      : h("button", { class: "btn quiet small", type: "button", on: { click: () => { T.wipe = true; drawTeacher(); } } }, "Beolvasott eredmények törlése")));
+}
+function importCodes(text) {
+  const toks = text.split(/\s+/).filter(Boolean); let added = 0, dup = 0; const bad = [];
+  toks.forEach(t => {
+    const r = parseCode(t);
+    if (r.err) { bad.push(t.slice(0, 12) + "… (" + r.err + ")"); return; }
+    const e = r.e; if (!S.roster.students.some(s => s.id === e.sid)) { bad.push(t.slice(0, 12) + "… (ismeretlen diák)"); return; }
+    const key = [e.sid, e.pack, e.mod, e.ts].join("|");
+    if (T.data.entries[key]) dup++; else { T.data.entries[key] = e; added++; }
+  });
+  T.importMsg = { added, dup, bad }; teacherSave(); drawTeacher();
+}
+function tabQuestions() {
+  const pack = curPack(); const ch = chosenEntries(pack.id);
+  const stat = {}; // id → [n, ok]
+  Object.values(ch).forEach(mm => Object.values(mm).forEach(e => [...e.n, ...e.b, ...e.h].forEach(([id, o]) => { const s = (stat[id] ||= [0, 0]); s[0]++; s[1] += o; })));
+  const kindName = { normal: "alap", source: "forrás", bonus: "bónusz", hard: "nehéz" };
+  const blocks = pack.modules.map(m => h("div", { class: "card" }, h("h3", { text: m.title }), h("div", { class: "muted", text: Object.entries(m.bank).map(([k, l]) => kindName[k] + ": " + l.length).join(" · ") + " · húzás: " + (pack.draw.normal + pack.draw.source) + " alap, " + pack.draw.bonus + " bónusz, " + pack.draw.hard + " nehéz" }),
+    Object.entries(m.bank).flatMap(([k, l]) => l.map(q => { const s = stat[q.id]; return h("div", { class: "qrow" }, h("div", {}, h("span", { class: "pill " + (k === "hard" ? "bad" : k === "bonus" ? "gold" : k === "source" ? "warn" : ""), text: kindName[k] }), " ", h("b", { text: q.q }), q.source ? h("div", { class: "muted", text: "Forrás: " + q.source.title }) : null, h("div", { class: "qa", text: "Helyes: " + answerText(q) }), h("small", { class: "muted", text: q.ref })),
+      h("div", {}, s ? [h("b", { text: pct(s[1], s[0]) + "%" }), h("span", { class: "muted", text: " (" + s[0] + " válasz)" }), h("div", { class: "meter" }, h("i", { style: "width:" + pct(s[1], s[0]) + "%" }))] : h("span", { class: "muted", text: "még nincs adat" }))); }))));
+  return h("div", { class: "stack" }, S.packs.length > 1 ? h("div", { class: "ctl" }, h("label", {}, "Téma", h("select", { on: { change: e => { T.pack = e.target.value; drawTeacher(); } } }, S.packs.map(p => h("option", { value: p.id, selected: p.id === pack.id }, p.title))))) : null,
+    h("p", { class: "muted", text: "A teljes kérdésbank a helyes válaszokkal. A jobb oldali sáv azt mutatja, a beolvasott eredmények szerint a diákok hány százaléka válaszolt jól az adott kérdésre." }), blocks);
+}
+function tabNames() {
+  const inputs = S.roster.students.map(st => h("label", {}, h("b", { text: st.id }), h("input", { type: "text", value: T.data.names[st.id] || "", "aria-label": st.id + " neve", on: { change: e => { const v = e.target.value.trim(); if (v) T.data.names[st.id] = v; else delete T.data.names[st.id]; teacherSave(); } } })));
+  return h("div", { class: "stack" }, h("p", { class: "muted", text: "A diákok névtelen azonosítóval (S01…) lépnek be. Itt rendelheted hozzá a neveket, csak neked látszanak." + (T.store === "db" ? "" : " A nevek ebben a böngészőben tárolódnak.") }), h("div", { class: "names" }, inputs));
+}
+const SCHEMA = `{
+ "id": "uj-tema", "title": "Téma címe", "grade": "9. évfolyam",
+ "draw": { "normal": 3, "source": 1, "bonus": 1, "hard": 1 },
+ "points": { "normal": 1, "bonus": 1, "hard": 2 },
+ "modules": [{
+   "id": "m1", "title": "Modul címe", "subtitle": "Alcím",
+   "bank": {
+     "normal": [ { "id": "m1n1", "type": "mc", "q": "Kérdés?", "options": ["helyes","rossz","rossz","rossz"], "answer": 0, "explain": "Rövid magyarázat.", "ref": "tk. 12. o." } ],
+     "source": [ { "id": "m1s1", "type": "mc", "q": "…", "options": ["…"], "answer": 0, "explain": "…", "ref": "…",
+                   "source": { "title": "…", "text": "„idézet”", "cite": "szerző, év" } } ],
+     "bonus":  [ ... ],
+     "hard":   [ { "id": "m1h1", "type": "multi", "q": "…", "options": ["…","…","…"], "answers": [0, 2], "explain": "…", "ref": "…" } ]
+   }
+ }]
+}
+Kérdéstípusok: "mc" (4 válasz, "answer": index), "tf" (igaz/hamis, "answer": true/false),
+"multi" (több jó válasz, "answers": [indexek]), "match" (párosítás, "pairs": [["bal","jobb"], …]).
+Opcionális mezők: "img" (képfájl útvonala), "source" (idézet vagy "table": {"head": [...], "rows": [[...]]}).`;
+function tabNew() {
+  const prompt = "Készíts a Történelem tesztmotor számára új tananyagcsomagot ebből az anyagból: [vázlat/tankönyv/prezentáció csatolva]. Modulok: [felsorolás]. Modulonként legyen kérdésbank: 7–8 alap, 3 forrásos, 3–4 bónusz és 3–4 nehéz kérdés, magyarázattal és forrásmegjelöléssel (ref).";
+  const ta = h("textarea", { class: "code", readonly: true }); ta.value = prompt; const msg = h("span", { class: "muted" });
+  return h("div", { class: "stack" },
+    h("div", { class: "card stack" }, h("h3", { text: "Új téma hozzáadása" }),
+      h("p", { text: "Minden téma egy külön tananyagcsomag (JSON fájl). A tesztmotor kódja nem változik, a belépési kódok, a diákok és az eredmények feldolgozása ugyanaz marad. Új témánál az új csomagot kell közzétenni, és bekerül a témaválasztóba." }),
+      h("p", { class: "muted", text: "Legegyszerűbb mód: ebben a beszélgetésben kérd meg Claude-ot, hogy készítsen új csomagot a feltöltött vázlatodból és tankönyvedből, például így:" }), ta,
+      h("div", { class: "row" }, h("button", { class: "btn", type: "button", on: { click: async () => { msg.textContent = (await copyText(ta.value, ta)) ? "Kimásolva." : "Jelöld ki a szöveget, és másold ki kézzel."; } } }, "Kérés másolása"), msg)),
+    h("div", { class: "card stack" }, h("h3", { text: "A csomag felépítése" }), h("pre", { class: "schema", text: SCHEMA })));
+}
+
+boot();
+</script>
+</body>
+</html>

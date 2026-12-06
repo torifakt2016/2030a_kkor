@@ -1,0 +1,1635 @@
+{
+ "id": "kozepkori-egyhaz",
+ "title": "A középkori egyház",
+ "grade": "9. évfolyam",
+ "draw": {
+  "normal": 3,
+  "source": 1,
+  "bonus": 1,
+  "hard": 1
+ },
+ "points": {
+  "normal": 1,
+  "bonus": 1,
+  "hard": 2
+ },
+ "modules": [
+  {
+   "id": "m1",
+   "title": "Szerzetesrendek",
+   "subtitle": "Remeték, bencések, koldulórendek",
+   "bank": {
+    "normal": [
+     {
+      "id": "m1n1",
+      "type": "mc",
+      "q": "Kik voltak a remeték?",
+      "options": [
+       "A világtól elvonult aszkéták, akik magányosan vagy kis közösségben éltek",
+       "Oszlopon élő szentek",
+       "A városokban koldulásból élő testvérek",
+       "A kolostor falába befalazott szerzetesek"
+      ],
+      "answer": 0,
+      "explain": "A remeték a világtól visszavonult aszkéták. Az oszlopon élők a stiliták, a befalazottak a reclusi.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m1n2",
+      "type": "mc",
+      "q": "Melyik rend az egyetlen keleti szerzetesrend, és ki az alapítója?",
+      "options": [
+       "Baziliták – Szent Vazul",
+       "Bencések – Szent Benedek",
+       "Ferencesek – Assisi Szent Ferenc",
+       "Domonkosok – Szent Domonkos"
+      ],
+      "answer": 0,
+      "explain": "A keleti szerzetesek ma is Szent Vazul reguláját követik. A baziliták városiak voltak, kórházakat, árvaházakat, iskolákat tartottak fenn.",
+      "ref": "vázlat (bal), tk. 89. o."
+     },
+     {
+      "id": "m1n3",
+      "type": "mc",
+      "q": "Mikor és hol alapította Szent Benedek a nyugati kereszténység első szerzetesrendjét?",
+      "options": [
+       "529, Monte Cassino",
+       "910, Cluny",
+       "1054, Konstantinápoly",
+       "1215, Párizs"
+      ],
+      "answer": 0,
+      "explain": "A bencés rend 529-ben, Monte Cassinón alakult. Cluny 910-ben indult, az már a bencés reform.",
+      "ref": "vázlat (bal), tk. 89. o."
+     },
+     {
+      "id": "m1n4",
+      "type": "mc",
+      "q": "Mit jelent a bencések jelmondata, az „Ora et labora”?",
+      "options": [
+       "Imádkozz és dolgozz!",
+       "Tanulj és taníts!",
+       "Hallgass és engedelmeskedj!",
+       "Kolduljatok és prédikáljatok!"
+      ],
+      "answer": 0,
+      "explain": "A regula az imádság (zsolozsma) és a fizikai munka egyensúlyára épült.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m1n5",
+      "type": "mc",
+      "q": "Melyik NEM tartozik a szerzetesek hármas fogadalma közé?",
+      "options": [
+       "Tudományművelés",
+       "Szegénység",
+       "Tisztaság",
+       "Engedelmesség"
+      ],
+      "answer": 0,
+      "explain": "A fogadalom (evangéliumi tanácsok): szegénység, tisztaság, engedelmesség.",
+      "ref": "vázlat (bal), tk. 89. o."
+     },
+     {
+      "id": "m1n6",
+      "type": "match",
+      "q": "Párosítsd a rendet az alapítójával!",
+      "pairs": [
+       [
+        "baziliták",
+        "Szent Vazul"
+       ],
+       [
+        "bencések",
+        "Szent Benedek"
+       ],
+       [
+        "ferencesek",
+        "Assisi Szent Ferenc"
+       ],
+       [
+        "domonkosok",
+        "Szent Domonkos"
+       ]
+      ],
+      "explain": "Vazul (4. sz.), Benedek (529), Ferenc és Domonkos (13. sz. eleje).",
+      "ref": "vázlat (bal), tk. 89–90. o."
+     },
+     {
+      "id": "m1n7",
+      "type": "mc",
+      "q": "Melyik rend tagjai közül kerültek ki leggyakrabban a pápa által megbízott inkvizítorok?",
+      "options": [
+       "A domonkosok",
+       "A bencések",
+       "A baziliták",
+       "A ciszterciek"
+      ],
+      "answer": 0,
+      "explain": "A domonkosok az egyetemeken, az eretnekek ellen és az inkvizícióban játszottak szerepet. A ferencesek inkább a városi szegények között.",
+      "ref": "vázlat (bal), tk. 90. o."
+     },
+     {
+      "id": "m1n8",
+      "type": "mc",
+      "q": "Hogyan nevezzük az ilyen, a képen látható oszlopon élő szenteket?",
+      "options": [
+       "Stiliták",
+       "Reclusi",
+       "Baziliták",
+       "Akoiméták"
+      ],
+      "answer": 0,
+      "explain": "A stiliták (oszloposszentek) a szélsőséges aszkézis képviselői. A reclusi a befalazottak.",
+      "ref": "vázlat (bal)",
+      "img": "img/stilita.jpg"
+     }
+    ],
+    "source": [
+     {
+      "id": "m1s1",
+      "type": "mc",
+      "q": "A forrás alapján hogyan biztosították megélhetésüket a ferencesek?",
+      "options": [
+       "Alamizsnát, adományokat gyűjtöttek, saját vagyonuk nem volt",
+       "Földbirtokaik jövedelméből éltek",
+       "Egyetemi tandíjakból",
+       "A kolostoraik mezőgazdasági termékeinek eladásából"
+      ],
+      "answer": 0,
+      "explain": "A szöveg tiltja a birtoklást (se ház, se föld), és az alamizsnagyűjtést írja elő.",
+      "ref": "tk. 90. o.",
+      "source": {
+       "title": "A ferences regula (1223)",
+       "text": "„A testvérek semmit se sajátítsanak ki, se házat, se földet, se más egyebet. És mint zarándokok és jövevények, akik szegénységben és alázatosságban szolgálnak e világon az Úrnak, menjenek bizalommal alamizsnát gyűjteni.”",
+       "cite": "A III. Honorius pápa által megerősített ferences regula, 1223 (tk. 90. o.)"
+      }
+     },
+     {
+      "id": "m1s2",
+      "type": "mc",
+      "q": "Melyik jellemző NEM olvasható ki Szent Domonkos szavaiból?",
+      "options": [
+       "A szerzetesek a kolostor falai közé zárkózva élnek",
+       "A szerzetesek gyalog járnak",
+       "A szerzetesek arany és ezüst nélkül élnek",
+       "A szerzetesek tanítanak és példát mutatnak"
+      ],
+      "answer": 0,
+      "explain": "A forrás vándorló, tanító, szegény életmódot ír le, ez a koldulórendek jellemzője.",
+      "ref": "vázlat (bal)",
+      "source": {
+       "title": "Szent Domonkos szavai",
+       "text": "„… hogy a gonoszság száját befoghassuk, a jó Mester példáját követve kell cselekedni és tanítani, alázatosságban mutatkozni, gyalogszerrel járni, arany és ezüst nélkül élni, egyszóval mindenben az apostoli életet utánozni.”",
+       "cite": "Szent Domonkos (vázlat, órai prezentáció)"
+      }
+     },
+     {
+      "id": "m1s3",
+      "type": "mc",
+      "q": "Melyik szerzetesi eszmény megsértését kifogásolja Szent Bernát?",
+      "options": [
+       "A szegénységét, az egyszerű életmódot",
+       "A tisztaságét",
+       "A helybenmaradásét",
+       "Az engedelmességét"
+      ],
+      "answer": 0,
+      "explain": "Bernát a pazarló étkezést, a fényűzést és az apátok kíséretét bírálja: ez a gazdag, elpuhult bencés kolostorok ellen indult reformok (pl. ciszterciek) hátterét mutatja.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Szent Bernát egyes szerzetesekről",
+       "text": "„Étkezésnél az egyik fogást a másik után tálaljátok fel. […] Láttam egy apátot, akit több mint hatvan lovas követett. […] Az Egyház ragyog az épületeiben, de meghal a szegény emberek lelkében…”",
+       "cite": "Szent Bernát írta egyes elpuhult szerzetesekről (órai prezentáció)"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "m1b1",
+      "type": "mc",
+      "q": "Miben különböztek gazdaságilag a koldulórendek a korábbi rendektől (pl. a bencésektől)?",
+      "options": [
+       "Nem volt földbirtokuk, adományokból éltek",
+       "Nagyobb földbirtokaik voltak, mint a bencéseknek",
+       "Kizárólag az egyetemek tandíjából éltek",
+       "Az uralkodó fizette őket"
+      ],
+      "answer": 0,
+      "explain": "A koldulórendek városokban éltek, és soha nem gazdagodtak meg annyira, mint a bencések.",
+      "ref": "tk. 90. o."
+     },
+     {
+      "id": "m1b2",
+      "type": "mc",
+      "q": "Melyik rend kapta nevét az első kolostoráról, Cîteaux-ról, és mi volt a célja?",
+      "options": [
+       "Ciszterciek – visszatérés a benedeki regula egyszerűségéhez és a fizikai munkához",
+       "Premontreiek – a lelkipásztorkodás lakott települések közelében",
+       "Domonkosok – az eretnekek elleni prédikálás",
+       "Baziliták – kórházak és árvaházak fenntartása"
+      ],
+      "answer": 0,
+      "explain": "A meggazdagodó bencésekkel szemben a ciszterciek a regula szellemét akarták visszaállítani. A premontreiek más rend (Szent Ágoston reguláját követték).",
+      "ref": "tk. 90. o."
+     },
+     {
+      "id": "m1b3",
+      "type": "mc",
+      "q": "Melyik országot hívták kolostorhálózata miatt a „szentek és tudósok szigetének”, és ki szervezte a hálózatot?",
+      "options": [
+       "Írország – Szent Patrik",
+       "Anglia – Szent Benedek",
+       "Franciaország – Szent Márton",
+       "Egyiptom – Szent Antal"
+      ],
+      "answer": 0,
+      "explain": "Szent Patrik (+461) kolostorhálózatot hozott létre Írországban.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m1b4",
+      "type": "mc",
+      "q": "A képen szerzetesek dolgoznak a mezőn. A vázlat szerint hány óra fizikai munka és hány óra zsolozsma jutott a bencések napjára?",
+      "options": [
+       "6 óra munka, 3,5 óra zsolozsma",
+       "3,5 óra munka, 6 óra zsolozsma",
+       "12 óra munka, 1 óra zsolozsma",
+       "8 óra munka, 8 óra zsolozsma"
+      ],
+      "answer": 0,
+      "explain": "A fizikai munka így nem engedett túlzott aszkézist.",
+      "ref": "vázlat (bal)",
+      "img": "img/bencesmunka.jpg"
+     },
+     {
+      "id": "m1b5",
+      "type": "match",
+      "q": "Párosítsd a jelmondatot a rendhez!",
+      "pairs": [
+       [
+        "Ora et labora!",
+        "bencések"
+       ],
+       [
+        "Ardere et lucere! (Lángolj és világíts!)",
+        "ciszterciek"
+       ],
+       [
+        "Pax et bonum! (Békét és jót!)",
+        "ferencesek"
+       ],
+       [
+        "Laudare, benedicere, praedicare (dicsérni, áldani, prédikálni)",
+        "domonkosok"
+       ]
+      ],
+      "explain": "A jelmondatok a rendek lelkiségét foglalják össze.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "m1h1",
+      "type": "multi",
+      "q": "Melyek igazak Szent Benedekre? (Jelöld be az összes igazat!)",
+      "options": [
+       "Nursiában született",
+       "Subiaco mellett három évig egy barlangban élt és vezekelt",
+       "A vicovarói szerzetesek szigorúsága miatt meg akarták mérgezni",
+       "Szegény szüleit hagyva tengeri rablók hurcolták Írországba",
+       "1219-ben eljutott az egyiptomi szultánhoz"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Az Írországba hurcolt Patrik, az egyiptomi szultánnál járó pedig Szent Ferenc.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m1h2",
+      "type": "match",
+      "q": "Párosítsd a szentet a hozzá kapcsolódó adattal!",
+      "pairs": [
+       [
+        "Szent Antal",
+        "105 évesen halt meg (+356), köré tanítványok telepedtek"
+       ],
+       [
+        "Szent Pakhomiosz",
+        "közösségi szerzetesség, fontos az engedelmesség (+346)"
+       ],
+       [
+        "Szent Simeon",
+        "30 évig élt magas oszlopon (+459)"
+       ],
+       [
+        "Szent Márton",
+        "temetésén 2000 szerzetes volt jelen (387)"
+       ]
+      ],
+      "explain": "A korai keleti és nyugati szerzetesség híres alakjai.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m1h3",
+      "type": "mc",
+      "q": "Ki volt az a kasztíliai származású rendalapító, akit III. Ince a kun misszió helyett az albigensekhez küldött, és akinek anyja álmában fáklyás kutyát látott?",
+      "options": [
+       "Szent Domonkos",
+       "Szent Ferenc",
+       "Szent Benedek",
+       "Szent Patrik"
+      ],
+      "answer": 0,
+      "explain": "Rendjük neve a „Domini canes” (az Úr kutyái) szójátékra is utal.",
+      "ref": "vázlat (jobb)"
+     }
+    ]
+   },
+   "tag": "Ora et labora",
+   "icon": "book"
+  },
+  {
+   "id": "m2",
+   "title": "Keleti és nyugati egyház",
+   "subtitle": "Egyházszakadás, hierarchia, Pápai Állam",
+   "bank": {
+    "normal": [
+     {
+      "id": "m2n1",
+      "type": "mc",
+      "q": "Az öt fő egyházi központból az arab terjeszkedés után melyik kettő maradt meg?",
+      "options": [
+       "Róma és Konstantinápoly (Bizánc)",
+       "Róma és Jeruzsálem",
+       "Alexandria és Antiochia",
+       "Konstantinápoly és Alexandria"
+      ],
+      "answer": 0,
+      "explain": "A két megmaradt központ eltérő fejlődése később konfliktusokhoz vezetett.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m2n2",
+      "type": "mc",
+      "q": "Mit jelent a cezaropapizmus?",
+      "options": [
+       "A császár erős felügyelete az egyház fölött",
+       "A pápa uralma a császár fölött",
+       "Az egyház teljes függetlensége az államtól",
+       "A papok házasodási joga"
+      ],
+      "answer": 0,
+      "explain": "Keleten jellemző: a bizánci császár irányítja az egyházat.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m2n3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Nyugaton a pápaság az államtól való függetlenségre törekedett, keleten viszont erős császári felügyelet alatt állt az egyház.",
+      "answer": true,
+      "explain": "Keleten cezaropapizmus, nyugaton pápai függetlenségre törekvés.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m2n4",
+      "type": "mc",
+      "q": "Melyik évben közösítette ki kölcsönösen egymást a római és a konstantinápolyi egyház?",
+      "options": [
+       "1054",
+       "962",
+       "1077",
+       "1122"
+      ],
+      "answer": 0,
+      "explain": "1054-ben vált ketté a kereszténység katolikus és ortodox egyházra.",
+      "ref": "tk. 88. o."
+     },
+     {
+      "id": "m2n5",
+      "type": "match",
+      "q": "Melyik egyházra igaz? Párosítsd!",
+      "pairs": [
+       [
+        "Latin az egyházi nyelv",
+        "katolikus"
+       ],
+       [
+        "Házas férfit is pappá szentelhetnek",
+        "ortodox"
+       ],
+       [
+        "Kovásztalan ostyát használnak",
+        "katolikus"
+       ],
+       [
+        "Önálló, „nemzeti” egyházak",
+        "ortodox"
+       ]
+      ],
+      "explain": "A katolikus egyház központosított, latin nyelvű, a papokra is vonatkozik a cölibátus. Az ortodoxoknál házas férfit is pappá szentelhetnek (felszentelés után már nem házasodhat).",
+      "ref": "tk. 88. o."
+     },
+     {
+      "id": "m2n6",
+      "type": "mc",
+      "q": "Kitől kapta a pápa a Pápai Államot alkotó területet?",
+      "options": [
+       "A frankoktól",
+       "A longobárdoktól",
+       "A bizánci császártól",
+       "A német-római császártól"
+      ],
+      "answer": 0,
+      "explain": "A frankok által adott közép-itáliai területekből jött létre a Pápai (Egyházi) Állam.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m2n7",
+      "type": "mc",
+      "q": "Melyik sorrend adja meg helyesen a katolikus egyházi hierarchiát felülről lefelé?",
+      "options": [
+       "pápa – érsek – püspök – főesperes – plébános",
+       "pápa – püspök – érsek – plébános – főesperes",
+       "érsek – pápa – püspök – plébános – főesperes",
+       "pápa – érsek – főesperes – püspök – plébános"
+      ],
+      "answer": 0,
+      "explain": "Egyháztartomány (érsek), egyházmegye (püspök), esperesi kerület (főesperes), plébánia (plébános).",
+      "ref": "tk. 88. o."
+     }
+    ],
+    "source": [
+     {
+      "id": "m2s1",
+      "type": "mc",
+      "q": "A táblázat alapján melyik állítás igaz a cölibátusra?",
+      "options": [
+       "A katolikus egyházban a papokra is vonatkozik, az ortodoxban csak a szerzetesekre és a püspökökre (házas férfit is pappá szentelhetnek)",
+       "Mindkét egyházban csak a püspökökre vonatkozik",
+       "Az ortodox egyházban minden papra kötelező",
+       "Egyik egyház sem ismeri"
+      ],
+      "answer": 0,
+      "explain": "Az ortodox egyházban házas férfit is pappá lehet szentelni, de a felszentelés után már nem házasodhat; a püspökök és a szerzetesek nőtlenek.",
+      "ref": "tk. 88. o.",
+      "source": {
+       "title": "Azonosságok és különbségek a katolikus és az ortodox egyház között",
+       "table": {
+        "head": [
+         "",
+         "Katolikus",
+         "Ortodox"
+        ],
+        "rows": [
+         [
+          "Szentlélek",
+          "az Atyától és a Fiútól származik",
+          "az Atyától származik"
+         ],
+         [
+          "Mária és a szentek",
+          "tisztelet, közbenjárók",
+          "tisztelet, közbenjárók"
+         ],
+         [
+          "Egyházszervezet",
+          "egyetlen, központosított egyház",
+          "önálló „nemzeti” egyházak"
+         ],
+         [
+          "Egyházi nyelv",
+          "latin",
+          "görög (majd más nyelvek is)"
+         ],
+         [
+          "Cölibátus",
+          "szerzetesek, püspökök és a papok is nőtlenek",
+          "csak a szerzetesek és a püspökök nőtlenek; házas férfit is pappá szentelhetnek"
+         ],
+         [
+          "Szentáldozás",
+          "kovásztalan ostya",
+          "kovászos kenyér"
+         ]
+        ]
+       },
+       "cite": "tk. 88. o. táblázata alapján"
+      }
+     },
+     {
+      "id": "m2s2",
+      "type": "mc",
+      "q": "A táblázat szerint melyik tanítás közös a két egyházban?",
+      "options": [
+       "Mária és a szentek tisztelete",
+       "A Szentlélek eredete",
+       "A szentáldozás kenyere",
+       "Az egyházi nyelv"
+      ],
+      "answer": 0,
+      "explain": "A különbségek nagy része szertartási jellegű, a Szentlélek eredete teológiai.",
+      "ref": "tk. 88. o.",
+      "source": {
+       "title": "Azonosságok és különbségek a katolikus és az ortodox egyház között",
+       "table": {
+        "head": [
+         "",
+         "Katolikus",
+         "Ortodox"
+        ],
+        "rows": [
+         [
+          "Szentlélek",
+          "az Atyától és a Fiútól származik",
+          "az Atyától származik"
+         ],
+         [
+          "Mária és a szentek",
+          "tisztelet, közbenjárók",
+          "tisztelet, közbenjárók"
+         ],
+         [
+          "Egyházszervezet",
+          "egyetlen, központosított egyház",
+          "önálló „nemzeti” egyházak"
+         ],
+         [
+          "Egyházi nyelv",
+          "latin",
+          "görög (majd más nyelvek is)"
+         ],
+         [
+          "Cölibátus",
+          "szerzetesek, püspökök és a papok is nőtlenek",
+          "csak a szerzetesek és a püspökök nőtlenek; házas férfit is pappá szentelhetnek"
+         ],
+         [
+          "Szentáldozás",
+          "kovásztalan ostya",
+          "kovászos kenyér"
+         ]
+        ]
+       },
+       "cite": "tk. 88. o. táblázata alapján"
+      }
+     },
+     {
+      "id": "m2s3",
+      "type": "mc",
+      "q": "Az ábra szerint ki áll az esperesi kerület élén?",
+      "options": [
+       "A főesperes",
+       "A plébános",
+       "A püspök",
+       "Az érsek"
+      ],
+      "answer": 0,
+      "explain": "A főesperes a plébániákat ellenőrző pap.",
+      "ref": "tk. 88. o.",
+      "source": {
+       "title": "A katolikus egyházi hierarchia",
+       "table": {
+        "head": [
+         "Egység",
+         "Élén"
+        ],
+        "rows": [
+         [
+          "Katolikus egyház",
+          "pápa"
+         ],
+         [
+          "Egyháztartomány",
+          "érsek (metropolita)"
+         ],
+         [
+          "Püspökség (egyházmegye)",
+          "püspök"
+         ],
+         [
+          "Esperesi kerület",
+          "főesperes"
+         ],
+         [
+          "Plébánia",
+          "plébános"
+         ]
+        ]
+       },
+       "cite": "tk. 88. o. ábrája alapján"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "m2b1",
+      "type": "mc",
+      "q": "Kik alkották a pápa tanácsadó testületét, és mit nyertek el a 11. századra?",
+      "options": [
+       "A bíborosok – a pápaválasztás jogát",
+       "A kanonokok – a püspökválasztás jogát",
+       "Az érsekek – az invesztitúra jogát",
+       "A főesperesek – a zsinatösszehívás jogát"
+      ],
+      "answer": 0,
+      "explain": "1059-től a pápát a bíborosok választják.",
+      "ref": "tk. 88. o."
+     },
+     {
+      "id": "m2b2",
+      "type": "mc",
+      "q": "Mi a katolikus és az ortodox egyház eltérő tanítása a Szentlélek eredetéről?",
+      "options": [
+       "A katolikusok szerint az Atyától és a Fiútól, az ortodoxok szerint csak az Atyától származik",
+       "A katolikusok szerint csak az Atyától, az ortodoxok szerint az Atyától és a Fiútól",
+       "Egyik egyház sem tanít a Szentlélekről",
+       "A katolikusok szerint a Fiútól, az ortodoxok szerint az Atyától és a Fiútól"
+      ],
+      "answer": 0,
+      "explain": "Ez teológiai különbség, a többi főleg rituális.",
+      "ref": "tk. 88. o."
+     },
+     {
+      "id": "m2b3",
+      "type": "mc",
+      "q": "Milyen helyzetben volt a konstantinápolyi pátriárka az ortodox egyházban?",
+      "options": [
+       "Csak tekintélyben emelkedett ki a többi önálló patriarkátus közül",
+       "Mindenben irányította a többi pátriárkát",
+       "Ő volt a pápa alárendeltje",
+       "Az uralkodó helyett kormányzott"
+      ],
+      "answer": 0,
+      "explain": "Az ortodox egyház inkább testvéregyházak halmaza.",
+      "ref": "tk. 88. o."
+     }
+    ],
+    "hard": [
+     {
+      "id": "m2h1",
+      "type": "mc",
+      "q": "Hogyan gondolták sokáig a pápa szerepét?",
+      "options": [
+       "Első az egyenlők között",
+       "A püspökök urának",
+       "A császár alattvalójának",
+       "Az egyetemes zsinatok felett álló uralkodónak"
+      ],
+      "answer": 0,
+      "explain": "Az elsőbbség (primátus) eleinte tekintélyi elsőség volt.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m2h2",
+      "type": "mc",
+      "q": "Minek tartotta magát a bizánci császár az egyházban?",
+      "options": [
+       "A külső ügyek püspökének",
+       "A pápa helytartójának",
+       "A pátriárka tanácsadójának",
+       "Szerzetesnek"
+      ],
+      "answer": 0,
+      "explain": "A császár a külső ügyekben irányította az egyházat: ez a cezaropapizmus.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m2h3",
+      "type": "mc",
+      "q": "Minek nevezték a német-római császárt addig, amíg a pápa meg nem koronázta?",
+      "options": [
+       "Német királynak",
+       "Szent császárnak",
+       "Frank hercegnek",
+       "Rómaiak patríciusának"
+      ],
+      "answer": 0,
+      "explain": "A császári cím a pápai koronázással járt együtt.",
+      "ref": "vázlat (jobb)"
+     }
+    ]
+   },
+   "tag": "1054: a nagy szakadás",
+   "icon": "split"
+  },
+  {
+   "id": "m3",
+   "title": "A pápaság a 9–11. században",
+   "subtitle": "Sötét kor, simónia, Cluny, 1059",
+   "bank": {
+    "normal": [
+     {
+      "id": "m3n1",
+      "type": "mc",
+      "q": "Minek nevezik a pápaság 9–10. századi korszakát?",
+      "options": [
+       "Sötét kornak",
+       "Aranykornak",
+       "Avignoni fogságnak",
+       "Reformkornak"
+      ],
+      "answer": 0,
+      "explain": "Az egyházszervezet ekkor a politikai hatalom ellenőrzése alá került.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m3n2",
+      "type": "mc",
+      "q": "Mi a simónia?",
+      "options": [
+       "Egyházi tisztségek adásvétele",
+       "A papok megházasodása",
+       "A világi uralkodó püspökbeiktatása",
+       "A pápa és a császár viszálya"
+      ],
+      "answer": 0,
+      "explain": "A név Simon mágusról származik, aki pénzért akart szent hatalmat vásárolni.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m3n3",
+      "type": "mc",
+      "q": "Mit jelent a világi invesztitúra?",
+      "options": [
+       "Az uralkodó nevezi ki, iktatja be a püspököket",
+       "A pápa választását a bíborosok végzik",
+       "A papok házasságot kötnek",
+       "Az egyház eladja tisztségeit"
+      ],
+      "answer": 0,
+      "explain": "Az egyháziak az uralkodó kezéből kapták hatalmuk jelképeit.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m3n4",
+      "type": "mc",
+      "q": "Melyik NEM tartozott a 9–10. századi egyházi visszaélések közé?",
+      "options": [
+       "A pápa megválasztása a bíborosok által",
+       "Simónia",
+       "Világi invesztitúra",
+       "Papi nősülés"
+      ],
+      "answer": 0,
+      "explain": "A bíborosi pápaválasztás éppen az 1059-es reform eredménye.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m3n5",
+      "type": "mc",
+      "q": "Melyik évtől működött a clunyi reformmozgalom?",
+      "options": [
+       "910-től",
+       "529-től",
+       "962-től",
+       "1054-től"
+      ],
+      "answer": 0,
+      "explain": "Cluny a bencés reform központja lett.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m3n6",
+      "type": "mc",
+      "q": "Kik kaptak jogot az 1059-es lateráni zsinaton a pápaválasztásra?",
+      "options": [
+       "A bíborosok",
+       "A római nemesek",
+       "A német-római császárok",
+       "A püspökök"
+      ],
+      "answer": 0,
+      "explain": "II. Miklós zsinata kizárta a pápaválasztásból a római nemeseket és a császárt.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m3n7",
+      "type": "match",
+      "q": "Párosítsd a fogalmat a jelentésével!",
+      "pairs": [
+       [
+        "simónia",
+        "egyházi tisztségek adásvétele"
+       ],
+       [
+        "világi invesztitúra",
+        "az uralkodó iktatja be a püspököt"
+       ],
+       [
+        "cezaropapizmus",
+        "a császár uralma az egyház fölött"
+       ],
+       [
+        "Cluny",
+        "szigorú szerzetesi életű, a világi és püspöki hatalomtól független mozgalom"
+       ]
+      ],
+      "explain": "A 9–11. századi egyházi problémák és a reform kulcsfogalmai.",
+      "ref": "vázlat (bal)"
+     }
+    ],
+    "source": [
+     {
+      "id": "m3s1",
+      "type": "mc",
+      "q": "Melyik egyházi visszaélést tiltja meg az 1. kánon, és mi a büntetés?",
+      "options": [
+       "A simóniát – a megszerzett méltóság elvesztése",
+       "A papi nősülést – a papság elvesztése",
+       "A világi invesztitúrát – kiközösítés",
+       "Az eretnekséget – száműzetés"
+      ],
+      "answer": 0,
+      "explain": "A pénzért szerzett felszentelést és előléptetést tiltja, és a megszerzett méltóság elvesztésével bünteti.",
+      "ref": "tk. 92. o.",
+      "source": {
+       "title": "Az I. lateráni zsinat kánonjaiból (1123)",
+       "text": "„1. Az Apostoli Szék tekintélyével teljesen megtiltjuk, hogy valakit az Isten Egyházában pénzért szenteljenek fel, vagy léptessenek elő. Ha pedig valaki az Egyházban így szerezte meg a felszentelést vagy az előléptetést, teljességgel el kell vesztenie a megszerzett méltóságot. […] 3. Teljesen megtiltjuk az áldozópapok, diakónusok vagy szubdiakónusok ágyasokkal és feleségekkel való törvénytelen együttélését.”",
+       "cite": "Az I. lateráni zsinat kánonjaiból, 1123 (tk. 92. o.)"
+      }
+     },
+     {
+      "id": "m3s2",
+      "type": "mc",
+      "q": "A 3. kánon melyik elvárást erősíti meg?",
+      "options": [
+       "A papok nőtlenségét (cölibátus)",
+       "A püspökök szabad megválasztását",
+       "A világiak beleszólását az egyház ügyeibe",
+       "A szerzetesek munkáját"
+      ],
+      "answer": 0,
+      "explain": "A zsinat a papi nősülés ellen lépett fel.",
+      "ref": "tk. 92. o.",
+      "source": {
+       "title": "Az I. lateráni zsinat kánonjaiból (1123)",
+       "text": "„1. Az Apostoli Szék tekintélyével teljesen megtiltjuk, hogy valakit az Isten Egyházában pénzért szenteljenek fel, vagy léptessenek elő. […] 3. Teljesen megtiltjuk az áldozópapok, diakónusok vagy szubdiakónusok ágyasokkal és feleségekkel való törvénytelen együttélését.”",
+       "cite": "Az I. lateráni zsinat kánonjaiból, 1123 (tk. 92. o.)"
+      }
+     },
+     {
+      "id": "m3s3",
+      "type": "mc",
+      "q": "Melyik tilalom ellen érvelnek a papok a forrásban?",
+      "options": [
+       "A cölibátus (papi nőtlenség) ellen",
+       "A simónia ellen",
+       "Az invesztitúra ellen",
+       "Az eretnekség ellen"
+      ],
+      "answer": 0,
+      "explain": "A papok a házasságot hozzák fel indokként. A cölibátus megszegése a 9–11. századi egyházi bajok egyike.",
+      "ref": "vázlat (jobb)",
+      "source": {
+       "title": "Nős papok érvei",
+       "text": "„Jobb házasságban élni, mint vágytól égni…” „Családunkat hogy hagyhatnánk…”",
+       "cite": "A papi nősülés védelmében (vázlat, órai prezentáció)"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "m3b1",
+      "type": "mc",
+      "q": "Miért jelentett veszélyt, hogy 962-től a császárok beleszóltak a pápaválasztásba?",
+      "options": [
+       "Cezaropapizmus veszélye: a császár az egyház fölé kerülhet",
+       "A pápa megszűnt római püspök lenni",
+       "A bíborosok elvesztették hivatalukat",
+       "Az egyház elvesztette összes birtokát"
+      ],
+      "answer": 0,
+      "explain": "A pápaság korábban Róma nemesi családjainak játékszere volt.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m3b2",
+      "type": "mc",
+      "q": "Mi volt a clunyi kolostorok különlegessége?",
+      "options": [
+       "Csak a pápa alá tartoztak, függetlenek voltak a világi és püspöki hatalomtól",
+       "A császár nevezte ki az apátjaikat",
+       "A püspökök irányították őket",
+       "Nem éltek szigorú szerzetesi életet"
+      ],
+      "answer": 0,
+      "explain": "A kolostorszövetség szigorú szerzetesi életet és lelkipásztorkodást hirdetett.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m3b3",
+      "type": "mc",
+      "q": "Miért lett a császári hatalom legfőbb támasza az egyházszervezet a 9–10. században?",
+      "options": [
+       "Mert a politikai hatalom ellenőrzése alá került",
+       "Mert az egyház saját hadsereget adott",
+       "Mert a pápa uralkodott a császár helyett",
+       "Mert a szerzetesek minden birtokot elvesztettek"
+      ],
+      "answer": 0,
+      "explain": "Ezért terjedt el a simónia, a világi invesztitúra és a papi nősülés.",
+      "ref": "vázlat (bal)"
+     }
+    ],
+    "hard": [
+     {
+      "id": "m3h1",
+      "type": "multi",
+      "q": "Melyek igazak az 1040-es évek pápai zűrzavarára? (Jelöld be az összes igazat!)",
+      "options": [
+       "IX. Benedek 18 évesen lett pápa",
+       "III. Szilvesztert a tusculumi párt lemondatta",
+       "IX. Benedek lemondott keresztapja javára, aki VI. Gergely lett",
+       "A zavar végén II. Kelemen lett a pápa",
+       "IX. Benedek békésen, megkérdőjelezetlenül uralkodott élete végéig"
+      ],
+      "answers": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explain": "IX. Benedek visszatért, újra követelte a pápaságot, végül II. Kelemen lett a pápa.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m3h2",
+      "type": "mc",
+      "q": "Hány páncélost állítottak ki egyháziak a németek 982-es 2000 fős páncélos seregéből?",
+      "options": [
+       "1510-et",
+       "510-et",
+       "1000-et",
+       "1810-et"
+      ],
+      "answer": 0,
+      "explain": "A német egyházi birtokok a hűbériség miatt katonát is adtak a királynak.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m3h3",
+      "type": "mc",
+      "q": "Melyik bibliai történetből ered a simónia elnevezése?",
+      "options": [
+       "Simon mágus pénzzel akarta megvásárolni az apostoli hatalmat",
+       "A tékozló fiú példázatából",
+       "Júdás elárulta Krisztust",
+       "Péter apostol megtagadta Jézust"
+      ],
+      "answer": 0,
+      "explain": "Csel 8, 9–24: Simon mágus pénzért akart szent hatalmat kapni.",
+      "ref": "vázlat (jobb)"
+     }
+    ]
+   },
+   "tag": "Sötét kor és Cluny",
+   "icon": "key"
+  },
+  {
+   "id": "m4",
+   "title": "Pápaság és császárság 1.",
+   "subtitle": "Az invesztitúraharc",
+   "bank": {
+    "normal": [
+     {
+      "id": "m4n1",
+      "type": "mc",
+      "q": "Ki volt a pápa az invesztitúraharc kezdetén, 1073–1085 között?",
+      "options": [
+       "VII. Gergely",
+       "II. Miklós",
+       "III. Ince",
+       "III. Sándor"
+      ],
+      "answer": 0,
+      "explain": "Cluny-i szerzetes volt, a gregorián reform névadója.",
+      "ref": "vázlat (bal), tk. 89. o."
+     },
+     {
+      "id": "m4n2",
+      "type": "mc",
+      "q": "Melyik uralkodóval állt szemben VII. Gergely?",
+      "options": [
+       "IV. Henrikkel",
+       "I. Barbarossa Frigyessel",
+       "III. Ottóval",
+       "V. Henrikkel"
+      ],
+      "answer": 0,
+      "explain": "V. Henrik már a wormsi konkordátum idején uralkodott.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m4n3",
+      "type": "mc",
+      "q": "Melyik NEM tartozott VII. Gergely vezéreszméi közé?",
+      "options": [
+       "Cezaropapizmus",
+       "Szent papság",
+       "Szabad Egyház",
+       "Monarchia Christi"
+      ],
+      "answer": 0,
+      "explain": "A cezaropapizmus éppen az, ami ellen a pápa fellépett.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m4n4",
+      "type": "mc",
+      "q": "Mit jelent a „Canossa-járás” (1077)?",
+      "options": [
+       "IV. Henrik bűnbánóként a pápához ment a kiátkozás visszavonásáért",
+       "IV. Henrik legyőzte a pápát",
+       "A pápa a császár előtt térdelt",
+       "A két fél Wormsban megegyezett"
+      ],
+      "answer": 0,
+      "explain": "A pápa a szőrcsuhás, bűnbánó uralkodót feloldozta.",
+      "ref": "vázlat, tk. 89. o."
+     },
+     {
+      "id": "m4n5",
+      "type": "mc",
+      "q": "Melyik évben kötötték a wormsi konkordátumot?",
+      "options": [
+       "1122",
+       "1059",
+       "1077",
+       "1176"
+      ],
+      "answer": 0,
+      "explain": "Ez zárta le az invesztitúraharcot.",
+      "ref": "vázlat (bal), tk. 89. o."
+     },
+     {
+      "id": "m4n6",
+      "type": "mc",
+      "q": "Mi volt a wormsi konkordátum lényege?",
+      "options": [
+       "Az invesztitúra jogát megosztották: az egyháziak választanak, az uralkodó a jogarral a hűbérbirtokokat adja át",
+       "A császár megkapta a pápaválasztás jogát",
+       "A pápa letehette a császárt",
+       "Eltörölték az egyházi hűbérbirtokokat"
+      ],
+      "answer": 0,
+      "explain": "Az uralkodó nem a gyűrűvel és pásztorbottal, hanem a jogarral nyújtotta át a birtokot.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m4n7",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A Dictatus Papae szerint a pápának jogában áll császárokat letenni.",
+      "answer": true,
+      "explain": "A 12. pont mondja ki.",
+      "ref": "vázlat (bal), tk. 89. o."
+     },
+     {
+      "id": "m4n8",
+      "type": "mc",
+      "q": "Melyik eseményt ábrázolja a festmény: a trónon ülő VII. Gergely és a térdelő IV. Henrik?",
+      "options": [
+       "Canossa, 1077",
+       "Worms, 1122",
+       "Legnano, 1176",
+       "Clermont, 1095"
+      ],
+      "answer": 0,
+      "explain": "A festmény Michael Pacher oltárképe (1453 előtt).",
+      "ref": "órai prezentáció",
+      "img": "img/pacher.jpg"
+     }
+    ],
+    "source": [
+     {
+      "id": "m4s1",
+      "type": "mc",
+      "q": "Melyik pont alapján oldozhatta fel VII. Gergely IV. Henrik alattvalóit a hűségeskü alól?",
+      "options": [
+       "A 27. pont",
+       "A 2. pont",
+       "A 9. pont",
+       "A 22. pont"
+      ],
+      "answer": 0,
+      "explain": "A 27. pont: a gonoszoknak tett hűségeskütől az alattvalókat feloldozhatja. A 12. pont a császárok letételéről szól.",
+      "ref": "tk. 89. o.",
+      "source": {
+       "title": "Dictatus Papae (VII. Gergely, 1075)",
+       "text": "„2. Egyedül a római pápát mondják joggal egyetemesnek. 3. Püspököket egyedül ő tehet le, és helyezhet székükbe vissza. […] 9. Egyedül a pápa lábait kötelesek az összes fejedelmek megcsókolni. […] 12. Jogában áll császárokat letenni. […] 19. Senki fölötte nem ítélkezhetik. […] 27. A gonoszoknak tett hűségeskütől az alattvalókat feloldozhatja.”",
+       "cite": "Dictatus Papae, VII. Gergely pápa irata, 1075 (tk. 89. o.)"
+      }
+     },
+     {
+      "id": "m4s2",
+      "type": "mc",
+      "q": "Mit jelent a konkordátum szerint a császár lemondása?",
+      "options": [
+       "Lemond a gyűrűvel és pásztorbottal történő invesztitúráról",
+       "Lemond a koronáról",
+       "Lemond a birodalmi gyűlésekről",
+       "Lemond a hűbérbirtokok adományozásáról"
+      ],
+      "answer": 0,
+      "explain": "A gyűrű és a pásztorbot a lelki hatalom jelképe. A regáliákat a császár a jogarral adta tovább.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "A wormsi konkordátum (1122)",
+       "text": "„Én, Henrik […] minden gyűrűvel és pásztorbottal történő invesztitúráról lemondok, és megengedem, hogy […] minden egyházában kánoni választás és szabad felszentelés legyen […] Én Callixtus püspök […] megengedem, hogy a […] megválasztott pedig a regáliákat a jogar által tőled kapja meg […]”",
+       "cite": "A wormsi konkordátum (2014. májusi emelt szintű érettségi forrása, órai prezentáció)"
+      }
+     },
+     {
+      "id": "m4s3",
+      "type": "mc",
+      "q": "Mit kért IV. Henrik a levelében VII. Gergelytől?",
+      "options": [
+       "Azt, hogy mondjon le a pápai trónról",
+       "Bocsánatot kért a kiközösítésért",
+       "Hűséget esküdött neki",
+       "Támogatást kért az itáliai hadjárathoz"
+      ],
+      "answer": 0,
+      "explain": "A levél a pápa letételét követelte.",
+      "ref": "vázlat (jobb)",
+      "source": {
+       "title": "IV. Henrik levele VII. Gergelynek",
+       "text": "„Én Henrik, Isten kegyelméből való király mondom neked: Szállj le a trónról, szállj le, te örökre elátkozott!”",
+       "cite": "IV. Henrik levele (vázlat, órai prezentáció)"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "m4b1",
+      "type": "mc",
+      "q": "Mi lett az következménye annak, hogy VII. Gergely kiközösítette IV. Henriket?",
+      "options": [
+       "Az alattvalók felmentést kaptak a hűségeskü alól, és felkelés tört ki ellene",
+       "A császárt megkoronázták",
+       "A pápát letették",
+       "A németek behódoltak a pápának"
+      ],
+      "answer": 0,
+      "explain": "Ezért ment 1077-ben Canossába.",
+      "ref": "tk. 89. o."
+     },
+     {
+      "id": "m4b2",
+      "type": "mc",
+      "q": "A Dictatus Papae melyik pontja mondja ki, hogy a pápának jogában áll császárokat letenni?",
+      "options": [
+       "A 12. pont",
+       "A 2. pont",
+       "A 3. pont",
+       "A 27. pont"
+      ],
+      "answer": 0,
+      "explain": "A 3. pont a püspökökről, a 27. a hűségeskü alóli feloldásról szól.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m4b3",
+      "type": "mc",
+      "q": "Vita esetén kinek az oldalára állt az uralkodó a wormsi konkordátum szerint?",
+      "options": [
+       "A pars sanior (a jobbik rész) mellé",
+       "A pápa jelöltje mellé",
+       "A legnagyobb hűbérbirtokos mellé",
+       "A bíborosok mellé"
+      ],
+      "answer": 0,
+      "explain": "A kánoni választás vitás esetén a „jobbik rész” döntött.",
+      "ref": "vázlat (bal)"
+     }
+    ],
+    "hard": [
+     {
+      "id": "m4h1",
+      "type": "multi",
+      "q": "Melyek igazak IV. Henrikre és VII. Gergelyre? (Jelöld be az összes igazat!)",
+      "options": [
+       "IV. Henrik 6 évesen került a trónra",
+       "VII. Gergely Cluny-i vagy hasonló kolostorból származó szerzetes volt",
+       "VII. Gergely 1077-ben Augsburgba tartott, hogy zsinaton ítélkezzen a király és alattvalói között",
+       "IV. Henrik fia, V. Henrik az apja oldalán harcolt a pápa ellen",
+       "VII. Gergely még pápa volt a wormsi konkordátum (1122) idején"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "V. Henrik fellázadt apja ellen, Gergely pedig 1085-ben meghalt.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m4h2",
+      "type": "mc",
+      "q": "Hány nap várakoztatta a pápa a bűnbánó IV. Henriket Canossa várában, mielőtt feloldozta?",
+      "options": [
+       "Három napot",
+       "Egy napot",
+       "Egy hetet",
+       "Negyven napot"
+      ],
+      "answer": 0,
+      "explain": "A pápa dilemmája: tudta, hogy színlelés, de papként feloldozta.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m4h3",
+      "type": "mc",
+      "q": "Melyik zsinat követte 1123-ban a wormsi konkordátumot (az első nyugaton tartott egyetemes zsinat)?",
+      "options": [
+       "Az I. lateráni zsinat",
+       "A IV. lateráni zsinat",
+       "A clermont-i zsinat",
+       "A nicaeai zsinat"
+      ],
+      "answer": 0,
+      "explain": "300 püspök vett részt rajta, IX. egyetemes zsinatnak számít.",
+      "ref": "vázlat (jobb)"
+     }
+    ]
+   },
+   "tag": "Canossa, 1077",
+   "icon": "swords"
+  },
+  {
+   "id": "m5",
+   "title": "Pápaság és császárság 2.",
+   "subtitle": "A 12–13. század: Barbarossa, II. Frigyes, III. Ince",
+   "bank": {
+    "normal": [
+     {
+      "id": "m5n1",
+      "type": "mc",
+      "q": "Melyik császár hat itáliai hadjáratot vezetett a 12. században?",
+      "options": [
+       "I. (Barbarossa) Frigyes",
+       "II. Frigyes",
+       "IV. Henrik",
+       "V. Henrik"
+      ],
+      "answer": 0,
+      "explain": "1152–1190 között uralkodott.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m5n2",
+      "type": "mc",
+      "q": "Kik voltak a guelfek és a ghibellinek?",
+      "options": [
+       "Guelfek: pápapárti polgárok; ghibellinek: császárpárti nemesek",
+       "Guelfek: császárpárti nemesek; ghibellinek: pápapárti polgárok",
+       "Guelfek: a lombard városok; ghibellinek: a normannok",
+       "Guelfek: a bencések; ghibellinek: a ciszterciek"
+      ],
+      "answer": 0,
+      "explain": "Az észak-itáliai városok belső pártjai.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m5n3",
+      "type": "mc",
+      "q": "Melyik észak-itáliai város falait rombolták le 1162-ben?",
+      "options": [
+       "Milánóét",
+       "Rómáét",
+       "Velencéét",
+       "Firenzéét"
+      ],
+      "answer": 0,
+      "explain": "A felkelő várost Barbarossa kiéheztette.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m5n4",
+      "type": "mc",
+      "q": "Hol győzte le 1176-ban a Lombard Liga I. Frigyest?",
+      "options": [
+       "Legnanónál",
+       "Canossánál",
+       "Wormsnál",
+       "Milánónál"
+      ],
+      "answer": 0,
+      "explain": "III. Sándor pápa és a Lombard Liga győzelme.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m5n5",
+      "type": "mc",
+      "q": "Melyik pápa küzdött az erős pápai hatalomért II. Frigyes ellen (a vázlat szerint)?",
+      "options": [
+       "III. Ince",
+       "VII. Gergely",
+       "II. Miklós",
+       "II. Callixtus"
+      ],
+      "answer": 0,
+      "explain": "A császárt többször kiátkozták.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m5n6",
+      "type": "mc",
+      "q": "Mi történt a Német-római Császárságban II. Frigyes halála után?",
+      "options": [
+       "23 évig nem volt császár, majd a Habsburgok következtek (Rudolf, 1273)",
+       "Azonnal Habsburg Rudolf lett a császár",
+       "A pápa lett a császár",
+       "A császárság megszűnt, és Itália egyesült"
+      ],
+      "answer": 0,
+      "explain": "A birodalom szétesett (interregnum).",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m5n7",
+      "type": "tf",
+      "q": "Igaz vagy hamis? II. Frigyes hatalma Szicíliában és Dél-Itáliában erős, a Német-római Császárságban gyenge volt.",
+      "answer": true,
+      "explain": "Ezért tudta a birodalom szétesését nem megakadályozni.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m5n8",
+      "type": "mc",
+      "q": "A kép egy vár, amely egy későbbi uralkodóház nevében él tovább. Melyik családról kapta a nevét (Habichtsburg)?",
+      "options": [
+       "Habsburgok",
+       "Hohenstaufok",
+       "Luxemburgiak",
+       "Árpádok"
+      ],
+      "answer": 0,
+      "explain": "Habsburg Rudolfot 1273-ban választották királlyá.",
+      "ref": "órai prezentáció",
+      "img": "img/habsburg.jpg"
+     }
+    ],
+    "source": [
+     {
+      "id": "m5s1",
+      "type": "mc",
+      "q": "Mit mutat a táblázat I. Frigyes és az itáliai városok viszonyáról?",
+      "options": [
+       "Az észak-itáliai városok sokkal többet fizettek, mint a dél-németek, ezért volt fontos a császárnak Itália",
+       "A német városok fizettek többet",
+       "A városok adómentességet kaptak",
+       "A császár nem szedett adót"
+      ],
+      "answer": 0,
+      "explain": "Barbarossa pénzügyi okból is korlátozta az észak-itáliai városok autonómiáját.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Barbarossa és a Hohenstaufok adóbevétele",
+       "table": {
+        "head": [
+         "Város, év",
+         "Évi adó (márka ezüst)"
+        ],
+        "rows": [
+         [
+          "Milánó (1158)",
+          "9000"
+         ],
+         [
+          "Milánó (1160)",
+          "10 000"
+         ],
+         [
+          "Piacenza (1164)",
+          "11 000"
+         ],
+         [
+          "Frankfurt (1241)",
+          "250"
+         ],
+         [
+          "Strassburg (1241)",
+          "200"
+         ]
+        ]
+       },
+       "cite": "Egyes észak-itáliai városok adója I. (Barbarossa) Frigyesnek, és dél-német városok adója a Hohenstaufoknak (órai prezentáció)"
+      }
+     },
+     {
+      "id": "m5s2",
+      "type": "mc",
+      "q": "Melyik városnak volt a legnagyobb évi adója a táblázat szerint?",
+      "options": [
+       "Piacenzának (1164)",
+       "Milánónak (1158)",
+       "Frankfurtnak (1241)",
+       "Strassburgnak (1241)"
+      ],
+      "answer": 0,
+      "explain": "11 000 márka ezüst.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Barbarossa és a Hohenstaufok adóbevétele",
+       "table": {
+        "head": [
+         "Város, év",
+         "Évi adó (márka ezüst)"
+        ],
+        "rows": [
+         [
+          "Milánó (1158)",
+          "9000"
+         ],
+         [
+          "Milánó (1160)",
+          "10 000"
+         ],
+         [
+          "Piacenza (1164)",
+          "11 000"
+         ],
+         [
+          "Frankfurt (1241)",
+          "250"
+         ],
+         [
+          "Strassburg (1241)",
+          "200"
+         ]
+        ]
+       },
+       "cite": "Egyes észak-itáliai városok adója I. (Barbarossa) Frigyesnek, és dél-német városok adója a Hohenstaufoknak (órai prezentáció)"
+      }
+     },
+     {
+      "id": "m5s3",
+      "type": "mc",
+      "q": "Kire számított az egyház az eretnekek megbüntetésében a forrás szerint?",
+      "options": [
+       "A világi hatalomra",
+       "Kizárólag az inkvizícióra",
+       "A szerzetesekre",
+       "A hűbérurakra, pénzért"
+      ],
+      "answer": 0,
+      "explain": "A zsinat az eretnekeket a világi hatalmaknak adta át megbüntetésre.",
+      "ref": "tk. 92. o.",
+      "source": {
+       "title": "A IV. lateráni zsinat kánonjaiból (1215)",
+       "text": "„Kiközösítünk és átokkal sújtunk minden eretnekséget, mely e szent, igaz és katolikus hit ellen támad […]. Az eretnekségben elmarasztaltakat pedig a mindenkori világi hatalmak legfőbb képviselőinek vagy azok megbízott ügyvivőinek kell megbüntetés céljából átadni […]”",
+       "cite": "A IV. lateráni zsinat, 1215, III. Ince pápa (tk. 92. o.)"
+      }
+     },
+     {
+      "id": "m5s4",
+      "type": "mc",
+      "q": "Mit állít a forrás a világi (anyagi) kard használatáról?",
+      "options": [
+       "Csak a papok jóváhagyásával forgathatják a királyok",
+       "A királyok szabadon használhatják",
+       "A király a pápa fölött áll",
+       "Az anyagi kard nem létezik"
+      ],
+      "answer": 0,
+      "explain": "A pápa a világi hatalmat is magának igényelte.",
+      "ref": "tk. 93. o.",
+      "source": {
+       "title": "VIII. Bonifác pápa: Unam sanctam (1302)",
+       "text": "„Mindkét kard, a lelki is, az anyagi is az egyház hatalmában van. […] a lelkit a papok forgatják, az anyagit a királyok s a katonák ugyan, de csak akkor, ha a papok azt helyeslik vagy megengedik.”",
+       "cite": "VIII. Bonifác pápa: Unam sanctam, 1302 (tk. 93. o.)"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "m5b1",
+      "type": "mc",
+      "q": "Mi volt I. Frigyes célja az itáliai hadjáratokkal?",
+      "options": [
+       "A római birodalom régi nagyságának helyreállítása",
+       "A pápa letétele",
+       "A keleti kereszténység meghódítása",
+       "A magyar királyság elfoglalása"
+      ],
+      "answer": 0,
+      "explain": "Az itáliai városok feletti ellenőrzés a bevételek miatt is fontos volt.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m5b2",
+      "type": "mc",
+      "q": "Hogyan ért véget I. Frigyes uralkodása (1190)?",
+      "options": [
+       "Keresztes hadjáratban halt meg",
+       "Legnanónál esett el",
+       "Canossában megalázták",
+       "Lemondott a fia javára"
+      ],
+      "answer": 0,
+      "explain": "A vázlat szerint keresztes hadjáratban halt meg.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "m5b3",
+      "type": "mc",
+      "q": "Mit jelentett a Lombard Liga számára a legnanói győzelem (1176)?",
+      "options": [
+       "A városok teljes önállóságát, a császár névleges főhatalmának elismerése mellett",
+       "A városok behódolását",
+       "A császár halálát",
+       "A Pápai Állam megszűnését"
+      ],
+      "answer": 0,
+      "explain": "1176 után a városok önállósága teljes lett.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m5b4",
+      "type": "mc",
+      "q": "A képen II. Frigyes trónon ül. Mit tartott az uralkodó a kezében?",
+      "options": [
+       "Solymot (vadászmadarat)",
+       "Pásztorbotot",
+       "Kormánypálcát",
+       "Keresztet"
+      ],
+      "answer": 0,
+      "explain": "Latin nyelvű könyvet írt a solymászatról, és olasz nyelven is verselt.",
+      "ref": "vázlat (jobb)",
+      "img": "img/frigyes.jpg"
+     }
+    ],
+    "hard": [
+     {
+      "id": "m5h1",
+      "type": "mc",
+      "q": "Mit jelentett jelképesen az 1176-os legnanói vereség a császár számára?",
+      "options": [
+       "A megvetett nem nemes gyalogosok legyőzték a hűbéres lovagokat",
+       "A császár fogságba esett",
+       "A pápa megkoronázta a lombardokat",
+       "A lovagok elárulták a császárt"
+      ],
+      "answer": 0,
+      "explain": "A szégyen a lovagi harcmodor presztízsét ásta alá.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m5h2",
+      "type": "multi",
+      "q": "Melyek igazak IV. Hadriánra és Barbarossára? (Jelöld be az összes igazat!)",
+      "options": [
+       "IV. Hadrián az egyetlen angol pápa volt",
+       "Barbarossa nem volt hajlandó a pápa lovászaként szolgálni",
+       "A császárságot isteni adománynak tartotta, nem pápai hűbérnek",
+       "IV. Hadrián 1159–1181 között volt pápa",
+       "Barbarossa uralkodásának nagy részét Németországban töltötte"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Hadrián 1154–59 között volt pápa; Barbarossa uralkodása harmadát Itáliában töltötte.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m5h3",
+      "type": "mc",
+      "q": "Melyik három kultúrkör találkozott II. Frigyes szicíliai királyságában?",
+      "options": [
+       "Nyugati, bizánci és arab",
+       "Nyugati, bizánci és szláv",
+       "Arab, perzsa és bizánci",
+       "Latin, germán és kelta"
+      ],
+      "answer": 0,
+      "explain": "A normann I. Roger 1091-re hódította vissza Szicíliát.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "m5h4",
+      "type": "mc",
+      "q": "Hogyan kapcsolódott a császári család Szicíliához?",
+      "options": [
+       "VI. Henrik családi kapcsolatok révén lett Szicília királya, fia II. Frigyes",
+       "II. Frigyes hódította el az araboktól",
+       "A pápa adományozta neki",
+       "I. Roger a nagyapja volt"
+      ],
+      "answer": 0,
+      "explain": "II. Frigyes apja VI. Henrik volt.",
+      "ref": "vázlat (jobb)"
+     }
+    ]
+   },
+   "tag": "Barbarossa és II. Frigyes",
+   "icon": "crown"
+  }
+ ]
+}
