@@ -250,6 +250,17 @@ table.res tr.avg td{font-weight:800;background:var(--paper)}
 .cell.b{background:var(--bad-soft);color:var(--bad)}
 .cell sup{font-size:.7rem;color:var(--gold);margin-left:3px}
 .na{color:var(--muted)}
+.pickwrap{margin:0 0 6px}
+.picker-h{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-bottom:16px}
+.tcard{position:relative;display:flex;flex-direction:column;gap:3px;text-align:left;padding:13px 44px 13px 15px;border-radius:var(--radius);border:2px solid var(--line);background:var(--card);box-shadow:var(--shadow);cursor:pointer;transition:transform .15s,border-color .15s,background .15s}
+.tcard:hover{border-color:var(--lapis);transform:translateY(-1px)}
+.tcard .tt{font-family:var(--font-display);font-weight:700;font-size:1.15rem;line-height:1.2;color:var(--ink)}
+.tcard .tm{font-size:.88rem;color:var(--muted)}
+.tcard.on{background:var(--lapis);border-color:var(--lapis)}
+.tcard.on .tt{color:var(--lapis-ink)}
+.tcard.on .tm{color:var(--lapis-ink);opacity:.85}
+.tcard .tk{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--gold-leaf);color:#3a2a00;display:grid;place-items:center;font-weight:800}
 .ctl{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap}
 .ctl label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted);gap:3px}
 .ctl select,.ctl input{padding:8px 10px;border-radius:8px;border:2px solid var(--line);background:var(--card);min-height:40px}
@@ -532,13 +543,23 @@ function renderQuestion(q, seed, onDone, kindLabel) {
 
 /* ============ Diák: kezdőlap ============ */
 function loadRun(pack, mod) { return LS.get(runKey(pack, mod)); }
+function packPicker(packs, curId, onPick, prog) {
+  return h("div", { class: "pickwrap" },
+    h("div", { class: "picker-h", text: "Válassz témát" }),
+    h("div", { class: "picker", role: "group", "aria-label": "Téma" }, packs.map(p => {
+      const on = p.id === curId; let meta = p.modules.length + " modul";
+      if (prog) { const d = p.modules.filter(m => { const r = loadRun(p, m); return r && r.stage === "done"; }).length; meta += " · " + d + "/" + p.modules.length + " kész"; }
+      return h("button", { type: "button", class: "tcard" + (on ? " on" : ""), "aria-pressed": on ? "true" : "false", on: { click: () => onPick(p.id) } },
+        h("span", { class: "tt", text: p.title }), h("span", { class: "tm", text: meta }), ...(on ? [h("span", { class: "tk", "aria-hidden": "true", text: "✓" })] : []));
+    })));
+}
 function renderHome() {
   renderTop(); flushOutbox();
   const packs = S.packs;
   let cur = LS.get("tm1:pack") && packs.find(p => p.id === LS.get("tm1:pack")) || packs[0];
   const body = [];
   if (packs.length > 1) {
-    body.push(h("div", { class: "ctl", style: "margin-bottom:12px" }, h("label", {}, "Téma", h("select", { id: "packsel", on: { change: e => { LS.set("tm1:pack", e.target.value); renderHome(); } } }, packs.map(p => h("option", { value: p.id, selected: p.id === cur.id }, p.title))))));
+    body.push(packPicker(packs, cur.id, id => { LS.set("tm1:pack", id); renderHome(); }, true));
   }
   let ok = 0, tot = 0, ext = 0, nd = 0; const stops = [];
   cur.modules.forEach((mod, i) => {
@@ -811,7 +832,7 @@ function tabResults() {
   const cpmsg = h("span", { class: "muted" });
   const stored = T.store === "db" ? "Az eredmények a Claude-fiókodban tárolódnak." : "Az eredmények ebben a böngészőben tárolódnak. Más eszközön nem látszanak.";
   return h("div", { class: "stack" },
-    S.packs.length > 1 ? h("div", { class: "ctl" }, h("label", {}, "Téma", h("select", { on: { change: e => { T.pack = e.target.value; drawTeacher(); } } }, S.packs.map(p => h("option", { value: p.id, selected: p.id === pack.id }, p.title))))) : null,
+    S.packs.length > 1 ? packPicker(S.packs, pack.id, id => { T.pack = id; drawTeacher(); }, false) : null,
     h("div", { class: "tiles" }, h("div", { class: "tile" }, h("b", { text: sent.length + "/" + S.roster.students.length }), h("span", { text: "diák küldött eredményt" })),
       h("div", { class: "tile" }, h("b", { text: classAvg == null ? "–" : classAvg + "%" }), h("span", { text: "osztály alap átlaga" })),
       h("div", { class: "tile" }, h("b", { text: String(Object.keys(T.data.entries).filter(k => T.data.entries[k].pack === pack.id).length) }), h("span", { text: "beolvasott modulkód" }))),
@@ -846,7 +867,7 @@ function tabQuestions() {
   const blocks = pack.modules.map(m => h("div", { class: "card" }, h("h3", { text: m.title }), h("div", { class: "muted", text: Object.entries(m.bank).map(([k, l]) => kindName[k] + ": " + l.length).join(" · ") + " · húzás: " + (pack.draw.normal + pack.draw.source) + " alap, " + pack.draw.bonus + " bónusz, " + pack.draw.hard + " nehéz" }),
     Object.entries(m.bank).flatMap(([k, l]) => l.map(q => { const s = stat[q.id]; return h("div", { class: "qrow" }, h("div", {}, h("span", { class: "pill " + (k === "hard" ? "bad" : k === "bonus" ? "gold" : k === "source" ? "warn" : ""), text: kindName[k] }), " ", h("b", { text: q.q }), q.source ? h("div", { class: "muted", text: "Forrás: " + q.source.title }) : null, h("div", { class: "qa", text: "Helyes: " + answerText(q) }), h("small", { class: "muted", text: q.ref })),
       h("div", {}, s ? [h("b", { text: pct(s[1], s[0]) + "%" }), h("span", { class: "muted", text: " (" + s[0] + " válasz)" }), h("div", { class: "meter" }, h("i", { style: "width:" + pct(s[1], s[0]) + "%" }))] : h("span", { class: "muted", text: "még nincs adat" }))); }))));
-  return h("div", { class: "stack" }, S.packs.length > 1 ? h("div", { class: "ctl" }, h("label", {}, "Téma", h("select", { on: { change: e => { T.pack = e.target.value; drawTeacher(); } } }, S.packs.map(p => h("option", { value: p.id, selected: p.id === pack.id }, p.title))))) : null,
+  return h("div", { class: "stack" }, S.packs.length > 1 ? packPicker(S.packs, pack.id, id => { T.pack = id; drawTeacher(); }, false) : null,
     h("p", { class: "muted", text: "A teljes kérdésbank a helyes válaszokkal. A jobb oldali sáv azt mutatja, a beolvasott eredmények szerint a diákok hány százaléka válaszolt jól az adott kérdésre." }), blocks);
 }
 function tabNames() {

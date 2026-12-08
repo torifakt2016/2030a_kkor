@@ -1,0 +1,1245 @@
+{
+ "id": "kozepkori-egyhaz-osszefuggesek",
+ "title": "A középkori egyház – összefüggések",
+ "grade": "9. évfolyam",
+ "draw": {
+  "normal": 3,
+  "source": 1,
+  "bonus": 1,
+  "hard": 1
+ },
+ "points": {
+  "normal": 1,
+  "bonus": 1,
+  "hard": 2
+ },
+ "modules": [
+  {
+   "id": "o1",
+   "title": "1054 és a pápai hatalom",
+   "subtitle": "Miért erősödött meg a pápaság Nyugaton?",
+   "bank": {
+    "normal": [
+     {
+      "id": "o1n1",
+      "type": "mc",
+      "q": "Melyik különbség magyarázza leginkább, hogy a pápa Nyugaton függetlenebb lehetett az államtól, mint a pátriárka Keleten?",
+      "options": [
+       "Keleten a császár felügyelte az egyházat (cezaropapizmus), Nyugaton a pápaság az államtól való függetlenségre törekedett",
+       "Keleten nem volt pátriárka, csak püspökök",
+       "Nyugaton a császár a pápa alattvalója volt már a 6. századtól",
+       "Keleten az egyház saját hadsereggel rendelkezett"
+      ],
+      "answer": 0,
+      "explain": "A bizánci császár a külső ügyek püspökeként irányította az egyházat. Nyugaton a pápaság az államtól való függetlenségre törekedett, és ezt a központosított egyházszervezet is segítette.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o1n2",
+      "type": "mc",
+      "q": "Mi tette a nyugati egyházat egységesebbé, mint a keletit?",
+      "options": [
+       "Központosított szervezet és közös egyházi nyelv, a latin",
+       "Önálló „nemzeti” egyházak és görög egyházi nyelv",
+       "Házas papok és kovászos kenyér az áldozáshoz",
+       "A császár által kinevezett pátriárkák"
+      ],
+      "answer": 0,
+      "explain": "A katolikus egyház egyetlen, központosított szervezet volt latin egyházi nyelvvel, az ortodox egyház önálló, „nemzeti” egyházak együttese.",
+      "ref": "tk. 88. o."
+     },
+     {
+      "id": "o1n3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Az 1054-es szakadás után a nyugati pápa már nem osztozott a konstantinápolyi pátriárkával az egyetemes vezetésen, és ez is hozzájárult ahhoz, hogy 1075-ben a Dictatus Papae egyedül a római pápát nevezhette „egyetemesnek”.",
+      "answer": true,
+      "explain": "A szakadás után Nyugaton a pápa lett az egyház egyetlen vezetője. A Dictatus Papae 2. pontja ezt az igényt fogalmazta meg.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o1n4",
+      "type": "mc",
+      "q": "Melyik sorrend adja meg helyesen az események időrendjét?",
+      "options": [
+       "1054 (szakadás) – 1059 (bíborosi pápaválasztás) – 1075 (Dictatus Papae) – 1077 (Canossa)",
+       "1059 – 1054 – 1077 – 1075",
+       "1054 – 1075 – 1059 – 1077",
+       "1075 – 1054 – 1077 – 1059"
+      ],
+      "answer": 0,
+      "explain": "A szakadás után egymást követő lépések vezettek a pápa és a császár nyílt összeütközéséig.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o1n5",
+      "type": "mc",
+      "q": "Mi a kapcsolat az 1059-es lateráni zsinat döntése és az invesztitúraharc között?",
+      "options": [
+       "A pápaválasztást a bíborosokra bízták, így kikerült a császár és a római nemesek befolyása alól, és ez előkészítette az összecsapást a császárral",
+       "A zsinat a püspökök kinevezésének jogát a császárnak adta",
+       "A zsinat egyesítette a nyugati és a keleti egyházat",
+       "A zsinat eltörölte a papi nőtlenséget"
+      ],
+      "answer": 0,
+      "explain": "A bíborosi pápaválasztás függetlenítette a pápaságot, VII. Gergely már erős, önálló pápaként lépett fel.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o1n6",
+      "type": "match",
+      "q": "Párosítsd az intézkedést vagy jelenséget azzal, amit szolgált!",
+      "pairs": [
+       [
+        "Pápai Állam (a frankoktól kapott terület)",
+        "a pápa világi függetlenségének anyagi alapja"
+       ],
+       [
+        "bíborosi pápaválasztás (1059)",
+        "a pápaválasztás független a császártól és a római nemességtől"
+       ],
+       [
+        "Dictatus Papae (1075)",
+        "a pápai főhatalom elvi összefoglalása"
+       ],
+       [
+        "cezaropapizmus",
+        "a keleti császár uralma az egyház fölött"
+       ]
+      ],
+      "explain": "A nyugati pápaság világi alapot, szabályozott választást és elvi programot kapott, Keleten ezzel szemben a császár irányított.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o1n7",
+      "type": "mc",
+      "q": "Miben különbözik a pápa „első az egyenlők között” szerepe a Dictatus Papae pápaképétől?",
+      "options": [
+       "Az előbbi tekintélyi elsőség, az utóbbi főhatalom: a pápa püspököket és császárokat is letehet",
+       "Az előbbi főhatalom, az utóbbi pusztán tiszteletbeli cím",
+       "A kettő ugyanazt jelenti",
+       "Az előbbi a császárt illeti meg, az utóbbi a püspököket"
+      ],
+      "answer": 0,
+      "explain": "Eleinte a pápa elsősége tekintélyi volt, a 11. század végére a pápa ítélkező, leváltó hatalmat követelt.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     }
+    ],
+    "source": [
+     {
+      "id": "o1s1",
+      "type": "mc",
+      "q": "Hogyan kapcsolódik egymáshoz a két részlet?",
+      "options": [
+       "A központosított nyugati egyházszervezet adta az alapot ahhoz, hogy a pápa az egész egyház fejének tekintse magát",
+       "A keleti nemzeti egyházak ismerték el a pápa egyetemes elsőségét",
+       "Mindkét részlet az ortodox egyház önállóságát igazolja",
+       "A Dictatus Papae a keleti egyházak szervezetét írja le"
+      ],
+      "answer": 0,
+      "explain": "Egy egységes, központosított szervezetnek van feje: ez a pápa.",
+      "ref": "tk. 88–89. o.",
+      "source": {
+       "title": "Egyházszervezet és pápai igény",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "A katolikus és az ortodox egyház különbségei (tk. 88. o.)",
+          "Egyházszervezet: katolikus – egyetlen, központosított egyház; ortodox – önálló „nemzeti” egyházak"
+         ],
+         [
+          "Dictatus Papae (VII. Gergely, 1075)",
+          "„2. Egyedül a római pápát mondják joggal egyetemesnek.”"
+         ]
+        ]
+       },
+       "cite": "tk. 88–89. o."
+      }
+     },
+     {
+      "id": "o1s2",
+      "type": "mc",
+      "q": "Mi a lényegi különbség a forrásban kifejtett hatalmi viszony és a keleti cezaropapizmus között?",
+      "options": [
+       "Keleten a császár irányítja az egyházat, a forrás szerint viszont a világi hatalom kardját csak a papok jóváhagyásával forgathatják",
+       "Nincs különbség: mindkettő a császár uralmát hirdeti",
+       "A forrás is a császárnak adja a lelki kard forgatását",
+       "A forrás az egyház és az állam teljes szétválasztását követeli"
+      ],
+      "answer": 0,
+      "explain": "A forrás a pápai hatalomigény csúcsát mutatja: itt a világi hatalom áll az egyház felügyelete alatt, Keleten fordítva.",
+      "ref": "tk. 93. o.",
+      "source": {
+       "title": "Unam sanctam (VIII. Bonifác, 1302)",
+       "text": "„Mindkét kard, a lelki is, az anyagi is az egyház hatalmában van. […] a lelkit a papok forgatják, az anyagit a királyok s a katonák ugyan, de csak akkor, ha a papok azt helyeslik vagy megengedik.”",
+       "cite": "VIII. Bonifác pápa: Unam sanctam, 1302 (tk. 93. o.)"
+      }
+     },
+     {
+      "id": "o1s3",
+      "type": "mc",
+      "q": "Mi a közös a három pontban?",
+      "options": [
+       "Mindegyik a pápa ítélkező, leváltó hatalmát állítja egyházi és világi vezetők fölött",
+       "Mindegyik a papi nőtlenséget írja elő",
+       "Mindegyik a császár jogait erősíti az egyház fölött",
+       "Mindegyik a keleti egyház szervezetét írja le"
+      ],
+      "answer": 0,
+      "explain": "A püspökök letétele, a császárok letétele és a hűségeskü alóli feloldás egyaránt a pápa főhatalmát fejezi ki.",
+      "ref": "tk. 89. o.",
+      "source": {
+       "title": "Dictatus Papae (VII. Gergely, 1075)",
+       "text": "„3. Püspököket egyedül ő tehet le, és helyezhet székükbe vissza. […] 12. Jogában áll császárokat letenni. […] 27. A gonoszoknak tett hűségeskütől az alattvalókat feloldozhatja.”",
+       "cite": "Dictatus Papae, VII. Gergely pápa irata, 1075 (tk. 89. o.)"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "o1b1",
+      "type": "mc",
+      "q": "Milyen helyzetben volt a konstantinápolyi pátriárka, és miért nem lett belőle a pápához hasonló egyeduralkodó?",
+      "options": [
+       "Csak tekintélyben emelkedett ki a többi önálló patriarkátus közül, és a császár is irányította az egyházat",
+       "Ő nevezte ki a császárt, ezért nem volt szüksége hatalomra",
+       "Alárendelődött a római pápának",
+       "Az uralkodó helyett kormányzott"
+      ],
+      "answer": 0,
+      "explain": "Az ortodox egyház testvéregyházak halmaza, fölöttük a császár állt.",
+      "ref": "tk. 88. o."
+     },
+     {
+      "id": "o1b2",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A kovásztalan ostya és a kovászos kenyér használata teológiai különbség, a Szentlélek eredetéről szóló eltérő tanítás viszont csak szertartási jellegű.",
+      "answer": false,
+      "explain": "Fordítva igaz: az ostya–kenyér különbség szertartási, a Szentlélek eredetéről szóló eltérés teológiai.",
+      "ref": "tk. 88. o."
+     },
+     {
+      "id": "o1b3",
+      "type": "mc",
+      "q": "Miért jelentett veszélyt a pápa függetlenségére, hogy 962-től a császári koronázás a pápa kezében volt, a császárok viszont beleszóltak a pápaválasztásba?",
+      "options": [
+       "Mert a kölcsönös függés miatt a császár a pápát is a befolyása alá vonhatta",
+       "Mert a pápa ezzel elvesztette a Pápai Államot",
+       "Mert a bíborosok megszüntették a koronázást",
+       "Mert a császár a pápa helyére lépett Rómában"
+      ],
+      "answer": 0,
+      "explain": "Ezért volt fontos a bíborosi pápaválasztás 1059-ben.",
+      "ref": "vázlat"
+     }
+    ],
+    "hard": [
+     {
+      "id": "o1h1",
+      "type": "multi",
+      "q": "Mely állítások igazak a keleti és a nyugati kereszténységre? Jelöld be az összes helyeset!",
+      "options": [
+       "Keleten a császár a külső ügyek püspökének tartotta magát",
+       "Nyugaton a német királyt addig nem hívták császárnak, amíg a pápa meg nem koronázta",
+       "Az ortodox egyházban házas férfit is pappá szentelhetnek",
+       "Keleten a kereszténység egyetlen központosított szervezet volt, élén a pápával",
+       "A katolikus egyház szerint a Szentlélek csak az Atyától származik"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "A katolikusok szerint a Szentlélek az Atyától és a Fiútól származik, a központosított szervezet pedig nyugati sajátosság.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o1h2",
+      "type": "mc",
+      "q": "Melyik tényező NEM járult hozzá a pápai hatalom nyugati megerősödéséhez?",
+      "options": [
+       "A császári felügyelet az egyház fölött (cezaropapizmus)",
+       "A Pápai Állam világi alapja",
+       "A bíborosi pápaválasztás",
+       "A központosított szervezet és a latin egyházi nyelv"
+      ],
+      "answer": 0,
+      "explain": "A cezaropapizmus a keleti fejlődés jellemzője volt, ezzel szemben a pápák a függetlenségükre törekedtek.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o1h3",
+      "type": "match",
+      "q": "Párosítsd a keleti jellemzőt a nyugati ellentétével!",
+      "pairs": [
+       [
+        "Keleten: cezaropapizmus",
+        "Nyugaton: a pápa függetlenségre törekszik"
+       ],
+       [
+        "Keleten: önálló „nemzeti” egyházak",
+        "Nyugaton: egyetlen központosított egyház"
+       ],
+       [
+        "Keleten: görög egyházi nyelv",
+        "Nyugaton: latin egyházi nyelv"
+       ],
+       [
+        "Keleten: kovászos kenyér az áldozásnál",
+        "Nyugaton: kovásztalan ostya"
+       ]
+      ],
+      "explain": "A táblázat a két egyház közti fő eltéréseket mutatja.",
+      "ref": "tk. 88. o."
+     }
+    ]
+   },
+   "tag": "A szakadás és a pápa",
+   "icon": "split"
+  },
+  {
+   "id": "o2",
+   "title": "Reform és szerzetesség",
+   "subtitle": "Cluny, ciszterciek, koldulórendek és a pápa",
+   "bank": {
+    "normal": [
+     {
+      "id": "o2n1",
+      "type": "mc",
+      "q": "Mi volt a közös oka a clunyi mozgalomnak és a ciszterciek megjelenésének?",
+      "options": [
+       "Mindkettő a szerzetesi élet szigorának és egyszerűségének helyreállítását akarta, az elvilágiasodás és a meggazdagodás ellen",
+       "Mindkettő a császár akaratát hajtotta végre",
+       "Mindkettő a keleti egyház hatására jött létre",
+       "Mindkettő a szerzetesek házasodását engedélyezte"
+      ],
+      "answer": 0,
+      "explain": "Cluny a 9–10. századi egyházi visszaélésekre, a ciszterciek a meggazdagodó bencésekre válaszoltak.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o2n2",
+      "type": "mc",
+      "q": "Miben különbözött a koldulórendek útja a bencésekétől?",
+      "options": [
+       "A városokban éltek, adományokból, nem földbirtokból, és tanítottak, prédikáltak",
+       "Zárt kolostorban, nagy földbirtokokból éltek",
+       "A császár fizette őket",
+       "Kizárólag a mezőgazdasággal foglalkoztak"
+      ],
+      "answer": 0,
+      "explain": "A ferencesek és domonkosok nem gyűjtöttek vagyont, a városi emberek között dolgoztak.",
+      "ref": "tk. 90. o."
+     },
+     {
+      "id": "o2n3",
+      "type": "mc",
+      "q": "Hogyan kapcsolódik a domonkosok működése III. Ince pápa politikájához?",
+      "options": [
+       "A pápa az albigensek ellen küldte Domonkost, rendje később inkvizítorokat adott az egyháznak",
+       "A pápa a domonkosokat a kun misszióra küldte",
+       "A domonkosok a császár udvarában szolgáltak",
+       "A pápa megtiltotta a domonkosok prédikálását"
+      ],
+      "answer": 0,
+      "explain": "Domonkost III. Ince a kun misszió helyett az albigensekhez küldte. A rend az eretnekek elleni fellépésben is szerepet kapott.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o2n4",
+      "type": "mc",
+      "q": "Miért volt fontos a pápának, hogy a clunyi kolostorok csak neki tartoztak engedelmességgel?",
+      "options": [
+       "Mert független erőt jelentettek a világi uralkodókkal és a helyi püspökökkel szemben, és a reform támaszaivá váltak",
+       "Mert így a kolostorok a császárnak adóztak",
+       "Mert így a papok megházasodhattak",
+       "Mert így megszűnt a bencések fizikai munkája"
+      ],
+      "answer": 0,
+      "explain": "VII. Gergely is a clunyi szellemiségű szerzetesek közül került ki.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o2n5",
+      "type": "tf",
+      "q": "Igaz vagy hamis? VII. Gergely reformtörekvései (a világi invesztitúra és a papi nősülés elleni fellépés) szellemileg a clunyi mozgalomhoz kapcsolódtak.",
+      "answer": true,
+      "explain": "A clunyi szerzetesség a világi hatalomtól való függetlenséget és a szigorú erkölcsöt képviselte.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o2n6",
+      "type": "match",
+      "q": "Párosítsd a rendet vagy mozgalmat azzal a bajjal, amelyre választ adott!",
+      "pairs": [
+       [
+        "Cluny (910)",
+        "a világi hatalomnak kiszolgáltatott, elvilágiasodott egyház"
+       ],
+       [
+        "ciszterciek",
+        "a meggazdagodó bencés kolostorok"
+       ],
+       [
+        "ferencesek",
+        "a gazdag egyház és a szegény hívek közti szakadék"
+       ],
+       [
+        "domonkosok",
+        "az eretnekség terjedése"
+       ]
+      ],
+      "explain": "A reformmozgalmak mind a saját koruk egyházi problémáira válaszoltak.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o2n7",
+      "type": "mc",
+      "q": "Mi a közös a ferences regula és Szent Bernát bírálata mögött álló eszményben?",
+      "options": [
+       "A szegénység és az egyszerű életmód követelése",
+       "A császári tekintély tisztelete",
+       "A latin nyelv kizárólagos használata",
+       "A papi házasság védelme"
+      ],
+      "answer": 0,
+      "explain": "Bernát a fényűzést bírálta, a ferences regula a birtoklás teljes elutasítását írta elő.",
+      "ref": "tk. 90. o."
+     }
+    ],
+    "source": [
+     {
+      "id": "o2s1",
+      "type": "mc",
+      "q": "Mit mutat a két részlet együtt?",
+      "options": [
+       "Ugyanazt az eszményt: a szegénység a fényűző egyház bírálata és az új rend programja is",
+       "A szerzetesek a birtokaik növelésére törekedtek",
+       "A ferencesek a clunyi mozgalom ellen léptek fel",
+       "Bernát a ferences szabályzatot bírálta"
+      ],
+      "answer": 0,
+      "explain": "A koldulórendek életmódja a gazdag egyház fényűzésének ellenpontja volt.",
+      "ref": "tk. 90. o.",
+      "source": {
+       "title": "Szegénység és a fényűzés bírálata",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "A ferences regula (1223)",
+          "„A testvérek semmit se sajátítsanak ki, se házat, se földet, se más egyebet.”"
+         ],
+         [
+          "Szent Bernát egyes szerzetesekről",
+          "„Láttam egy apátot, akit több mint hatvan lovas követett. […] Az Egyház ragyog az épületeiben, de meghal a szegény emberek lelkében…”"
+         ]
+        ]
+       },
+       "cite": "tk. 90. o.; órai prezentáció"
+      }
+     },
+     {
+      "id": "o2s2",
+      "type": "mc",
+      "q": "Miben tér el a két forrás az eretnekekhez való viszonyában?",
+      "options": [
+       "Domonkos példamutatást és tanítást hirdet, a zsinat a megbüntetést a világi hatalomra bízza",
+       "Mindkettő az eretnekek megtérítését tiltja",
+       "Domonkos az eretnekek megbüntetését kéri, a zsinat a szeretetet",
+       "Nincs eltérés, mindkettő ugyanezt mondja"
+      ],
+      "answer": 0,
+      "explain": "A koldulórendek eleinte tanítással léptek fel, a zsinat a büntetést a világi hatalom feladatává tette.",
+      "ref": "tk. 90., 92. o.",
+      "source": {
+       "title": "Hogyan lépjen fel az egyház az eretnekekkel szemben?",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "Szent Domonkos szavai",
+          "„… a jó Mester példáját követve kell cselekedni és tanítani, alázatosságban mutatkozni, gyalogszerrel járni, arany és ezüst nélkül élni, egyszóval mindenben az apostoli életet utánozni.”"
+         ],
+         [
+          "IV. lateráni zsinat (1215)",
+          "„Az eretnekségben elmarasztaltakat pedig a mindenkori világi hatalmak legfőbb képviselőinek vagy azok megbízott ügyvivőinek kell megbüntetés céljából átadni […]”"
+         ]
+        ]
+       },
+       "cite": "tk. 90., 92. o.; órai prezentáció"
+      }
+     },
+     {
+      "id": "o2s3",
+      "type": "mc",
+      "q": "Hogyan kapcsolódik a forrás a clunyi reformeszmékhez?",
+      "options": [
+       "A reform követelései, a simónia és a papi nősülés elleni fellépés itt zsinati törvénnyé váltak",
+       "A forrás a clunyi mozgalom ellen szól",
+       "A forrás a világi invesztitúrát engedélyezi",
+       "A forrás a koldulórendek szabályzata"
+      ],
+      "answer": 0,
+      "explain": "Az I. lateráni zsinat a gregoriánus reform két fő követelését emelte törvényerőre.",
+      "ref": "tk. 92. o.",
+      "source": {
+       "title": "Az I. lateráni zsinat kánonjaiból (1123)",
+       "text": "„1. Az Apostoli Szék tekintélyével teljesen megtiltjuk, hogy valakit az Isten Egyházában pénzért szenteljenek fel, vagy léptessenek elő. […] 3. Teljesen megtiltjuk az áldozópapok, diakónusok vagy szubdiakónusok ágyasokkal és feleségekkel való törvénytelen együttélését.”",
+       "cite": "Az I. lateráni zsinat kánonjaiból, 1123 (tk. 92. o.)"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "o2b1",
+      "type": "mc",
+      "q": "Melyik rend célja volt a benedeki regula egyszerűségéhez és a fizikai munkához való visszatérés?",
+      "options": [
+       "A ciszterciek",
+       "A domonkosok",
+       "A ferencesek",
+       "A baziliták"
+      ],
+      "answer": 0,
+      "explain": "A meggazdagodó bencésekkel szemben a ciszterciek a regula szellemét akarták visszaállítani.",
+      "ref": "tk. 90. o."
+     },
+     {
+      "id": "o2b2",
+      "type": "mc",
+      "q": "Melyik pápa erősítette meg 1223-ban a ferences regulát, és mit mutat ez a pápaság és a szegénységi mozgalom viszonyáról?",
+      "options": [
+       "III. Honorius – a pápa a szegénységi mozgalmat az egyházon belül tartotta",
+       "VII. Gergely – a pápa megtiltotta a mozgalmat",
+       "III. Ince – a pápa eretnekséggé nyilvánította",
+       "III. Sándor – a pápa átadta a császárnak"
+      ],
+      "answer": 0,
+      "explain": "A szegénységi mozgalmakat a pápaság az egyházszervezet keretébe fogadta.",
+      "ref": "tk. 90. o."
+     },
+     {
+      "id": "o2b3",
+      "type": "mc",
+      "q": "Hol működtek leginkább a koldulórendek?",
+      "options": [
+       "A városokban: az egyetemeken és a városi szegények között",
+       "Elszigetelt hegyi kolostorokban",
+       "A császári udvarban",
+       "Kizárólag a határvidékeken"
+      ],
+      "answer": 0,
+      "explain": "A domonkosok az egyetemeken és az eretnekek ellen, a ferencesek a városi szegények között dolgoztak.",
+      "ref": "tk. 90. o."
+     }
+    ],
+    "hard": [
+     {
+      "id": "o2h1",
+      "type": "multi",
+      "q": "Mely állítások igazak a szerzetesrendekről és a pápaságról? Jelöld be az összes helyeset!",
+      "options": [
+       "A clunyi kolostorok csak a pápa alá tartoztak",
+       "A ciszterciek a benedeki regula egyszerűségét akarták visszaállítani",
+       "Az inkvizítorok leggyakrabban a domonkosok közül kerültek ki",
+       "A ferences regula földbirtokot engedélyezett",
+       "A clunyi apátokat a császár nevezte ki"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "A ferencesek a birtoklást is elutasították, Cluny pedig független volt a világi hatalomtól.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o2h2",
+      "type": "match",
+      "q": "Párosítsd a rendet a pápasággal való kapcsolódási pontjával!",
+      "pairs": [
+       [
+        "Cluny",
+        "csak a pápa alá tartozó kolostorszövetség"
+       ],
+       [
+        "domonkosok",
+        "III. Ince az albigensekhez küldte Domonkost"
+       ],
+       [
+        "ferencesek",
+        "III. Honorius megerősítette a regulát (1223)"
+       ],
+       [
+        "ciszterciek",
+        "a meggazdagodó bencések bírálatából induló reform"
+       ]
+      ],
+      "explain": "A szerzetesrendek a pápaság eszközeivé és támaszaivá is váltak.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o2h3",
+      "type": "mc",
+      "q": "Mi a lényegi különbség a bencés és a ferences szegénység között?",
+      "options": [
+       "A bencés kolostorok földbirtokot szerezhettek és meggazdagodhattak, a ferencesek közös vagyont sem sajátíthattak ki",
+       "A bencések koldultak, a ferencesek földből éltek",
+       "Nincs különbség a két rend között",
+       "A ferencesek földbirtokot kaptak a császártól"
+      ],
+      "answer": 0,
+      "explain": "A bencés „szegénység” az egyén fogadalma volt, a ferences regula a birtoklást a rend egészére is tiltotta.",
+      "ref": "tk. 89–90. o."
+     }
+    ]
+   },
+   "tag": "A reform tüze",
+   "icon": "flame"
+  },
+  {
+   "id": "o3",
+   "title": "Pápa és császár",
+   "subtitle": "Canossától Legnanóig és tovább: az állomások összevetése",
+   "bank": {
+    "normal": [
+     {
+      "id": "o3n1",
+      "type": "mc",
+      "q": "Mi volt a konfliktus tárgya Canossa idején, és mi Barbarossa idején?",
+      "options": [
+       "Canossa: a püspökbeiktatás és a kiközösítés; Barbarossa: a császári hatalom Itáliában, az észak-itáliai városok adója és önállósága",
+       "Canossa: az itáliai városok adója; Barbarossa: a püspökbeiktatás",
+       "Mindkettő a keleti egyházzal való egyesülésről szólt",
+       "Mindkettő a szerzetesrendek vagyonáról szólt"
+      ],
+      "answer": 0,
+      "explain": "Az invesztitúraharc elvi kérdés (ki iktatja be a püspököt), Barbarossa korában az itáliai uralom volt a tét.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o3n2",
+      "type": "mc",
+      "q": "Melyik esemény tekinthető a pápa személyes erkölcsi győzelmének, és melyik kompromisszumnak?",
+      "options": [
+       "Canossa (a császár bűnbánata) – győzelem; Worms (az invesztitúra megosztása) – kompromisszum",
+       "Worms – győzelem; Canossa – kompromisszum",
+       "Mindkettő a császár teljes győzelme",
+       "Mindkettő a pápa teljes győzelme"
+      ],
+      "answer": 0,
+      "explain": "Canossában IV. Henrik megalázkodott, 1122-ben mindkét fél engedett.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o3n3",
+      "type": "match",
+      "q": "Párosítsd az állomást a legfontosabb eredményével!",
+      "pairs": [
+       [
+        "Canossa (1077)",
+        "IV. Henrik bűnbánattal kér feloldozást a kiközösítés alól"
+       ],
+       [
+        "wormsi konkordátum (1122)",
+        "az egyház szabadon választ, az uralkodó a jogarral adja a birtokot"
+       ],
+       [
+        "legnanói csata (1176)",
+        "a Lombard Liga legyőzi Barbarossát, a városok önállósága teljes"
+       ],
+       [
+        "II. Frigyes halála után",
+        "23 évig nincs császár, a birodalom szétesik"
+       ]
+      ],
+      "explain": "A pápa és a császár küzdelmének egymást követő állomásai.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o3n4",
+      "type": "mc",
+      "q": "Mi a közös Barbarossa és IV. Henrik viszonyában a pápához?",
+      "options": [
+       "Mindketten a császári hatalom önállóságát védték a pápai igényekkel szemben",
+       "Mindketten a pápa hűbéresei akartak lenni",
+       "Mindketten lemondtak a koronáról",
+       "Mindketten a keleti császárral szövetkeztek"
+      ],
+      "answer": 0,
+      "explain": "Henrik a pápa letételét követelte, Barbarossa a császárságot isteni adománynak tartotta, nem pápai hűbérnek.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o3n5",
+      "type": "mc",
+      "q": "Mi változott a pápa szövetségeseit tekintve 1077-hez képest 1176-ban?",
+      "options": [
+       "1077: a hűségeskü alól felmentett alattvalók felkelése; 1176: az észak-itáliai városok szövetsége, a Lombard Liga",
+       "1077: a bizánci császár serege; 1176: a magyar király",
+       "Mindkétszer a normannok",
+       "Mindkétszer a szerzetesrendek serege"
+      ],
+      "answer": 0,
+      "explain": "1077-ben a pápa a hűségeskü alóli feloldással, 1176-ban a városok szövetségével győzött.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o3n6",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A wormsi konkordátum a pápa teljes győzelme volt, mert a császár egészen elvesztette a püspökök fölötti befolyását.",
+      "answer": false,
+      "explain": "A császár megtartotta a regáliák (birtokok) adományozását a jogar által, a vitás választásban pedig a jobbik rész mellé állt.",
+      "ref": "tk. 89. o."
+     },
+     {
+      "id": "o3n7",
+      "type": "mc",
+      "q": "Melyik hosszú távú következménye volt a pápa–császár küzdelemnek a Német-római Császárságra?",
+      "options": [
+       "A központi hatalom meggyengült, a birodalom szétesett (23 évig nem volt császár)",
+       "A császárság végleg megszűnt, Itália egyesült",
+       "A császár a pápa alattvalója lett",
+       "A császárok hatalma erősebb lett, mint valaha"
+      ],
+      "answer": 0,
+      "explain": "II. Frigyes halála után a Habsburgok 1273-ban léptek színre (Rudolf).",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o3n8",
+      "type": "mc",
+      "q": "A festmény a canossai jelenetet ábrázolja. Mit mutat a jelenet a többi állomáshoz képest?",
+      "options": [
+       "Az uralkodó megalázkodik, de a küzdelem utána is folytatódott, és csak 1122-ben zárult le",
+       "A küzdelem ezzel végleg lezárult",
+       "A pápa a császár alattvalója lett",
+       "A császár elfogadta a bíborosi pápaválasztást"
+      ],
+      "answer": 0,
+      "explain": "Henrik feloldozása után tovább harcolt, a vitát a wormsi konkordátum rendezte.",
+      "ref": "órai prezentáció",
+      "img": "img/pacher.jpg"
+     }
+    ],
+    "source": [
+     {
+      "id": "o3s1",
+      "type": "mc",
+      "q": "Mi a két részlet közös tárgya, és miben ellentétes az álláspont?",
+      "options": [
+       "Mindkettő a másik fél leváltásáról szól: a király a pápát, a pápa a császárt tenné le",
+       "Mindkettő a püspökök kinevezéséről szól",
+       "Mindkettő a bűnbánatot követeli",
+       "Mindkettő a hűségesküt erősíti meg"
+      ],
+      "answer": 0,
+      "explain": "A király levele és a Dictatus Papae 12. pontja a hatalmi küzdelem két oldalát mutatja.",
+      "ref": "tk. 89. o.",
+      "source": {
+       "title": "Leváltás a küzdelemben",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "IV. Henrik levele VII. Gergelynek",
+          "„Én Henrik, Isten kegyelméből való király mondom neked: Szállj le a trónról, szállj le, te örökre elátkozott!”"
+         ],
+         [
+          "Dictatus Papae (VII. Gergely, 1075)",
+          "„12. Jogában áll császárokat letenni.”"
+         ]
+        ]
+       },
+       "cite": "tk. 89. o.; vázlat"
+      }
+     },
+     {
+      "id": "o3s2",
+      "type": "mc",
+      "q": "Mi a különbség a pápai hatalomigény két megfogalmazása között?",
+      "options": [
+       "A Dictatus Papae a császárok letételét hirdeti, az Unam sanctam a világi kardot a király kezében hagyja, de a papok jóváhagyásával",
+       "Az Unam sanctam követeli a császárok letételét",
+       "A Dictatus Papae a pápa alárendeltségét mondja ki",
+       "Mindkettő az állam teljes függetlenségét hirdeti"
+      ],
+      "answer": 0,
+      "explain": "Mindkettő pápai főhatalmat állít, de más módon: leváltás vagy ellenőrzés.",
+      "ref": "tk. 89., 93. o.",
+      "source": {
+       "title": "A pápai főhatalom két megfogalmazása",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "Dictatus Papae (VII. Gergely, 1075)",
+          "„12. Jogában áll császárokat letenni.”"
+         ],
+         [
+          "Unam sanctam (VIII. Bonifác, 1302)",
+          "„Mindkét kard, a lelki is, az anyagi is az egyház hatalmában van. […] a lelkit a papok forgatják, az anyagit a királyok s a katonák ugyan, de csak akkor, ha a papok azt helyeslik vagy megengedik.”"
+         ]
+        ]
+       },
+       "cite": "tk. 89., 93. o."
+      }
+     },
+     {
+      "id": "o3s3",
+      "type": "mc",
+      "q": "Mi a közös a két forrásban a világi hatalom szerepéről?",
+      "options": [
+       "Az egyház a világi hatalmat saját céljai szolgálatára kívánja használni",
+       "A világi hatalom teljesen független az egyháztól",
+       "A világi hatalom irányítja az egyházat",
+       "A világi hatalom nem létezik"
+      ],
+      "answer": 0,
+      "explain": "A világi kard csak a papok jóváhagyásával működik, az eretnekeket pedig a világi hatalomnak adják át.",
+      "ref": "tk. 92–93. o.",
+      "source": {
+       "title": "Az egyház és a világi hatalom",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "IV. lateráni zsinat (1215)",
+          "„Az eretnekségben elmarasztaltakat pedig a mindenkori világi hatalmak legfőbb képviselőinek vagy azok megbízott ügyvivőinek kell megbüntetés céljából átadni […]”"
+         ],
+         [
+          "Unam sanctam (VIII. Bonifác, 1302)",
+          "„Mindkét kard, a lelki is, az anyagi is az egyház hatalmában van. […] a lelkit a papok forgatják, az anyagit a királyok s a katonák ugyan, de csak akkor, ha a papok azt helyeslik vagy megengedik.”"
+         ]
+        ]
+       },
+       "cite": "tk. 92–93. o."
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "o3b1",
+      "type": "mc",
+      "q": "Mi fejezi ki legjobban a wormsi konkordátum kompromisszumát?",
+      "options": [
+       "Gyűrű és pásztorbot (lelki jelvények) az egyházé, a regáliák a jogar által a császáré",
+       "A gyűrű és a pásztorbot a császáré, a jogar a pápáé",
+       "A császár lemondott a koronáról",
+       "A pápa lemondott a püspökök kinevezéséről"
+      ],
+      "answer": 0,
+      "explain": "A lelki és a világi hatalom jelképeit szétválasztották.",
+      "ref": "tk. 89. o."
+     },
+     {
+      "id": "o3b2",
+      "type": "mc",
+      "q": "Mit jelképezett Barbarossa legnanói veresége?",
+      "options": [
+       "A megvetett nem nemes gyalogosok legyőzték a hűbéres lovagokat",
+       "A lovagok legyőzték a pápa seregét",
+       "A császár elfoglalta Rómát",
+       "A pápa letette a császárt"
+      ],
+      "answer": 0,
+      "explain": "A vereség a lovagi harcmodor presztízsét is megtépázta.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "o3b3",
+      "type": "mc",
+      "q": "Melyik sor mutatja helyesen az állomások időrendjét?",
+      "options": [
+       "Canossa – Worms – Legnano – interregnum",
+       "Worms – Canossa – Legnano – interregnum",
+       "Legnano – Canossa – Worms – interregnum",
+       "Canossa – Legnano – Worms – interregnum"
+      ],
+      "answer": 0,
+      "explain": "1077 – 1122 – 1176 – II. Frigyes halála után.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     }
+    ],
+    "hard": [
+     {
+      "id": "o3h1",
+      "type": "multi",
+      "q": "Mely állítások igazak a pápa és a császár küzdelmének állomásairól? Jelöld be az összes helyeset!",
+      "options": [
+       "IV. Henrik 1077-ben bűnbánóként kereste fel a pápát Canossában",
+       "A wormsi konkordátumot 1122-ben kötötték, az I. lateráni zsinat 1123-ban követte",
+       "II. Frigyes hatalmának támasza Szicília volt",
+       "A legnanói csatában Barbarossa legyőzte a Lombard Ligát",
+       "Barbarossa a pápa lovászaként szolgált"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Barbarossa éppen megtagadta a lovászszolgálatot, és Legnanónál vereséget szenvedett.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o3h2",
+      "type": "match",
+      "q": "Párosítsd az állomást a pápával!",
+      "pairs": [
+       [
+        "Canossa (1077)",
+        "VII. Gergely"
+       ],
+       [
+        "wormsi konkordátum (1122)",
+        "II. Callixtus"
+       ],
+       [
+        "legnanói csata (1176)",
+        "III. Sándor"
+       ],
+       [
+        "Unam sanctam (1302)",
+        "VIII. Bonifác"
+       ]
+      ],
+      "explain": "A pápák neve az egyes állomásokhoz kötődik.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o3h3",
+      "type": "mc",
+      "q": "Mi a közös Barbarossa és II. Frigyes politikájában, és mi lett a következménye?",
+      "options": [
+       "Mindketten Itáliára összpontosítottak, ezért Németországban a központi hatalom meggyengült, a birodalom szétesett",
+       "Mindketten Németországra összpontosítottak, ezért Itália megerősödött",
+       "Mindketten lemondtak Itáliáról, ezért a pápa uralkodott",
+       "Mindketten legyőzték a pápát, ezért a császárság megerősödött"
+      ],
+      "answer": 0,
+      "explain": "Barbarossa uralkodása harmadát Itáliában töltötte, II. Frigyes pedig Szicíliában volt erős.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     }
+    ]
+   },
+   "tag": "Canossától Legnanóig",
+   "icon": "swords"
+  },
+  {
+   "id": "o4",
+   "title": "Bajok és orvoslásuk",
+   "subtitle": "Simónia, invesztitúra, cölibátus: probléma és megoldás",
+   "bank": {
+    "normal": [
+     {
+      "id": "o4n1",
+      "type": "mc",
+      "q": "Mi a kapcsolat a világi invesztitúra és a simónia között?",
+      "options": [
+       "Ha az uralkodó nevezi ki a püspököket, a tisztség könnyen pénzért vagy hűségért cserél gazdát, így terjed a simónia",
+       "A kettő ugyanaz a fogalom",
+       "A simónia a papok házasságát jelenti, az invesztitúra az eretnekeket",
+       "Egymáshoz semmi közük"
+      ],
+      "answer": 0,
+      "explain": "A világi kinevezés teremtette meg a tisztségek adásvételének lehetőségét.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o4n2",
+      "type": "match",
+      "q": "Párosítsd a bajt a megoldási kísérlettel!",
+      "pairs": [
+       [
+        "simónia",
+        "a pénzért szerzett méltóság elvesztése (1123, 1. kánon)"
+       ],
+       [
+        "világi invesztitúra",
+        "wormsi konkordátum (1122)"
+       ],
+       [
+        "papi nősülés",
+        "az együttélés tilalma (1123, 3. kánon)"
+       ],
+       [
+        "pápaválasztás befolyásolása",
+        "bíborosi pápaválasztás (1059)"
+       ]
+      ],
+      "explain": "A 11–12. század reformjai a 9–10. századi bajokra válaszoltak.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o4n3",
+      "type": "mc",
+      "q": "Miért „sötét kor” a 9–10. század a pápaságban, és hogyan kapcsolódik ez a későbbi reformokhoz?",
+      "options": [
+       "Az egyházszervezet a világi hatalmak ellenőrzése alá került, a reformok célja a függetlenség visszaszerzése",
+       "A pápák elvesztették latin tudásukat, a reformok az oktatást fejlesztették",
+       "A keleti egyház uralta a pápaságot, a reformok ezt szüntették meg",
+       "A szerzetesek vezették az egyházat, a reformok ezt tiltották"
+      ],
+      "answer": 0,
+      "explain": "A sötét kor visszaélései (simónia, invesztitúra, nősülés) adták a reformok céljait.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o4n4",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A papi nősülés és a simónia elleni küzdelem ugyanannak a reformnak a része volt, ezért az I. lateráni zsinat (1123) mindkettőt tiltotta.",
+      "answer": true,
+      "explain": "Az 1. kánon a simóniát, a 3. a papok törvénytelen együttélését tiltja.",
+      "ref": "tk. 92. o."
+     },
+     {
+      "id": "o4n5",
+      "type": "mc",
+      "q": "Mi a különbség a katolikus és az ortodox gyakorlat között a papi nőtlenségben, és mit tett ezen a nyugati reform?",
+      "options": [
+       "A katolikus papokra is vonatkozik a cölibátus, az ortodox házas férfit is pappá szentelhet. A nyugati reform a nőtlenséget megszilárdította",
+       "Mindkettő házas papokat szentel, a reform ezt engedélyezte",
+       "Az ortodoxoknál csak a papok nőtlenek, a katolikusoknál mindenki házas",
+       "Nincs különbség, a reform eltörölte a cölibátust"
+      ],
+      "answer": 0,
+      "explain": "A lateráni tilalom a katolikus papság nőtlenségét erősítette.",
+      "ref": "tk. 88., 92. o."
+     },
+     {
+      "id": "o4n6",
+      "type": "mc",
+      "q": "Melyik intézkedés vonta ki leginkább a pápaválasztást a világi befolyás alól?",
+      "options": [
+       "Az 1059-es zsinat döntése a bíborosi pápaválasztásról",
+       "A wormsi konkordátum (1122)",
+       "Canossa (1077)",
+       "Az I. lateráni zsinat (1123)"
+      ],
+      "answer": 0,
+      "explain": "II. Miklós zsinata kizárta a választásból a római nemeseket és a császárt.",
+      "ref": "vázlat"
+     },
+     {
+      "id": "o4n7",
+      "type": "mc",
+      "q": "Mi a különbség a simónia és a világi invesztitúra között?",
+      "options": [
+       "Simónia: a tisztség pénzért cserél gazdát; invesztitúra: a világi uralkodó iktatja be az egyházi tisztviselőt",
+       "Simónia: az uralkodó iktat be; invesztitúra: a tisztség pénzért cserél gazdát",
+       "Mindkettő az eretnekek megbüntetését jelenti",
+       "Mindkettő a szerzetesek fogadalma"
+      ],
+      "answer": 0,
+      "explain": "Az invesztitúra a hatalom átadásáról szól, a simónia a tisztség adásvételéről.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     }
+    ],
+    "source": [
+     {
+      "id": "o4s1",
+      "type": "mc",
+      "q": "Melyik probléma megoldására született az idézett megállapodás, és mit tartott meg a császár?",
+      "options": [
+       "Az invesztitúra kérdését rendezte; a császár a regáliák (birtokok) adományozását tartotta meg a jogar által",
+       "A simóniát oldotta meg; a császár a pápaválasztást tartotta meg",
+       "A papi nősülést tiltotta; a császár a püspöki gyűrűt tartotta meg",
+       "Az eretnekséget tiltotta; a császár a pásztorbotot tartotta meg"
+      ],
+      "answer": 0,
+      "explain": "A wormsi konkordátum kompromisszuma: a lelki jelvények az egyházé, a világi birtokok a császáré.",
+      "ref": "tk. 89. o.",
+      "source": {
+       "title": "A wormsi konkordátum (1122)",
+       "text": "„Én, Henrik […] minden gyűrűvel és pásztorbottal történő invesztitúráról lemondok, és megengedem, hogy […] minden egyházában kánoni választás és szabad felszentelés legyen […] Én Callixtus püspök […] megengedem, hogy a […] megválasztott pedig a regáliákat a jogar által tőled kapja meg […]”",
+       "cite": "A wormsi konkordátum (2014. májusi emelt szintű érettségi forrása, órai prezentáció)"
+      }
+     },
+     {
+      "id": "o4s2",
+      "type": "mc",
+      "q": "Mi a konfliktus lényege a két részlet között?",
+      "options": [
+       "A papok családi és személyes érvekkel védik a házasságot, a zsinat az Apostoli Szék tekintélyével tiltja",
+       "Mindkét fél a cölibátus mellett érvel",
+       "A zsinat engedélyezi a papi házasságot",
+       "A papok a simóniát védik"
+      ],
+      "answer": 0,
+      "explain": "A reform fegyelmezést jelentett: a cölibátus a papság egységes szabálya lett.",
+      "ref": "tk. 92. o.",
+      "source": {
+       "title": "Papi nősülés: érvek és tilalom",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "Nős papok érvei",
+          "„Jobb házasságban élni, mint vágytól égni…” „Családunkat hogy hagyhatnánk…”"
+         ],
+         [
+          "I. lateráni zsinat (1123)",
+          "„3. Teljesen megtiltjuk az áldozópapok, diakónusok vagy szubdiakónusok ágyasokkal és feleségekkel való törvénytelen együttélését.”"
+         ]
+        ]
+       },
+       "cite": "tk. 92. o.; órai prezentáció"
+      }
+     },
+     {
+      "id": "o4s3",
+      "type": "mc",
+      "q": "Mi a közös a két forrásban?",
+      "options": [
+       "Mindkettő az egyház erkölcsi tisztaságát és a világi szempontoktól való függetlenségét követeli",
+       "Mindkettő a világi uralkodók beavatkozását támogatja",
+       "Mindkettő a papok megházasodását szorgalmazza",
+       "Mindkettő az egyházi vagyon növelését kéri"
+      ],
+      "answer": 0,
+      "explain": "A fényűzés bírálata és a simónia tilalma egyaránt az egyház megtisztítását célozza.",
+      "ref": "tk. 90., 92. o.",
+      "source": {
+       "title": "Az egyház megtisztítása",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "Szent Bernát egyes szerzetesekről",
+          "„Láttam egy apátot, akit több mint hatvan lovas követett. […] Az Egyház ragyog az épületeiben, de meghal a szegény emberek lelkében…”"
+         ],
+         [
+          "I. lateráni zsinat (1123)",
+          "„1. Az Apostoli Szék tekintélyével teljesen megtiltjuk, hogy valakit az Isten Egyházában pénzért szenteljenek fel, vagy léptessenek elő.”"
+         ]
+        ]
+       },
+       "cite": "tk. 90., 92. o.; órai prezentáció"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "o4b1",
+      "type": "mc",
+      "q": "Honnan ered a simónia elnevezése, és miért találó?",
+      "options": [
+       "Simon mágus pénzért akart apostoli hatalmat vásárolni: a szent dolgok adásvételét jelenti",
+       "Simon Péter apostol után, aki az egyház alapítója volt",
+       "Simon bíboros után, aki eladta a pápai trónt",
+       "A bencés Simon apát után, aki földet vásárolt"
+      ],
+      "answer": 0,
+      "explain": "Csel 8, 9–24: Simon mágus pénzért akart szent hatalmat kapni.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "o4b2",
+      "type": "mc",
+      "q": "Ki szólt bele a pápaválasztásba 962 után, és ki kapta meg a jogot 1059-től?",
+      "options": [
+       "962 után a császárok is beleszóltak (a római nemesség mellett); 1059-től a bíborosok választanak",
+       "962 után a bíborosok, 1059-től a császár",
+       "Mindvégig csak a római nemesek",
+       "962 után a püspökök, 1059-től a szerzetesek"
+      ],
+      "answer": 0,
+      "explain": "A bíborosi választás a császári és a nemesi befolyás kizárását célozta.",
+      "ref": "vázlat"
+     },
+     {
+      "id": "o4b3",
+      "type": "mc",
+      "q": "Miért tekinthető a wormsi konkordátum és az I. lateráni zsinat egymást kiegészítő lépésnek (1122–1123)?",
+      "options": [
+       "Az egyik az uralkodó és az egyház viszonyát rendezte, a másik az egyház belső fegyelmét (simónia, papi nősülés)",
+       "Az egyik az eretnekeket, a másik a keleti egyházat tárgyalta",
+       "Mindkettő csak a pápaválasztásról szólt",
+       "Az egyik a császárt, a másik a keleti császárt koronázta meg"
+      ],
+      "answer": 0,
+      "explain": "A reform kifelé (világi hatalom) és befelé (fegyelem) is rendezte a helyzetet.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     }
+    ],
+    "hard": [
+     {
+      "id": "o4h1",
+      "type": "multi",
+      "q": "Mely állítások igazak a 11. század közepi pápai zűrzavarról és az 1059-es reformról? Jelöld be az összes helyeset!",
+      "options": [
+       "IX. Benedek 18 évesen lett pápa",
+       "III. Szilvesztert a tusculumi párt lemondatta",
+       "A zavar végén II. Kelemen lett a pápa",
+       "A bíborosi pápaválasztás elejét vette a világi pártok befolyásának",
+       "A zűrzavar a keleti egyházban zajlott"
+      ],
+      "answers": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explain": "A római nemesi pártok játszották ki egymást a pápai tróntól, erre válaszolt az 1059-es zsinat.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "o4h2",
+      "type": "mc",
+      "q": "Melyik sorrend adja meg helyesen a visszaélések elleni fellépések időrendjét?",
+      "options": [
+       "bíborosi pápaválasztás (1059) – Dictatus Papae (1075) – wormsi konkordátum (1122) – I. lateráni zsinat (1123)",
+       "Dictatus Papae (1075) – 1059 – 1123 – 1122",
+       "1123 – 1122 – 1075 – 1059",
+       "1059 – 1122 – 1075 – 1123"
+      ],
+      "answer": 0,
+      "explain": "A pápai önállóságtól az elvi programon át a kompromisszumig és a fegyelem megszilárdításáig.",
+      "ref": "összefüggések: vázlat, tk. 88–93. o."
+     },
+     {
+      "id": "o4h3",
+      "type": "mc",
+      "q": "Miért volt a császárnak anyagi érdeke az egyházi birtokok és a püspökök feletti hatalom megtartása?",
+      "options": [
+       "Mert az egyházi birtokok katonai szolgálatot adtak: 982-ben a 2000 páncélosból 1510-et egyházi birtokosok állítottak ki",
+       "Mert a püspökök minden vagyonukat a császárnak adták",
+       "Mert az egyház fizette a császár hadseregét a pápai adóból",
+       "Mert a püspökök a császár helyett uralkodtak"
+      ],
+      "answer": 0,
+      "explain": "A hűbériség miatt az invesztitúra katonai és gazdasági kérdés is volt.",
+      "ref": "vázlat (jobb)"
+     }
+    ]
+   },
+   "tag": "Bajok és orvoslásuk",
+   "icon": "coin"
+  }
+ ]
+}
