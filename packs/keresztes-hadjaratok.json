@@ -1,0 +1,1258 @@
+{
+ "id": "keresztes-hadjaratok",
+ "title": "A keresztes hadjáratok",
+ "grade": "9. évfolyam",
+ "draw": {
+  "normal": 3,
+  "source": 1,
+  "bonus": 1,
+  "hard": 1
+ },
+ "points": {
+  "normal": 1,
+  "bonus": 1,
+  "hard": 2
+ },
+ "modules": [
+  {
+   "id": "k1",
+   "title": "Miért indultak el?",
+   "subtitle": "Előzmények és okok: zarándoklat, szeldzsukok, Clermont",
+   "bank": {
+    "normal": [
+     {
+      "id": "k1n1",
+      "type": "mc",
+      "q": "Mi tette a 11. század végén veszélyessé a Szentföld felé vezető zarándokutakat?",
+      "options": [
+       "A szeldzsuk törökök előretörése Kisázsiában",
+       "A Magyar Királyság lezárta a szárazföldi utat",
+       "A normannok elfoglalták Jeruzsálemet",
+       "A pápa megtiltotta a zarándoklatokat"
+      ],
+      "answer": 0,
+      "explain": "A szeldzsuk törökök Manzikertnél (1071) legyőzték a bizánci sereget, és elfoglalták Kisázsia nagy részét. Így a zarándokút veszélyessé vált.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k1n2",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A 11. században a szentföldi zarándoklatok egyre népszerűbbek lettek, 1000 körül az előkelőknek a jeruzsálemi zarándokút presztízskérdéssé vált.",
+      "answer": true,
+      "explain": "A zarándoklat férfiaknak és nőknek egyaránt rangot jelentett. Ez az előzménye a későbbi „fegyveres zarándoklatnak”.",
+      "ref": "vázlat (bal)",
+      "more": "Az 1000 körüli időkben Magyarország kereszténnyé válása után az ország is a zarándokút állomása lett: a zarándokok a Bizáncba vezető szárazföldi úton Magyarországon is átmentek.",
+      "moreLabel": "További érdekesség"
+     },
+     {
+      "id": "k1n3",
+      "type": "mc",
+      "q": "Mi történt 1071-ben Manzikertnél?",
+      "options": [
+       "A szeldzsuk törökök legyőzték a bizánci sereget, Kisázsia nagy része elveszett Bizánc számára",
+       "A bizánci császár legyőzte az arabokat",
+       "A keresztesek elfoglalták Jeruzsálemet",
+       "A normannok elfoglalták Dél-Itáliát"
+      ],
+      "answer": 0,
+      "explain": "A vereség után Kisázsia szinte harc nélkül ment el, mert a bizánci vezetők egymással viszálykodtak.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k1n4",
+      "type": "mc",
+      "q": "Mit kért a bizánci császár a nyugati kereszténységtől?",
+      "options": [
+       "Katonai segítséget a törökök ellen: a pápától nyugati zsoldosokat kért",
+       "Pénzt a bizánci templomok építésére",
+       "Papokat, akik a keleti egyházat a pápa alá vezetik",
+       "Földet a császár számára Nyugaton"
+      ],
+      "answer": 0,
+      "explain": "I. Alexiosz zsoldosokat kért a törökök ellen. A pápa viszont egész háborút hirdetett.",
+      "ref": "tk. 97. o.; vázlat (bal)"
+     },
+     {
+      "id": "k1n5",
+      "type": "mc",
+      "q": "Hol és mikor hirdette meg II. Orbán pápa a keresztes háborút?",
+      "options": [
+       "Clermontban (Franciaország), 1095-ben",
+       "Rómában, 1054-ben",
+       "Konstantinápolyban, 1071-ben",
+       "Wormsban, 1122-ben"
+      ],
+      "answer": 0,
+      "explain": "II. Orbán (1088–99) a clermont-i zsinaton hirdette meg a Szentföld felszabadítását.",
+      "ref": "tk. 97. o."
+     },
+     {
+      "id": "k1n6",
+      "type": "match",
+      "q": "Párosítsd az okot a hozzá tartozó szereplővel vagy csoporttal!",
+      "pairs": [
+       [
+        "a hit, a bűnbocsánat ígérete",
+        "a vallásos hívek tömegei"
+       ],
+       [
+        "földszerzés lehetősége",
+        "a földet nem öröklő lovagok"
+       ],
+       [
+        "kereskedelmi haszon és hajózás",
+        "Velence, Genova és Pisa"
+       ],
+       [
+        "katonai segítségkérés",
+        "a bizánci császár"
+       ]
+      ],
+      "explain": "A hadjáratnak vallási, társadalmi és gazdasági okai is voltak.",
+      "ref": "tk. 97. o.; vázlat (bal)"
+     },
+     {
+      "id": "k1n7",
+      "type": "mc",
+      "q": "Miért vonzotta a hadjárat különösen a nem elsőszülött lovagokat?",
+      "options": [
+       "Az elsőszülöttségi öröklés miatt nekik nem jutott uradalom, ezért földszerzést reméltek",
+       "A pápa nekik adott adómentességet",
+       "A bizánci császár magas zsoldot ígért",
+       "Mert a lovagoknak kötelező volt részt venniük"
+      ],
+      "answer": 0,
+      "explain": "Az elsőszülöttségi szokás szerint az uradalom az elsőszülöttre szállt, a többiek vagyon nélkül maradtak.",
+      "ref": "tk. 97. o."
+     }
+    ],
+    "source": [
+     {
+      "id": "k1s1",
+      "type": "mc",
+      "q": "Mit ígér a pápa a forrás szerint a keresztes hadjáratban részt vevőknek?",
+      "options": [
+       "A lelkük megmentését és nagy jutalmat, a szegényeknek is",
+       "Földbirtokot és adómentességet",
+       "Zsoldot a bizánci császártól",
+       "A pápai trón megszerzését"
+      ],
+      "answer": 0,
+      "explain": "A forrás a bűnbocsánatot és az üdvösséget ígéri; a szegény is csatlakozhat, mert az Úr irgalma elég neki.",
+      "ref": "tk. 97. o.",
+      "source": {
+       "title": "Krónika az első keresztes háborúról (1100 körül)",
+       "text": "„… ha valaki az Urat […] és az ő példáját követve a keresztet hűségesen akarja hordozni, ne késlekedjék gyorsan a szent sír felé vezető ösvényen zarándokolni. […] »Ha valaki lelkét meg akarja menteni, ne késlekedjék az Úr útját alázatosan elkezdeni; ha pedig pénzben szűkölködnék is, elegendő lesz neki az Úr irgalma.« […] »Sokat kell szenvednetek az én nevemért […]« és végezetül: »nagy jutalomban lesz részetek«.”",
+       "cite": "Krónika az első keresztes háborúról, 1100 körül (tk. 97. o.)"
+      }
+     },
+     {
+      "id": "k1s2",
+      "type": "mc",
+      "q": "Melyik réteget szólította meg különösen az, hogy „itt szegények, ott gazdagok”?",
+      "options": [
+       "A szegény lovagokat és a parasztokat, akik jobb sorsot reméltek",
+       "A bizánci császárt",
+       "A pápai udvar tisztviselőit",
+       "A gazdag kereskedőket"
+      ],
+      "answer": 0,
+      "explain": "Orbán beszéde a vallási lelkesedést és a földi remények (zsákmány, birtok) egyaránt megszólította.",
+      "ref": "vázlat (bal)",
+      "source": {
+       "title": "II. Orbán beszédének fő gondolatai (összefoglalás)",
+       "text": "Az Isten házát istállóvá alakították át; támadják a zarándokokat; segíteni kell a keleti testvéreknek; aki itt meghal, bűnbocsánatot kap; itt szegények és Isten ellenségei, ott gazdagok és az Úr kegyeltjei vannak.",
+       "cite": "A clermont-i beszéd tartalma a vázlat szerint (Szgy., 206. o.)"
+      }
+     },
+     {
+      "id": "k1s3",
+      "type": "mc",
+      "q": "Mi következik a három adatból?",
+      "options": [
+       "A török előretörés vezetett a bizánci segélykérésig, majd a hadjárat meghirdetéséig",
+       "A pápa hirdetése okozta a török hódítást",
+       "Bagdad elfoglalása a keresztesek műve volt",
+       "Manzikert után Bizánc győzött"
+      ],
+      "answer": 0,
+      "explain": "Az események oksági láncot alkotnak: török hódítás – Kisázsia elvesztése – segélykérés – Clermont.",
+      "ref": "tk. 97. o.; vázlat (bal)",
+      "source": {
+       "title": "A török előretörés és a hadjárat",
+       "table": {
+        "head": [
+         "Év",
+         "Esemény"
+        ],
+        "rows": [
+         [
+          "1055",
+          "A szeldzsukok elfoglalják Bagdadot, megdöntik a Bujidák uralmát"
+         ],
+         [
+          "1071",
+          "Manzikert: a bizánci sereg veresége, Kisázsia nagy része elvész"
+         ],
+         [
+          "1095",
+          "Clermont: II. Orbán pápa meghirdeti a hadjáratot"
+         ]
+        ]
+       },
+       "cite": "vázlat (bal, jobb)"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "k1b1",
+      "type": "mc",
+      "q": "Milyen jelszóval és jellel indultak a hadjáratba?",
+      "options": [
+       "„Deus lo vult!” (Isten így akarja) – ruhájukra piros keresztet tűztek",
+       "„Ora et labora” – szürke csuklyát viseltek",
+       "„Pax et bonum” – fehér zászlót vittek",
+       "„Vivat rex” – királyi címert viseltek"
+      ],
+      "answer": 0,
+      "explain": "Orbán beszéde után ezrek térdre hullottak, és piros kereszteket tűztek fel.",
+      "ref": "vázlat (bal)",
+      "more": "A „keresztes” elnevezés a ruhára tűzött keresztről ered.",
+      "moreLabel": "További érdekesség"
+     },
+     {
+      "id": "k1b2",
+      "type": "mc",
+      "q": "Mit akartak az itáliai kereskedővárosok (Velence, Genova, Pisa) a hadjáratokból?",
+      "options": [
+       "Szállítást vállaltak, és kereskedelmi előnyöket reméltek",
+       "Földet akartak szerezni Magyarországon",
+       "A pápa trónját akarták megszerezni",
+       "A bizánci egyházat akarták a pápa alá vonni"
+      ],
+      "answer": 0,
+      "explain": "A hajók és a kereskedelem jó üzletet jelentettek; a dél-itáliai normannok is gazdasági és politikai érdekeket követtek.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k1b3",
+      "type": "mc",
+      "q": "Hogyan kapcsolódott a „Treuga Dei” (Isten békéje) a keresztes eszméhez?",
+      "options": [
+       "Az egyház korlátozta a lovagok viszályait, így az erőszak a hitetlenek elleni harc felé fordulhatott",
+       "A pápa megtiltotta a lovagoknak a fegyverviselést",
+       "A békét a bizánci császár kényszerítette ki",
+       "Az Isten békéje a zarándokokat tiltotta meg"
+      ],
+      "answer": 0,
+      "explain": "A lovagok lassan szabadultak meg a germán hadi erkölcstől (bárki támadhatott a szomszédjára). Az egyház ezt a szolgálatába fogadta.",
+      "ref": "vázlat (bal)"
+     }
+    ],
+    "hard": [
+     {
+      "id": "k1h1",
+      "type": "multi",
+      "q": "Mely állítások igazak a szeldzsuk törökökre és Bizánc helyzetére? (Jelöld be az összes igazat!)",
+      "options": [
+       "Irán felől érkező török népesség volt, először zsoldosként szolgáltak",
+       "A természetvallás helyett felvették az iszlámot",
+       "1055-ben elfoglalták Bagdadot, és megdöntötték a Bujidák uralmát",
+       "Kisázsia nagy része szinte harc nélkül elveszett Bizánc számára a belviszályok miatt",
+       "I. Alexiosz egész keresztes sereget kért a pápától"
+      ],
+      "answers": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explain": "A törökök fokozatosan váltak urakká a térségben: először zsoldosként jelentek meg, aztán felvették az iszlámot, majd Bagdadban a Bujidák helyére léptek. Kisázsia elvesztése nagyrészt Bizánc belső gyengeségének volt köszönhető. I. Alexiosz csak nyugati zsoldosokat kért, a pápa viszont ennél sokkal nagyobb mozgalmat indított.",
+      "ref": "vázlat (jobb)",
+      "more": "A bizánci császár tehát segítséget kért, a pápa pedig a segélykérésből háborút csinált. Ez a félreértés később is megterhelte a keresztesek és a bizánciak viszonyát.",
+      "moreLabel": "További magyarázat"
+     },
+     {
+      "id": "k1h2",
+      "type": "mc",
+      "q": "Miért volt II. Orbán beszéde ilyen hatásos?",
+      "options": [
+       "Mert sok irányzatot egyesített (vallásosság, bűnbocsánat, lovagi eszmény, földszerzés), és hatásos jelszavakat adott a tömegnek",
+       "Mert csak a lovagokhoz szólt, és világi hatalmat ígért nekik",
+       "Mert a bizánci császárral közösen lépett fel",
+       "Mert minden résztvevőnek pénzbeli zsoldot ígért"
+      ],
+      "answer": 0,
+      "explain": "Orbán lovagi családból származott, kiváló szónok volt, és jól ismerte a tömeglélektant. Elébe ment a kor hangulatának: egybegyűjtötte a különféle áramlatokat (vallási buzgalom, lovagi eszmények, szegénység), és hatásos jelszavakat adott. Az „Isten így akarja!” kiáltás és a piros keresztek mozgalommá tették a beszédet.",
+      "ref": "vázlat (jobb)",
+      "more": "A lelkesedést a prédikátorok még tovább fokozták: sokan „ráígértek” Orbánra. Az amiens-i Péter például fanatikus aszkéta volt, akit a tömeg szinte szentként követett.",
+      "moreLabel": "További magyarázat"
+     },
+     {
+      "id": "k1h3",
+      "type": "match",
+      "q": "Párosítsd a fogalmat a magyarázatával!",
+      "pairs": [
+       [
+        "zarándoklat",
+        "vallási célú út szent helyre"
+       ],
+       [
+        "bűnbocsánat (búcsú)",
+        "a bűnök büntetésének elengedése jócselekedetért vagy szolgálatért"
+       ],
+       [
+        "Treuga Dei",
+        "az egyház által hirdetett „Isten békéje”, a lovagi viszályok korlátozása"
+       ],
+       [
+        "fegyveres zarándoklat",
+        "a szent helyek visszafoglalására indított keresztes háború"
+       ]
+      ],
+      "explain": "A fegyveres zarándoklat a zarándoklat és a háború ötvözése volt: a lovagi harcot az egyház vallási szolgálatnak tekintette.",
+      "ref": "vázlat (jobb)",
+      "more": "A zarándok a hadjáratban is „zarándok” maradt: a keresztet felvevő harcosokat az egyház védelme és kiváltságai illették meg.",
+      "moreLabel": "További magyarázat"
+     }
+    ]
+   },
+   "tag": "Clermont, 1095",
+   "icon": "cross"
+  },
+  {
+   "id": "k2",
+   "title": "Az első hadjárat",
+   "subtitle": "Szegények hadai, lovagi főseregek, Jeruzsálem 1099, keresztes államok",
+   "bank": {
+    "normal": [
+     {
+      "id": "k2n1",
+      "type": "mc",
+      "q": "Kik voltak a „szegények hadai”?",
+      "options": [
+       "Szervezetlen paraszti és szegény lovagi csoportok, Amiens-i (Remete) Péter és Nincstelen Walter vezetésével",
+       "Bouillon Gottfried hivatásos katonái",
+       "A bizánci császár zsoldosai",
+       "A templomosok első lovagjai"
+      ],
+      "answer": 0,
+      "explain": "A „szegények hadai” 1096-ban indultak, a főseregek előtt. Vezetőik között Amiens-i Péter és Nincstelen Walter is ott volt.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k2n2",
+      "type": "mc",
+      "q": "Mi lett a szegények hadainak sorsa?",
+      "options": [
+       "Rabolták a vidéket, a Rajna mentén pogromokat követtek el, Kálmán szétszórta őket Magyarországon, Kisázsiában a törökök megsemmisítették őket",
+       "Elfoglalták Jeruzsálemet",
+       "Visszatértek Franciaországba, és elosztották a földeket",
+       "Átvették a lovagi főseregek vezetését"
+      ],
+      "answer": 0,
+      "explain": "Fegyelmezetlenek voltak, és hiányzott a felszerelésük. A hadjárat elején így sok áldozatot követeltek.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k2n3",
+      "type": "mc",
+      "q": "Kik vezették az első hadjárat lovagi főseregeit?",
+      "options": [
+       "Bouillon Gottfried, Bohemund, Tankréd és Toulouse-i Rajmund",
+       "Barbarossa Frigyes és Oroszlánszívű Richárd",
+       "Amiens-i Péter és Nincstelen Walter",
+       "II. Orbán és I. Alexiosz"
+      ],
+      "answer": 0,
+      "explain": "A vezetők között széthúzás volt: mindegyik a saját érdekeit is követte.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k2n4",
+      "type": "mc",
+      "q": "Melyik úton jutottak el a lovagi főseregek Palesztinába?",
+      "options": [
+       "Konstantinápolyon és Kisázsián át",
+       "Egyiptomon át, tengeri úton",
+       "Rómán és Szicílián át",
+       "Közvetlenül a Fekete-tengeren"
+      ],
+      "answer": 0,
+      "explain": "A főseregek Konstantinápoly érintésével keltek át Kisázsián.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k2n5",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Jeruzsálem 1099. július 15-i elfoglalása után a keresztesek lemészárolták a város muszlim és zsidó lakosságát.",
+      "answer": true,
+      "explain": "A hadjáratok tragikus jellemzője a kölcsönös kegyetlenség volt. A jeruzsálemi vérfürdő ennek egyik legismertebb példája.",
+      "ref": "tk. 97. o."
+     },
+     {
+      "id": "k2n6",
+      "type": "match",
+      "q": "Párosítsd a keresztes államot a fennállásának idejével (tk. térképe alapján)!",
+      "pairs": [
+       [
+        "Edesszai Grófság",
+        "1098–1150"
+       ],
+       [
+        "Antiochiai Fejedelemség",
+        "1098–1268"
+       ],
+       [
+        "Jeruzsálemi Királyság",
+        "1099–1291"
+       ],
+       [
+        "Tripoliszi Grófság",
+        "1109–1289"
+       ]
+      ],
+      "explain": "A keresztes államok rövid életűek voltak: a 13. század végére a muszlimok kiszorították őket.",
+      "ref": "tk. 97. o. (térkép)",
+      "img": "img/keresztes_terkep.jpg"
+     },
+     {
+      "id": "k2n7",
+      "type": "mc",
+      "q": "Hogyan nevezte magát Bouillon Gottfried Jeruzsálem elfoglalása után?",
+      "options": [
+       "A Szentsír védelmezőjének; utóda, Balduin már királyként uralkodott",
+       "Császárnak, és Jeruzsálemet Bizánchoz csatolta",
+       "Pápának, és Rómából irányította a várost",
+       "A török szultán hűbéresének"
+      ],
+      "answer": 0,
+      "explain": "Gottfried még nem viselte a királyi címet. Utódja, Balduin már Jeruzsálem királya lett.",
+      "ref": "vázlat (bal)"
+     }
+    ],
+    "source": [
+     {
+      "id": "k2s1",
+      "type": "mc",
+      "q": "Mit mutat a részlet a hadjáratok jellegéről?",
+      "options": [
+       "A hadjáratokat a vallási eszmény mellett kölcsönös erőszak is jellemezte",
+       "A keresztesek mindig kegyelmet adtak az ellenségnek",
+       "A hadjáratok békés zarándoklatok maradtak",
+       "A muszlimok sosem harcoltak a keresztesek ellen"
+      ],
+      "answer": 0,
+      "explain": "A „kölcsönös kegyetlenség” azt jelenti, hogy mindkét fél követett el vérengzést.",
+      "ref": "tk. 97. o.",
+      "source": {
+       "title": "A tankönyv a hadjáratokról",
+       "text": "„A hadjáratok tragikus jellemzője volt a kölcsönös kegyetlenség. A keresztesek lemészárolták például Jeruzsálem muszlim és zsidó lakosait. A negyedik keresztes hadjárat során elfoglalták és kifosztották Konstantinápolyt, a keleti kereszténység központját.”",
+       "cite": "tk. 97. o."
+      }
+     },
+     {
+      "id": "k2s2",
+      "type": "mc",
+      "q": "Mi a leírásban megfigyelhető kettősség?",
+      "options": [
+       "A keresztesek egyszerre gyilkoltak és vezekeltek",
+       "A keresztesek mindenkit megkíméltek",
+       "A keresztesek visszatértek Nyugatra a győzelem után",
+       "A keresztesek csak a vezetőiket ölték meg"
+      ],
+      "answer": 0,
+      "explain": "A keresztes vezetők a vérfürdő után imádkozva, vezekelve mentek a Szentsírhoz. A két viselkedés a kor gondolkodásában nem zárta ki egymást.",
+      "ref": "vázlat (jobb)",
+      "source": {
+       "title": "Jeruzsálem bevétele (Fulcher de Chartres leírása nyomán)",
+       "text": "A keresztesek három év szenvedés (éhség, szomjúság, halál, gúny) után értek a város falai alá. A bevétel után mintegy tízezer embert mészároltak le a Salamon-templomban, majd a Szentsírhoz vonultak imádkozni és vezekelni.",
+       "cite": "Szgy., 218. o. (vázlat, jobb)"
+      }
+     },
+     {
+      "id": "k2s3",
+      "type": "mc",
+      "q": "Mi a fő különbség a két csoport között?",
+      "options": [
+       "A főseregek szervezettebbek voltak, fejedelmek vezették őket, és elérték céljukat",
+       "A szegények hadai voltak szervezettebbek",
+       "A főseregek a szegények hadai előtt indultak",
+       "A szegények hadai elfoglalták Jeruzsálemet"
+      ],
+      "answer": 0,
+      "explain": "A szervezettség és a vezetés döntött a két csoport sorsáról.",
+      "ref": "vázlat (bal)",
+      "source": {
+       "title": "Szegények hadai és lovagi főseregek",
+       "table": {
+        "head": [
+         "Szempont",
+         "Szegények hadai",
+         "Lovagi főseregek"
+        ],
+        "rows": [
+         [
+          "Vezetők",
+          "Amiens-i Péter, Nincstelen Walter",
+          "Bouillon Gottfried, Bohemund, Tankréd, Rajmund"
+         ],
+         [
+          "Szervezettség",
+          "kevés, fegyelmezetlen",
+          "lovagok, szervezettebb, de széthúzó"
+         ],
+         [
+          "Sorsuk",
+          "szétszórták őket, Kisázsiában megsemmisültek",
+          "Jeruzsálem elfoglalása (1099)"
+         ]
+        ]
+       },
+       "cite": "vázlat (bal)"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "k2b1",
+      "type": "mc",
+      "q": "A térkép szerint melyik keresztes állam állt fenn a legrövidebb ideig?",
+      "options": [
+       "Az Edesszai Grófság (1098–1150)",
+       "Az Antiochiai Fejedelemség",
+       "A Jeruzsálemi Királyság",
+       "A Tripoliszi Grófság"
+      ],
+      "answer": 0,
+      "explain": "Edessza 1144-ben török kézre került, a grófság 1150-ben megszűnt. Ez váltotta ki a második hadjáratot.",
+      "ref": "tk. 97. o. (térkép)",
+      "img": "img/keresztes_terkep.jpg",
+      "more": "A térképen Edessza az északkeleti „előbástya”: a legkeletebben fekvő keresztes állam volt, ezért sebezhető is.",
+      "moreLabel": "További érdekesség"
+     },
+     {
+      "id": "k2b2",
+      "type": "mc",
+      "q": "Mi volt Magyarország szerepe a zarándokutakban?",
+      "options": [
+       "A kereszténnyé válás után az ország átvonulási terület lett Bizánc felé",
+       "Magyarország volt a keresztes seregek egyetlen kikötője",
+       "Magyarország elfoglalta Konstantinápolyt",
+       "Magyarország megtiltotta a zarándokok átvonulását"
+      ],
+      "answer": 0,
+      "explain": "A zarándokok Magyarországon át mentek Bizáncba, majd Kisázsián át (vagy hajón) a Szentföldre.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k2b3",
+      "type": "mc",
+      "q": "Milyen államformát hoztak létre a keresztesek a meghódított területeken?",
+      "options": [
+       "Hűbériségre épülő keresztes államokat",
+       "Köztársaságot, a bizánci császárhoz kötve",
+       "Pápai államot, a pápa közvetlen irányításával",
+       "Törzsi szövetséget"
+      ],
+      "answer": 0,
+      "explain": "A lovagok nyugati mintára, hűbéri rendszerben szervezték meg az új államokat.",
+      "ref": "tk. 97. o."
+     }
+    ],
+    "hard": [
+     {
+      "id": "k2h1",
+      "type": "multi",
+      "q": "Mely állítások igazak az első hadjáratra? (Jelöld be az összes igazat!)",
+      "options": [
+       "Bouillon Gottfried Alsó-Lotharingia hercege volt, és vagyona jelentős részét eladta a hadjárat miatt",
+       "A főseregekhez sok irreguláris, harcra kevésbé alkalmas kísérő is csatlakozott",
+       "A keresztes vezetők között széthúzás volt",
+       "A keresztesek a partvidéken kívül a belső területeket is tartósan meghódították",
+       "A hadjáratot II. Fülöp Ágost francia király vezette"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Gottfried vagyona eladásával és a hatalmas tömeg bizonyítja, mekkora volt a lelkesedés. A tömeg azonban nehezen volt irányítható, a vezetők között pedig vetélkedés volt. A keresztesek csak a partvidéket tartották meg. II. Fülöp Ágost a 3. hadjáratban szerepelt.",
+      "ref": "vázlat (jobb)",
+      "more": "A vázlat a főseregek létszámát mintegy háromszázezer főre becsüli, de ebben sok irreguláris, fegyvertelen zarándok is volt. A harcképes lovagok száma ennél jóval kisebb volt.",
+      "moreLabel": "További magyarázat"
+     },
+     {
+      "id": "k2h2",
+      "type": "mc",
+      "q": "Mi magyarázza a jeruzsálemi vérfürdőt?",
+      "options": [
+       "A hároméves szenvedés utáni elkeseredés és gyűlölet; közben a keresztesek vezekeltek is",
+       "A pápa parancsa, hogy minden lakost ki kell irtani",
+       "A bizánci császár hívta a sereget a város ellen",
+       "A muszlim védők feladták a várost, ezért nem volt harc"
+      ],
+      "answer": 0,
+      "explain": "Az éhség, szomjúság, halál és gúny három éve elkeserítette a keresztes sereget. A vérfürdő során mintegy tízezer embert végeztek ki, a halottak testéből a lenyelt aranyakat is kivágták. Ugyanakkor a vezetők a vérengzés után a Szentsírnál imádkoztak. A kor embere nem érezte ellentmondónak, hogy egyszerre gyilkol és vezekel.",
+      "ref": "vázlat (jobb)",
+      "more": "Ez a kettősség mutatja a hadjáratok lényegét: a harc vallási szolgálatnak számított. A vérengzés emléke hosszú időre mély árkot ásott a keresztények és muszlimok közé.",
+      "moreLabel": "További magyarázat"
+     },
+     {
+      "id": "k2h3",
+      "type": "mc",
+      "q": "Miért voltak a keresztes államok rövid életűek?",
+      "options": [
+       "Csak a part menti sávot tartották kevés lovaggal, ellenséges környezetben, ezért a nyugati utánpótlástól függtek",
+       "Mert a pápa feloszlatta őket",
+       "Mert a keresztes uralkodók nem akartak királyok lenni",
+       "Mert Bizánc azonnal visszafoglalta őket"
+      ],
+      "answer": 0,
+      "explain": "Nem hódították meg a belső területeket, ezért a keresztes államok szűk partvidéken, nagyobb muszlim államok között éltek. A nyugati lovagok száma kicsi volt, a tartós uralomhoz folyamatos utánpótlás kellett. A 13. század végére a muszlimok kiszorították őket.",
+      "ref": "vázlat (jobb)",
+      "more": "A térkép szerint a Jeruzsálemi Királyság (1099–1291) állt fenn a legtovább, Akkon eleste (1291) zárta le a keresztes uralmat a szárazföldön. A Ciprusi Királyság ezután is keresztes kézben maradt.",
+      "moreLabel": "További magyarázat"
+     }
+    ]
+   },
+   "tag": "Deus lo vult!",
+   "icon": "swords"
+  },
+  {
+   "id": "k3",
+   "title": "Hadjáratok sorozata",
+   "subtitle": "2., 3. és 4. hadjárat, gyermekek, Akkon eleste",
+   "bank": {
+    "normal": [
+     {
+      "id": "k3n1",
+      "type": "mc",
+      "q": "Melyik esemény váltotta ki a második hadjáratot?",
+      "options": [
+       "Az Edesszai Grófság eleste 1144-ben",
+       "Jeruzsálem elfoglalása 1099-ben",
+       "A konstantinápolyi latin uralom megdőlése",
+       "Akkon eleste 1291-ben"
+      ],
+      "answer": 0,
+      "explain": "Edessza elvesztése (1144) után indult el III. Konrád és VII. Lajos serege.",
+      "ref": "tk. 97. o. (térkép); vázlat (bal)"
+     },
+     {
+      "id": "k3n2",
+      "type": "mc",
+      "q": "Kik vezették a második hadjáratot, és ki buzdított mellette?",
+      "options": [
+       "III. Konrád német király és VII. Lajos francia király; Szent Bernát gyújtó beszédekkel buzdított",
+       "Barbarossa Frigyes és Richárd; a pápa maga",
+       "Bouillon Gottfried és Rajmund; Szent Ferenc",
+       "II. András és III. Béla; Szent Domonkos"
+      ],
+      "answer": 0,
+      "explain": "A seregek Magyarországon át vonultak, de nagy részük Kisázsiában elpusztult.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k3n3",
+      "type": "mc",
+      "q": "Mi volt a harmadik hadjárat kiváltó oka?",
+      "options": [
+       "Jeruzsálem elestét 1187-ben (a hattíni csata után)",
+       "Edessza eleste 1144-ben",
+       "A bizánci császár segélykérése",
+       "Konstantinápoly elfoglalása"
+      ],
+      "answer": 0,
+      "explain": "A harmadik hadjárat 1187 után indult, Jeruzsálem elvesztése miatt.",
+      "ref": "tk. 97. o. (térkép); vázlat (bal)"
+     },
+     {
+      "id": "k3n4",
+      "type": "mc",
+      "q": "Kik vezették a harmadik hadjáratot?",
+      "options": [
+       "I. (Barbarossa) Frigyes, II. Fülöp Ágost és Oroszlánszívű Richárd",
+       "III. Konrád, VII. Lajos és Szent Bernát",
+       "Bohemund, Tankréd és Rajmund",
+       "VIII. Bonifác, III. Ince és II. Orbán"
+      ],
+      "answer": 0,
+      "explain": "A három nagy uralkodó együtt indult, de a siker mégis elmaradt.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k3n5",
+      "type": "mc",
+      "q": "Mi lett a harmadik hadjárat eredménye?",
+      "options": [
+       "Jeruzsálemet nem szerezték vissza, de Richárd és Szaladin megállapodása szerint a szent helyek fegyvertelenül látogathatók lettek",
+       "Jeruzsálem újra keresztes kézre került",
+       "A keresztesek elfoglalták Kairót",
+       "Szaladin a keresztény hitre tért"
+      ],
+      "answer": 0,
+      "explain": "Fülöp Ágost eljutott Szíriába, de hazament, Richárd pedig Szaladinnal tárgyalt.",
+      "ref": "vázlat (jobb)"
+     },
+     {
+      "id": "k3n6",
+      "type": "match",
+      "q": "Párosítsd a hadjáratot a fő jellemzőjével!",
+      "pairs": [
+       [
+        "1. hadjárat (1096–99)",
+        "Jeruzsálem elfoglalása"
+       ],
+       [
+        "2. hadjárat",
+        "Edessza eleste után indult, kevés tartós siker"
+       ],
+       [
+        "3. hadjárat (1189–92)",
+        "Barbarossa, II. Fülöp Ágost és Oroszlánszívű Richárd vezetésével"
+       ],
+       [
+        "4. hadjárat (1202–04)",
+        "Konstantinápoly elfoglalása"
+       ]
+      ],
+      "explain": "A későbbi hadjáratok már alig hoztak tartós sikert.",
+      "ref": "tk. 97. o.; vázlat (bal)"
+     },
+     {
+      "id": "k3n7",
+      "type": "mc",
+      "q": "Mi történt Barbarossa Frigyessel a hadjárat útján?",
+      "options": [
+       "Kisázsiában, egy folyóban meghalt",
+       "Elfoglalta Jeruzsálemet",
+       "Megtért az iszlámra",
+       "Hazatért, és lemondott a trónról"
+      ],
+      "answer": 0,
+      "explain": "A hadjárat nagy tekintélyű vezetője így nem érte el a Szentföldet.",
+      "ref": "vázlat (bal)",
+      "more": "A császár halála után serege nagy része hazatért, így a hadjárat veszített erejéből.",
+      "moreLabel": "További érdekesség"
+     }
+    ],
+    "source": [
+     {
+      "id": "k3s1",
+      "type": "mc",
+      "q": "Mi a közös a második és a harmadik hadjáratban?",
+      "options": [
+       "A keresztes államok, illetve Jeruzsálem elvesztése váltotta ki őket, mégis alig hoztak tartós sikert",
+       "Mindkettő elfoglalta Jeruzsálemet",
+       "Mindkettőt a bizánci császár vezette",
+       "Mindkettő Konstantinápolyt foglalta el"
+      ],
+      "answer": 0,
+      "explain": "Mindkét hadjárat válasz volt egy muszlim sikerre, de a keresztes erő nem volt elég a tartós győzelemhez.",
+      "ref": "vázlat (bal)",
+      "source": {
+       "title": "A 2. és a 3. hadjárat",
+       "table": {
+        "head": [
+         "Hadjárat",
+         "Kiváltó ok",
+         "Résztvevők",
+         "Eredmény"
+        ],
+        "rows": [
+         [
+          "2. hadjárat",
+          "Kiváltó ok: Edessza eleste (1144)",
+          "Résztvevők: III. Konrád, VII. Lajos",
+          "Kevés tartós siker; a seregek nagy része Kisázsiában elpusztult"
+         ],
+         [
+          "3. hadjárat",
+          "Kiváltó ok: Jeruzsálem eleste (1187)",
+          "Résztvevők: Barbarossa, II. Fülöp Ágost, Richárd",
+          "Jeruzsálem nem visszaszerezve; szabad zarándoklat"
+         ]
+        ]
+       },
+       "cite": "vázlat (bal, jobb)"
+      }
+     },
+     {
+      "id": "k3s2",
+      "type": "mc",
+      "q": "Mit mutat a két adat Jeruzsálem két elfoglalásáról?",
+      "options": [
+       "A lakosság sorsa eltért: 1099-ben vérfürdő, 1187-ben a keresztények váltságdíjért elvonulhattak",
+       "Mindkétszer lemészárolták a lakosságot",
+       "Mindkétszer minden lakos elhagyhatta a várost",
+       "Szaladin nem foglalta el Jeruzsálemet"
+      ],
+      "answer": 0,
+      "explain": "A kontraszt a hadjáratok kegyetlenségének és a lovagiasságnak kettősségét mutatja.",
+      "ref": "tk. 97. o.; vázlat (jobb)",
+      "source": {
+       "title": "Jeruzsálem két elfoglalása",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "1099 – a keresztesek",
+          "Lemészárolták a város muszlim és zsidó lakosait (tk. 97. o.)"
+         ],
+         [
+          "1187 – Szaladin",
+          "A keresztény lakosok váltságdíj fejében elvonulhattak (vázlat)"
+         ]
+        ]
+       },
+       "cite": "tk. 97. o.; vázlat (jobb)"
+      }
+     },
+     {
+      "id": "k3s3",
+      "type": "mc",
+      "q": "Miért volt különösen súlyos a negyedik hadjárat konstantinápolyi eseménye a keresztények szempontjából?",
+      "options": [
+       "Keresztények foglalták el és fosztották ki a keleti kereszténység központját, ami az 1054-es szakadást is mélyítette",
+       "Mert Konstantinápoly muszlim város volt",
+       "Mert a pápa kérte a város lerombolását",
+       "Mert a város a Szentföldön feküdt"
+      ],
+      "answer": 0,
+      "explain": "A keleti és a nyugati egyház viszonya a negyedik hadjárat után még rosszabb lett.",
+      "ref": "tk. 97. o.; vázlat (bal)",
+      "source": {
+       "title": "Konstantinápoly 1204-ben",
+       "table": {
+        "head": [
+         "Forrás",
+         "Részlet"
+        ],
+        "rows": [
+         [
+          "A tankönyv szerint",
+          "A negyedik keresztes hadjárat során elfoglalták és kifosztották Konstantinápolyt, a keleti kereszténység központját."
+         ],
+         [
+          "A vázlat szerint",
+          "A Bizánci Császárság helyett Latin Császárság (1204–1261) jött létre."
+         ]
+        ]
+       },
+       "cite": "tk. 97. o.; vázlat (bal)"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "k3b1",
+      "type": "mc",
+      "q": "Mit jelent a térképen a Konstantinápoly mellett álló 1204 és 1261?",
+      "options": [
+       "1204: a keresztesek elfoglalják (Latin Császárság); 1261: a görögök visszafoglalják",
+       "1204: a törökök foglalják el; 1261: Genova elfoglalja",
+       "1204: Bizánc függetlensége; 1261: a Latin Császárság kikiáltása",
+       "1204: Velence megalakul; 1261: a szeldzsukok győznek"
+      ],
+      "answer": 0,
+      "explain": "A térkép szerint a Bizánci Császárság helyén Latin Császárság állt, mellette a Nikaiai és a Trapezunti Császárság.",
+      "ref": "tk. 97. o. (térkép)",
+      "img": "img/keresztes_terkep.jpg",
+      "more": "A bizánci utódállamok közül a nikaiai császár foglalta vissza a várost 1261-ben.",
+      "moreLabel": "További érdekesség"
+     },
+     {
+      "id": "k3b2",
+      "type": "mc",
+      "q": "Ki biztatta a negyedik hadjárat résztvevőit Zára elfoglalására?",
+      "options": [
+       "Velence",
+       "A pápa",
+       "A magyar király",
+       "A bizánci császár"
+      ],
+      "answer": 0,
+      "explain": "Velencét a kereskedelmi érdek vezérelte: a hadjárat útja és szállítása Velencétől függött.",
+      "ref": "vázlat (bal)",
+      "more": "Zára akkoriban a magyar király birtoka volt, tehát a keresztesek egy keresztény város ellen fordultak. A pápa ezért kiközösítette a hadjárat résztvevőit, később feloldozta.",
+      "moreLabel": "További érdekesség"
+     },
+     {
+      "id": "k3b3",
+      "type": "mc",
+      "q": "Mit tudunk a gyermekek keresztes hadjáratáról (1212)?",
+      "options": [
+       "A történészek vitatják, mi történt: a francia és a német csoportok nem jutottak el a Szentföldre",
+       "A gyermekek elfoglalták Jeruzsálemet",
+       "A pápa vezette őket Konstantinápolyba",
+       "Barbarossa vezette őket"
+      ],
+      "answer": 0,
+      "explain": "A francia csoport tagjai elsüllyedtek, a németeket Itália hátáról hazaküldték.",
+      "ref": "vázlat (bal)",
+      "more": "Az eseményt vitatottnak tekintik, mert a források között ellentmondások vannak.",
+      "moreLabel": "További érdekesség"
+     }
+    ],
+    "hard": [
+     {
+      "id": "k3h1",
+      "type": "multi",
+      "q": "Mely állítások igazak a negyedik hadjáratra? (Jelöld be az összes igazat!)",
+      "options": [
+       "III. Ince pápa hirdette meg",
+       "Tengeri utat választottak, mert a szárazföldi út sok megpróbáltatással járt, és Egyiptom nélkül Jeruzsálem nem volt meghódítható",
+       "A vártnál kevesebben jelentek meg Velencében, ezért nem tudták kifizetni az egész összeget",
+       "Zára elfoglalását a pápa dicsérettel fogadta",
+       "A Latin Császárságot 1261-ben Genova és a görögök támadása döntötte meg"
+      ],
+      "answers": [
+       0,
+       1,
+       2,
+       4
+      ],
+      "explain": "A hadjárat tengeri úton indult, Velence hajóival. A hadsereg fele jött el Velencébe (sokan már Marseille-ben hajóztak be), de Velence az eredeti összeget követelte. A tartozás miatt Velence rávette őket Zára elfoglalására. A pápa ezt nem dicsérte, hanem a keresztesek kiközösítésével reagált. A Latin Császárságot 1261-ben Genova segítségével a görögök döntötték meg.",
+      "ref": "vázlat (jobb)",
+      "more": "A Latin Császárság rövid életű volt: 1204 és 1261 között állt fenn. A velencei kereskedők ezalatt sok bizánci kincset és műkincset vittek haza.",
+      "moreLabel": "További magyarázat"
+     },
+     {
+      "id": "k3h2",
+      "type": "mc",
+      "q": "Hogyan keveredtek bele a keresztesek a bizánci trónviszályokba, és mi lett a vége?",
+      "options": [
+       "A tél során a trónkövetelő ígéreteire beavatkoztak a bizánci belviszályba; 1204-ben elfoglalták és kifosztották Konstantinápolyt, így jött létre a Latin Császárság",
+       "A bizánci császár hívta őket, hogy Egyiptomot támadják meg",
+       "A pápa parancsára a bizánci egyházat akarták a pápa alá vonni",
+       "Genova hívta őket Zára ellen, így foglalták el Konstantinápolyt"
+      ],
+      "answer": 0,
+      "explain": "Zára után a keresztesek télre ott maradtak, és bizánci trónviszályba keveredtek. A trónkövetelő ígéreteit nem teljesítették, ezért a keresztesek erővel vették be a várost. 1204-ben elfoglalták és kifosztották Konstantinápolyt, az utána létrejött Latin Császárság viszont gyenge és rövid életű maradt.",
+      "ref": "vázlat (jobb)",
+      "more": "A velenciek a Hippodromról elvitték a négy bronzlovat, amely ma is Velencében, a Szent Márk-székesegyházban látható. A kifosztás a keleti egyház számára máig fájdalmas emlék, ezért kért bocsánatot II. János Pál pápa 2001-ben Görögországban.",
+      "moreLabel": "További magyarázat"
+     },
+     {
+      "id": "k3h3",
+      "type": "mc",
+      "q": "Miért segített Genova 1261-ben a görögöknek a Latin Császárság ellen?",
+      "options": [
+       "A bizánci visszafoglalás Genova flottájára épült, és Genova Velence ellenfele volt: a Latin Császárság megdöntésétől kereskedelmi előnyöket remélt",
+       "Mert Genova a pápa kérésére akarta helyreállítani a keleti egyházat",
+       "Mert Genova a Latin Császárság szövetségese volt",
+       "Mert Genova elfoglalta Egyiptomot"
+      ],
+      "answer": 0,
+      "explain": "A kereskedővárosok versenye a hadjáratok sorsát is befolyásolta: Velence a Latin Császárságot támogatta, Genova a görögök mellé állt, hogy Velence ellen előnyhöz jusson. A görögök flotta nélkül nem tudták volna visszafoglalni a várost, ezért volt szükség Genova hajóira.",
+      "ref": "vázlat (jobb)",
+      "more": "A genovai–velencei versengés a Földközi-tenger kereskedelmének irányításáért folyt, ezért a hadjáratok gazdasági haszna is nagy tét volt.",
+      "moreLabel": "További magyarázat"
+     }
+    ]
+   },
+   "tag": "Konstantinápoly, 1204",
+   "icon": "ship"
+  },
+  {
+   "id": "k4",
+   "title": "Következmények és lovagrendek",
+   "subtitle": "Gazdaság, kultúra, szerzeteslovagok és a bocsánatkérés",
+   "bank": {
+    "normal": [
+     {
+      "id": "k4n1",
+      "type": "mc",
+      "q": "Melyik gazdasági változás kapcsolódik a keresztes hadjáratokhoz?",
+      "options": [
+       "Fellendült a kereskedelem és a pénzgazdálkodás",
+       "Megszűnt a kereskedelem a Földközi-tengeren",
+       "Eltűnt a pénzhasználat Nyugaton",
+       "A földesurak megszüntették a robotot"
+      ],
+      "answer": 0,
+      "explain": "A hadjáratok az olasz kereskedővárosoknak (Velence, Genova, Pisa) különösen hasznosak voltak.",
+      "ref": "tk. 97. o."
+     },
+     {
+      "id": "k4n2",
+      "type": "mc",
+      "q": "Mely keleti vívmányok jutottak el Európába arab közvetítéssel?",
+      "options": [
+       "Arab számok, szélmalmok, iránytű és papír",
+       "Gőzgép, nyomtatás és távcső",
+       "Kengyel, nehézeke és háromnyomásos gazdálkodás",
+       "Latin ábécé, római jog és vízvezeték"
+      ],
+      "answer": 0,
+      "explain": "Az arab tudomány eredményei (alkímia, orvosi ismeretek) mellett az ókori görög filozófusok (pl. Arisztotelész) munkái is ismertté váltak.",
+      "ref": "tk. 97. o."
+     },
+     {
+      "id": "k4n3",
+      "type": "mc",
+      "q": "Mit jelent az, hogy a lovagrendek a lovagi és a szerzetesi eszményt egyesítették?",
+      "options": [
+       "Szerzetesi fogadalmat tettek, de fegyvert viseltek",
+       "Lemondtak a fegyverről, és csak imádkoztak",
+       "Világi urak voltak, és nem tettek fogadalmat",
+       "Pápai hadsereg voltak, amely a császárt szolgálta"
+      ],
+      "answer": 0,
+      "explain": "A lovagrendek tagjai szegénységet, tisztaságot és engedelmességet fogadtak, és fegyvert is hordtak.",
+      "ref": "tk. 96. o.; vázlat (bal)"
+     },
+     {
+      "id": "k4n4",
+      "type": "match",
+      "q": "Párosítsd a lovagrendet a feladatával!",
+      "pairs": [
+       [
+        "johanniták (ispotályosok)",
+        "betegápolás, később Máltai Lovagrend"
+       ],
+       [
+        "templomosok",
+        "a zarándokok védelme, a rend Európa bankárává vált"
+       ],
+       [
+        "Német Lovagrend",
+        "betegápolás és harc, Barcaság és Poroszország"
+       ],
+       [
+        "a három rend közös fogadalma",
+        "szegénység, tisztaság, engedelmesség"
+       ]
+      ],
+      "explain": "A rendek a keresztes háborúk idején alakultak, a szerzetesi és a lovagi életet ötvözték.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k4n5",
+      "type": "mc",
+      "q": "Mi lett a templomosok sorsa?",
+      "options": [
+       "IV. Szép Fülöp francia király elvette a vagyonukat",
+       "A pápa lovagrendi fővezérré tette őket",
+       "Betagozódtak a Német Lovagrendbe",
+       "A keleti egyház vette át őket"
+      ],
+      "answer": 0,
+      "explain": "A rend Franciaországba is eljutott, bankári szerepet töltött be, és gazdagságuk irigységet keltett.",
+      "ref": "vázlat (bal)",
+      "more": "A rendet 1312-ben a pápa feloszlatta; a templomosok híres pecsétjén két lovag ül egy lovon, a rend szegénységének jelképeként.",
+      "moreLabel": "További érdekesség"
+     },
+     {
+      "id": "k4n6",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A Német Lovagrend egyik későbbi vezetője protestánssá lett, és a rend területéből Poroszország lett.",
+      "answer": true,
+      "explain": "A Német Lovagrend a Barcaságban és Poroszországban is működött. Később a rend poroszországi területéből világi állam lett.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k4n7",
+      "type": "mc",
+      "q": "Honnan kapta a nevét a johanniták rendje?",
+      "options": [
+       "Alamizsnás Szent Jánosról elnevezett jeruzsálemi kórházról",
+       "Keresztelő Szent Jánosról, a rend alapítójáról",
+       "János király nevéről, aki támogatta őket",
+       "Szent János evangélistáról, a rend jelképéről"
+      ],
+      "answer": 0,
+      "explain": "A kórházat 1070 körül alapították, majd a 12. században rend lett belőle.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k4n8",
+      "type": "mc",
+      "q": "Mit neveztek még keresztes hadjáratnak a Szentföld felé indulók mellett?",
+      "options": [
+       "Az eretnekek elleni hadjáratokat is (pl. az albigensek ellen)",
+       "A magyarok honfoglaló hadjáratait",
+       "A kereskedők expedícióit",
+       "A bizánci császár polgárháborúit"
+      ],
+      "answer": 0,
+      "explain": "A „keresztes hadjárat” kifejezést a vázlat szerint nemcsak a Szentföldre indulókra használták.",
+      "ref": "vázlat (bal)",
+      "more": "Az albigensek (katarok) ellen hirdetett hadjárat (1209–29) Dél-Franciaországban zajlott. Ez kapcsolódik a középkori egyházról tanultakhoz is: III. Ince pápa idején domonkosok működtek az albigensek között.",
+      "moreLabel": "További érdekesség"
+     }
+    ],
+    "source": [
+     {
+      "id": "k4s1",
+      "type": "mc",
+      "q": "Mi a részlet fő állítása a hadjáratok eredményéről?",
+      "options": [
+       "Katonailag kudarcot vallottak, de gazdasági és kulturális fejlődést hoztak",
+       "Katonai és kulturális téren is kudarcot vallottak",
+       "Csak a kereskedők nyertek, a kultúra hanyatlott",
+       "A hadjáratok teljes győzelmet arattak"
+      ],
+      "answer": 0,
+      "explain": "A kudarc és a fejlődés ellentéte a hadjáratok egyik fő tanulsága.",
+      "ref": "tk. 97. o.",
+      "source": {
+       "title": "A tankönyv a hadjáratok eredményéről",
+       "text": "„Bár a hadjáratok katonailag kudarcot vallottak, a két kultúra találkozása gazdasági és kulturális téren fejlődést hozott. Fellendült a kereskedelem és a pénzgazdálkodás. Európában elterjedtek az arab tudomány eredményei […].”",
+       "cite": "tk. 97. o."
+      }
+     },
+     {
+      "id": "k4s2",
+      "type": "mc",
+      "q": "Hogyan kapcsolódik a lovagi kötelességek listája a lovagrendek létrejöttéhez?",
+      "options": [
+       "Az egyház védelme és a hitetlenek elleni harc a lovagi eszmény része volt, a rendek ezt szerzetesi életformával ötvözték",
+       "A lista a lovagokat a háborútól tiltotta",
+       "A lista csak a szerzeteseket kötötte",
+       "A lista a pápának engedelmességet írt elő a császárral szemben"
+      ],
+      "answer": 0,
+      "explain": "A lovagi eszmény és a vallási szolgálat egymás mellett jelent meg.",
+      "ref": "tk. 96. o.",
+      "source": {
+       "title": "A lovag kötelességei (Ramon Llull nyomán, 13. század)",
+       "text": "„2. Az egyház védelme. […] 6. Szüntelenül harcol a hitetlenek ellen.”",
+       "cite": "Ramon Llull nyomán, 13. század (tk. 96. o.)"
+      }
+     },
+     {
+      "id": "k4s3",
+      "type": "mc",
+      "q": "Miért kért bocsánatot II. János Pál pápa 2000-ben?",
+      "options": [
+       "Az egyház történelmi bűneiért, köztük a keresztes háborúk során elkövetett kegyetlenségekért",
+       "A keresztes háborúk elmaradásáért",
+       "A bizánci császár elleni háborúért",
+       "A reformációért"
+      ],
+      "answer": 0,
+      "explain": "A pápa 2000 márciusában kért bocsánatot, 2001-ben pedig Görögországban a negyedik hadjárat tetteiért is.",
+      "ref": "tk. 99. o.",
+      "source": {
+       "title": "Történelmi bocsánatkérés (tk. szöveg)",
+       "text": "2000. március 13-án II. János Pál pápa bocsánatot kért Istentől és az emberiségtől az egyház nagy bűneiért, ezek sorában a keresztes háborúk alatt elkövetett kegyetlenségekért is. 2001-ben Görögországban a Konstantinápolyt elfoglaló negyedik hadjárat tetteiért kért bocsánatot.",
+       "cite": "tk. 99. o."
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "k4b1",
+      "type": "mc",
+      "q": "Hová költözött a johanniták rendje 1291 után, és hol van ma a központja?",
+      "options": [
+       "Rodoszra, majd Máltára",
+       "Ciprusra, majd Rómába",
+       "Konstantinápolyba, majd Velencébe",
+       "Poroszországba, majd Kölnbe"
+      ],
+      "answer": 0,
+      "explain": "A Máltai Lovagrend neve is erre utal.",
+      "ref": "vázlat (bal)",
+      "more": "A Szuverén Máltai Lovagrend ma is létezik, nemzetközi karitatív szervezet.",
+      "moreLabel": "További érdekesség"
+     },
+     {
+      "id": "k4b2",
+      "type": "mc",
+      "q": "Miért hívták a templomosokat templomosoknak?",
+      "options": [
+       "A székhelyül kapott királyi palotáról azt hitték, hogy Salamon templomának helyén áll",
+       "A rend alapítója egy templomépítő volt",
+       "A pápa a lateráni templomról nevezte el őket",
+       "A rend jelképe egy templom volt"
+      ],
+      "answer": 0,
+      "explain": "1119-ben kilenc lovag alapította a rendet Jeruzsálemben, a zarándokok védelmére.",
+      "ref": "vázlat (bal)"
+     },
+     {
+      "id": "k4b3",
+      "type": "mc",
+      "q": "Melyik rend működött a Barcaságban, majd Poroszországban?",
+      "options": [
+       "A Német Lovagrend",
+       "A johanniták",
+       "A templomosok",
+       "A ciszterciek"
+      ],
+      "answer": 0,
+      "explain": "A rend a betegápolás után a védelem és a harc feladatát is vállalta.",
+      "ref": "vázlat (bal)",
+      "more": "A Német Lovagrendet II. András magyar király hívta a Barcaságba. A rend később Poroszországban építette ki államát.",
+      "moreLabel": "További érdekesség"
+     }
+    ],
+    "hard": [
+     {
+      "id": "k4h1",
+      "type": "multi",
+      "q": "Mely állítások igazak a lovagrendekre? (Jelöld be az összes igazat!)",
+      "options": [
+       "A templomosok 1119-ben kilenc lovaggal indultak, a zarándokok védelmére",
+       "A templomosok a jeruzsálemi királytól kaptak székhelyet",
+       "A templomosok Franciaországba is eljutottak, és Európa bankárai lettek",
+       "A johanniták kórházból nőttek lovagrenddé",
+       "A Német Lovagrend tagjai nem tettek szerzetesi fogadalmat"
+      ],
+      "answers": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explain": "A templomosok a zarándokok védelméből indultak, majd Franciaországban és Európában banki szerepet is vállaltak. A johanniták jeruzsálemi kórházból nőttek ki. A lovagrendek tagjai szerzetesi fogadalmat tettek (szegénység, tisztaság, engedelmesség), ezért a Német Lovagrendre is vonatkozott.",
+      "ref": "vázlat (jobb)",
+      "more": "A templomosok gazdagsága ahhoz vezetett, hogy a pénzhiányos IV. Szép Fülöp elvette a vagyonukat. A rend feloszlatásáról és tagjai kivégzéséről sok legenda maradt fenn.",
+      "moreLabel": "További magyarázat"
+     },
+     {
+      "id": "k4h2",
+      "type": "mc",
+      "q": "Miben állt a keresztes háborúk „kettős” hatása a Nyugat és a Kelet kapcsolatára?",
+      "options": [
+       "A kereskedelem és a tudás cseréje nőtt, de a kölcsönös kegyetlenség és Konstantinápoly kifosztása hosszan tartó bizalmatlanságot hagyott",
+       "A kereskedelem megszűnt, a kultúrák elszigetelődtek, de a vallási béke tartós lett",
+       "A Nyugat és Bizánc egyesült, a muszlimok tartós szövetségest kaptak",
+       "A kereszténység egysége helyreállt, és a tudás átvétele megszűnt"
+      ],
+      "answer": 0,
+      "explain": "A kapcsolat kereskedelmi és kulturális téren gazdagodott: arab tudomány, arab számok, iránytű és Arisztotelész munkái jutottak el Nyugatra. Ugyanakkor a kegyetlenségek (Jeruzsálem, Konstantinápoly) mély sebeket ejtettek. A vázlat következményként „a Nyugat elzárkózását” is megemlíti.",
+      "ref": "vázlat (jobb)",
+      "more": "A kettősség ma is jelen van: a pápai bocsánatkérés (2000, 2001) is azt mutatja, hogy a hadjáratok emléke a mai napig érzékeny kérdés.",
+      "moreLabel": "További magyarázat"
+     },
+     {
+      "id": "k4h3",
+      "type": "mc",
+      "q": "Miért lett végzetes a templomosok számára a gazdagságuk?",
+      "options": [
+       "A rend nagy vagyont gyűjtött és bankári szerepet töltött be, ezért a pénzszűkében lévő IV. Szép Fülöp elvette a vagyonukat",
+       "A rend a pápa ellen fordult, ezért a pápa vette el",
+       "A rend elvesztette Jeruzsálemet, ezért vagyonát a muszlimok vették át",
+       "A rend önként lemondott minden vagyonáról"
+      ],
+      "answer": 0,
+      "explain": "A templomosok a zarándokok védelméből Európa legnagyobb pénzemberei közé nőttek. A francia király, IV. Szép Fülöp, aki rászorult a pénzre, ezt kihasználta, és megszerezte a rend vagyonát. A rend szerepe a keresztes háborúk lezárultával amúgy is megkérdőjeleződött.",
+      "ref": "vázlat (jobb)",
+      "more": "A templomosokat 1307. október 13-án, pénteken tartóztatták le. Egy népszerű, de vitatott magyarázat szerint innen ered a péntek 13. balszerencséjének hiedelme.",
+      "moreLabel": "További magyarázat"
+     }
+    ]
+   },
+   "tag": "Kard és kereszt",
+   "icon": "shield"
+  }
+ ]
+}

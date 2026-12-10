@@ -214,6 +214,13 @@ main{padding:20px 0 56px}
 .mrow.wrong select{border-color:var(--bad);background:var(--bad-soft)}
 .mrow .ans{grid-column:1/-1;font-size:.92rem;color:var(--good);font-weight:700}
 @media(max-width:480px){.mrow{grid-template-columns:1fr}}
+.more{margin-top:10px;border-left:4px solid var(--gold-leaf);background:var(--gold-soft);border-radius:8px;padding:8px 12px}
+.more summary{cursor:pointer;font-weight:700;color:var(--gold)}
+.more p{margin:8px 0 2px;line-height:1.5}
+.pracnote{background:var(--lapis-soft);color:var(--lapis);border-radius:10px;padding:8px 12px;font-size:.9rem;margin:6px 0}
+.pracbar{height:10px;border-radius:99px;background:var(--lapis-soft);overflow:hidden}
+.pracbar i{display:block;height:100%;background:var(--acc,var(--lapis));border-radius:99px}
+.stop .pracbtn{margin:8px 0 0 0;font-size:.9rem}
 .fb{border-radius:10px;padding:12px 14px}
 .fb.ok{background:var(--good-soft);color:var(--ink);border:1px solid var(--good)}
 .fb.no{background:var(--bad-soft);color:var(--ink);border:1px solid var(--bad)}
@@ -396,7 +403,10 @@ const ICONS = {
   check: '<path d="M5 12.5l5 5 9-11"/>',
   coin: '<circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5c0-1 1-1.5 2.5-1.5s2.5.5 2.5 1.5-1 1.3-2.5 1.5-2.5.5-2.5 1.5 1 1.5 2.5 1.5 2.5-.5 2.5-1.5"/>',
   flame: '<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 .3 1.5 1 2 1.5 2C10.5 8 11 5.5 12 3z"/>',
-  clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/>'
+  clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/>',
+  cross: '<path d="M12 3v18"/><path d="M6.5 8.5h11"/>',
+  ship: '<path d="M3 15h18l-2.5 5h-13z"/><path d="M12 3v12"/><path d="M12 4.5c3 2 5 5 5 9h-5"/>',
+  shield: '<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M12 8v8M8.5 11.5h7"/>'
 };
 function icon(name, size = 24) {
   const s = h("span", { class: "ic", "aria-hidden": "true" });
@@ -497,7 +507,7 @@ function renderQuestion(q, seed, onDone, kindLabel) {
   if (q.img) nodes.push(h("img", { class: "qimg", src: q.img, alt: "Kép a kérdéshez" }));
   nodes.push(h("div", { class: "qtext", text: q.q }));
   const showFb = (ok, extra) => {
-    fb.replaceChildren(h("div", { class: "fb " + (ok ? "ok" : "no") }, h("b", { text: ok ? "Helyes! " : "Nem egészen. " }), extra ? h("span", { text: extra + " " }) : null, h("span", { text: q.explain })));
+    fb.replaceChildren(h("div", { class: "fb " + (ok ? "ok" : "no") }, h("b", { text: ok ? "Helyes! " : "Nem egészen. " }), extra ? h("span", { text: extra + " " }) : null, h("span", { text: q.explain }), ...(q.more ? [h("details", { class: "more" }, h("summary", { text: q.moreLabel || "További érdekesség" }), h("p", { text: q.more }))] : [])));
   };
   if (q.type === "mc" || q.type === "tf") {
     const order = q.type === "mc" ? shuffle(q.options.map((_, i) => i), r) : [1, 0];
@@ -573,7 +583,8 @@ function renderHome() {
       h("button", { class: "mcard", type: "button", on: { click: () => openModule(cur, mod) } },
         h("span", { class: "num", text: (i + 1) + ". modul" }), mod.tag ? h("span", { class: "tag", text: mod.tag }) : null,
         h("h3", { text: mod.title }), h("div", { class: "sub", text: mod.subtitle }),
-        h("div", { class: "foot" }, chip, h("span", { class: "go", text: go + " →" })))));
+        h("div", { class: "foot" }, chip, h("span", { class: "go", text: go + " →" }))),
+      done ? h("button", { class: "btn quiet small pracbtn", type: "button", on: { click: () => renderPractice(cur, mod) } }, "Gyakorlás (" + pracUnseen(cur, mod).length + " új kérdés)") : null));
   });
   const rk = rank(tot ? pct(ok, tot) : null);
   body.push(h("section", { class: "hero" },
@@ -696,6 +707,72 @@ function finishRun(pack, mod, run) {
   if (!run.practice) { run.code = buildCode(run, pack, mod); queueResult(run, pack, mod); }
   saveRun(pack, mod, run); renderResult(pack, mod, run, run.practice);
 }
+/* ===== Gyakorlás: a modul teljes kérdésbankja kisebb körökben, az eredménybe nem számít ===== */
+function pracKey(pack, mod) { return `tm1:prac:${S.sid}:${pack.id}:${mod.id}`; }
+function pracState(pack, mod) { return LS.get(pracKey(pack, mod)) || { seen: [], wrong: [], reset: false }; }
+function pracSave(pack, mod, st) { LS.set(pracKey(pack, mod), st); }
+function bankIds(mod) { return Object.values(mod.bank).flat().map(q => q.id); }
+function pracSeenSet(pack, mod, st) {
+  const seen = new Set(st.seen); const run = loadRun(pack, mod);
+  if (run && !st.reset) [...run.normal, ...run.bonus, ...run.hard].forEach(id => { if (run.ans && run.ans[id]) seen.add(id); });
+  return seen;
+}
+function pracUnseen(pack, mod) { const st = pracState(pack, mod); const seen = pracSeenSet(pack, mod, st); return bankIds(mod).filter(id => !seen.has(id)); }
+function renderPractice(pack, mod) {
+  const mi = pack.modules.findIndex(m => m.id === mod.id); const st = pracState(pack, mod);
+  const total = bankIds(mod).length; const unseen = pracUnseen(pack, mod); const seenN = total - unseen.length;
+  const wrong = st.wrong.filter(id => qById(mod, id));
+  const sizes = [3, 5, 10].filter(n => n < unseen.length); if (unseen.length) sizes.push(unseen.length);
+  const bar = h("div", { class: "pracbar", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(total), "aria-valuenow": String(seenN) }, h("i", { style: `width:${Math.round(100 * seenN / total)}%` }));
+  const btns = sizes.map((n, k) => h("button", { class: "btn" + (k ? " ghost" : ""), type: "button", on: { click: () => startPractice(pack, mod, shuffle(unseen, rng(hash32(S.sid + Date.now()))).slice(0, n)) } },
+    n === unseen.length && sizes.length > 1 ? "Az összes maradék (" + n + ")" : n + " új kérdés"));
+  const extra = [];
+  if (wrong.length) extra.push(h("button", { class: "btn ghost", type: "button", on: { click: () => startPractice(pack, mod, shuffle(wrong, rng(hash32(S.sid + Date.now())))) } }, "A hibásak újra (" + wrong.length + ")"));
+  if (!unseen.length) extra.push(h("button", { class: "btn ghost", type: "button", on: { click: () => { pracSave(pack, mod, { seen: [], wrong: st.wrong, reset: true }); renderPractice(pack, mod); } } }, "Kezdjük elölről az egész bankot"));
+  mount(h("div", { class: accOf(mi) }, h("div", { class: "card stack" },
+    h("span", { class: "pill", text: mod.title + " · gyakorlás" }),
+    h("h2", { text: unseen.length ? "Hány kérdést kérsz?" : "Az egész kérdésbankot átnézted!" }),
+    h("p", { class: "muted", text: "A modul kérdésbankja " + total + " kérdésből áll. Látott kérdések: " + seenN + ". A gyakorlás nem számít be az eredménybe, nyugodtan hibázhatsz." }),
+    bar, h("div", { class: "muted", text: seenN + " / " + total + " kérdés látva" }),
+    h("div", { class: "pracnote", text: "🔒 A gyakorlás eredménye nem töltődik fel a táblázatba, a tanárod nem látja, és nem számít be a pontjaidba." }),
+    h("div", { class: "row" }, btns), extra.length ? h("div", { class: "row" }, extra) : null,
+    h("div", { class: "row" }, h("button", { class: "btn quiet", type: "button", on: { click: () => openModule(pack, mod) } }, "Vissza az eredményhez"), h("button", { class: "btn quiet", type: "button", on: { click: renderHome } }, "Vissza az útvonalhoz")))));
+}
+function startPractice(pack, mod, ids) { stepPractice(pack, mod, { ids, i: 0, res: {} }); }
+function stepPractice(pack, mod, pr) {
+  if (pr.i >= pr.ids.length) return finishPractice(pack, mod, pr);
+  const id = pr.ids[pr.i]; const q = qById(mod, id); const kind = kindOf(mod, id); const mi = pack.modules.findIndex(m => m.id === mod.id);
+  const label = "Gyakorlás · " + ({ normal: "kérdés", source: "forrásos", bonus: "bónusz típus", hard: "nehéz" }[kind]);
+  const nextWrap = h("div", { class: "row" });
+  const next = h("button", { class: "btn", type: "button", on: { click: () => { pr.i++; stepPractice(pack, mod, pr); } } }, pr.i + 1 >= pr.ids.length ? "Összegzés →" : "Tovább →");
+  const segs = h("div", { class: "segs" }, pr.ids.map((x, k) => h("i", { class: "seg " + (k < pr.i ? (pr.res[x] ? "ok" : "no") : k === pr.i ? "cur" : "") })));
+  const card = renderQuestion(q, S.sid + "|pr|" + id + "|" + pr.i, res => {
+    pr.res[id] = res.ok; const st = pracState(pack, mod);
+    if (!st.seen.includes(id)) st.seen.push(id);
+    st.wrong = st.wrong.filter(x => x !== id); if (!res.ok) st.wrong.push(id);
+    pracSave(pack, mod, st);
+    const sg = segs.children[pr.i]; if (sg) { sg.classList.remove("cur"); sg.classList.add(res.ok ? "ok" : "no"); }
+    nextWrap.append(next); next.focus();
+  }, label);
+  card.classList.add("k-" + kind);
+  mount(h("div", { class: accOf(mi) }, h("div", { class: "qhead" }, h("span", { class: "tag muted", text: mod.title + " · gyakorlás " + (pr.i + 1) + "/" + pr.ids.length })), h("div", { class: "pracnote", text: "Gyakorló kör – nem számít bele az eredménybe, és nem kerül a táblázatba." }), segs, card, nextWrap));
+}
+function finishPractice(pack, mod, pr) {
+  const mi = pack.modules.findIndex(m => m.id === mod.id); const ok = pr.ids.filter(id => pr.res[id]).length;
+  const unseen = pracUnseen(pack, mod); const st = pracState(pack, mod); const wrong = st.wrong.filter(id => qById(mod, id));
+  const review = pr.ids.map(id => { const q = qById(mod, id); const good = pr.res[id];
+    return h("div", { class: "rv " + (good ? "ok" : "no") }, h("span", { class: "m", text: good ? "✓" : "✗" }), h("div", {}, h("div", { text: q.q }), h("small", { text: "Helyes válasz: " + answerText(q) }))); });
+  mount(h("div", { class: accOf(mi) }, h("div", { class: "card stack" },
+    h("span", { class: "pill", text: mod.title + " · gyakorlás" }),
+    h("h2", { text: ok === pr.ids.length ? "Hibátlan kör!" : "Kész a kör!" }),
+    h("div", { class: "row" }, h("span", { class: "pill good", text: ok + "/" + pr.ids.length + " helyes" }), h("span", { class: "pill", text: unseen.length ? unseen.length + " új kérdés van még hátra" : "az egész bankot átnézted" })),
+    h("div", { class: "pracnote", text: "🔒 Ez a kör nem töltődött fel a táblázatba, és nem számít az eredményedbe." }),
+    h("div", { class: "review" }, review),
+    h("div", { class: "row" },
+      h("button", { class: "btn", type: "button", on: { click: () => renderPractice(pack, mod) } }, unseen.length || wrong.length ? "Még egy kör" : "Gyakorló menü"),
+      h("button", { class: "btn quiet", type: "button", on: { click: () => openModule(pack, mod) } }, "Vissza az eredményhez"),
+      h("button", { class: "btn quiet", type: "button", on: { click: renderHome } }, "Vissza az útvonalhoz")))));
+}
 function answerText(q) {
   if (q.type === "mc") return q.options[q.answer];
   if (q.type === "tf") return q.answer ? "Igaz" : "Hamis";
@@ -713,7 +790,7 @@ function renderResult(pack, mod, run, practice) {
     return h("div", { class: "rv " + (a && a.ok ? "ok" : "no") }, h("span", { class: "m", text: a && a.ok ? "✓" : "✗" }),
       h("div", {}, h("div", { text: q.q }), h("small", { text: (k === "bonus" ? "Bónusz · " : k === "hard" ? "Nehéz · " : k === "source" ? "Forrásos · " : "") + "Helyes válasz: " + answerText(q) }))); });
   let codeBox;
-  if (practice) codeBox = h("p", { class: "muted", text: "Ez gyakorlás volt, nem kapsz kódot, és nem számít az eredménybe." });
+  if (practice) codeBox = h("p", { class: "muted", text: "Ez gyakorlás volt, és nem számít az eredménybe." });
   else if (CFG.sheetUrl) {
     codeBox = h("div", { class: "row", "aria-live": "polite" });
   } else {
@@ -729,7 +806,7 @@ function renderResult(pack, mod, run, practice) {
       s.hTaken ? h("span", { class: "pill gold", text: "Nehéz: " + (s.hPts ? "+" + s.hPts : "0") }) : null),
     h("div", { class: "review" }, review), codeBox,
     h("div", { class: "row" }, h("button", { class: "btn", type: "button", on: { click: renderHome } }, "Vissza az útvonalhoz"),
-      !practice ? h("button", { class: "btn ghost", type: "button", on: { click: () => startRun(pack, mod, null, true) } }, "Gyakorlás újabb kérdésekkel") : null,
+      !practice ? h("button", { class: "btn ghost", type: "button", on: { click: () => renderPractice(pack, mod) } }, "Gyakorlás a teljes kérdésbankkal") : null,
       !practice && nextMod && !(loadRun(pack, nextMod) && loadRun(pack, nextMod).stage === "done") ? h("button", { class: "btn quiet", type: "button", on: { click: () => openModule(pack, nextMod) } }, "Következő modul →") : null))));
   if (!practice && CFG.sheetUrl) {
     const box = $app.querySelector('[aria-live="polite"]');
