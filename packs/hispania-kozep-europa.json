@@ -1,0 +1,880 @@
+{
+ "id": "hispania-kozep-europa",
+ "title": "Hispánia és Közép-Európa",
+ "grade": "9. évfolyam",
+ "draw": {
+  "normal": 3,
+  "source": 1,
+  "bonus": 1,
+  "hard": 1
+ },
+ "points": {
+  "normal": 1,
+  "bonus": 1,
+  "hard": 2
+ },
+ "modules": [
+  {
+   "id": "h1",
+   "title": "Hispánia: a visszahódítás",
+   "subtitle": "Mórok, reconquista, Spanyolország",
+   "bank": {
+    "normal": [
+     {
+      "id": "h1n1",
+      "type": "mc",
+      "q": "Ki uralta a Hispániai-félsziget nagy részét 711 után?",
+      "options": [
+       "Az arabok (mórok)",
+       "A frankok",
+       "A bizánciak",
+       "A normannok"
+      ],
+      "answer": 0,
+      "explain": "Uralmuk egyik virágzó központja Córdoba volt.",
+      "ref": "órai prezentáció",
+      "more": "Arab közvetítéssel jutottak el Európába a ma „arab” számoknak nevezett számjegyek, amelyek Indiából származnak."
+     },
+     {
+      "id": "h1n2",
+      "type": "mc",
+      "q": "Mit nevezünk reconquistának?",
+      "options": [
+       "A félsziget keresztény visszahódítását",
+       "Az arabok hispániai hódítását",
+       "Amerika meghódítását",
+       "A keresztes hadjáratot a Szentföldre"
+      ],
+      "answer": 0,
+      "explain": "Az északi keresztény királyságok évszázadokon át folytatták.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h1n3",
+      "type": "mc",
+      "q": "Melyik mór állam maradt fenn legtovább?",
+      "options": [
+       "Granada",
+       "Córdoba",
+       "Toledo",
+       "Sevilla"
+      ],
+      "answer": 0,
+      "explain": "1492-ben esett el.",
+      "ref": "órai prezentáció",
+      "more": "Granadában ma is látogatható a mór uralkodók palotája, az Alhambra.",
+      "img": "img/h_alhambra.jpg"
+     },
+     {
+      "id": "h1n4",
+      "type": "mc",
+      "q": "Kinek a házassága készítette elő Spanyolország egyesülését?",
+      "options": [
+       "Izabella és Ferdinánd",
+       "Eleonóra és II. Henrik",
+       "III. Iván és Zoé",
+       "Hedvig és Jagelló"
+      ],
+      "answer": 0,
+      "explain": "1469-ben házasodtak össze, 1479-ben egyesült a két korona.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h1n5",
+      "type": "match",
+      "q": "Párosítsd az évszámot az eseménnyel!",
+      "pairs": [
+       [
+        "711",
+        "arab hódítás kezdete"
+       ],
+       [
+        "1469",
+        "Izabella és Ferdinánd házassága"
+       ],
+       [
+        "1479",
+        "Kasztília és Aragónia egyesülése"
+       ],
+       [
+        "1492",
+        "Granada eleste"
+       ]
+      ],
+      "explain": "711 → 1469 → 1479 → 1492.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h1n6",
+      "type": "multi",
+      "q": "Mi történt 1492-ben? (Jelöld be az összes igazat!)",
+      "options": [
+       "Granada elesett",
+       "Kolumbusz útnak indult",
+       "kiűzték a zsidókat",
+       "létrejött a lengyel–litván unió",
+       "elesett Konstantinápoly"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Konstantinápoly 1453-ban esett el.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h1n7",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Portugália a 12. században önálló királyság lett.",
+      "answer": true,
+      "explain": "Már a reconquista idején külön útra lépett.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h1n8",
+      "type": "mc",
+      "q": "Melyik város híres zarándokhely Szent Jakab sírja miatt?",
+      "options": [
+       "Santiago de Compostela",
+       "Córdoba",
+       "Granada",
+       "Lisszabon"
+      ],
+      "answer": 0,
+      "explain": "Az El Camino ma is kedvelt zarándokút.",
+      "ref": "órai prezentáció",
+      "more": "A zarándokok jelképe a fésűkagyló."
+     }
+    ],
+    "source": [
+     {
+      "id": "h1s1",
+      "type": "mc",
+      "q": "Melyik városról szól a leírás?",
+      "options": [
+       "Córdobáról",
+       "Granadáról",
+       "Toledóról",
+       "Santiago de Compostelából"
+      ],
+      "answer": 0,
+      "explain": "A nagymecsetből 1236-ban székesegyház lett.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy különleges templom",
+       "text": "Oszlopok erdeje között áll egy székesegyház: az épület eredetileg mecset volt.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "h1s2",
+      "type": "mc",
+      "q": "Melyik eseményt írja le a forrás?",
+      "options": [
+       "Granada átadását",
+       "A toledói zsinatot",
+       "Kolumbusz hazatérését",
+       "A hastingsi csatát"
+      ],
+      "answer": 0,
+      "explain": "1492-ben az utolsó mór uralkodó átadta a várost.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy januári nap",
+       "text": "Az utolsó mór uralkodó átadja városa kulcsait a keresztény királyi párnak.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "h1s3",
+      "type": "mc",
+      "q": "Mit nevez meg a leírás?",
+      "options": [
+       "A reconquistát",
+       "Az invesztitúraharcot",
+       "A százéves háborút",
+       "A rózsák háborúját"
+      ],
+      "answer": 0,
+      "explain": "Évszázadokig tartó visszahódítás.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Hosszú küzdelem",
+       "text": "Az északi királyságok nemzedékről nemzedékre tolták délebbre a határt, míg végül egyetlen mór állam maradt.",
+       "cite": "tanári összefoglalás"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "h1b1",
+      "type": "mc",
+      "q": "Mi lett a córdobai nagymecsetből 1236-ban?",
+      "options": [
+       "Székesegyház",
+       "Királyi palota",
+       "Egyetem",
+       "Erőd"
+      ],
+      "answer": 0,
+      "explain": "Az épület ma is mutatja mindkét kultúra nyomait.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h1b2",
+      "type": "mc",
+      "q": "Melyik tengerész indult útnak a spanyol királyi pár támogatásával?",
+      "options": [
+       "Kolumbusz",
+       "Vasco da Gama",
+       "Magellán",
+       "Marco Polo"
+      ],
+      "answer": 0,
+      "explain": "1492-ben érte el Amerikát.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h1b3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Az arab Hispánián át antik és keleti tudás is eljutott Európába.",
+      "answer": true,
+      "explain": "Fordítások és kereskedelem útján.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h1b4",
+      "type": "mc",
+      "q": "Melyik két királyság egyesült 1479-ben?",
+      "options": [
+       "Kasztília és Aragónia",
+       "Portugália és Granada",
+       "León és Portugália",
+       "Navarra és Franciaország"
+      ],
+      "answer": 0,
+      "explain": "Izabella Kasztília, Ferdinánd Aragónia uralkodója volt.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "h1h1",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Arab hódítás → Portugália önállósodása → Granada eleste",
+       "Portugália önállósodása → arab hódítás → Granada eleste",
+       "Arab hódítás → Granada eleste → Portugália önállósodása",
+       "Granada eleste → arab hódítás → Portugália önállósodása"
+      ],
+      "answer": 0,
+      "explain": "8. század, 12. század, 1492.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h1h2",
+      "type": "mc",
+      "q": "Meddig szűkült a mór terület a 13. század közepére?",
+      "options": [
+       "Lényegében Granadára",
+       "Córdobára és Toledóra",
+       "A félsziget északi felére",
+       "Teljesen megszűnt"
+      ],
+      "answer": 0,
+      "explain": "Ez az állapot még több mint két évszázadig tartott.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h1h3",
+      "type": "multi",
+      "q": "Melyek kötődnek a mai Spanyolországhoz? (Jelöld be az összes igazat!)",
+      "options": [
+       "Córdoba",
+       "Granada",
+       "Santiago de Compostela",
+       "Coimbra",
+       "Krakkó"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Coimbra Portugáliában, Krakkó Lengyelországban van.",
+      "ref": "tanári vázlat"
+     }
+    ]
+   },
+   "tag": "1492: Granada",
+   "icon": "shield"
+  },
+  {
+   "id": "h2",
+   "title": "Csehek és lengyelek",
+   "subtitle": "Uniók, egyetemek, husziták",
+   "bank": {
+    "normal": [
+     {
+      "id": "h2n1",
+      "type": "mc",
+      "q": "Melyik évben vette fel Lengyelország a kereszténységet?",
+      "options": [
+       "966",
+       "988",
+       "1000",
+       "1348"
+      ],
+      "answer": 0,
+      "explain": "A nyugati (római) kereszténységet választotta.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h2n2",
+      "type": "match",
+      "q": "Párosítsd az egyetemet az alapítás évével!",
+      "pairs": [
+       [
+        "Prága",
+        "1348"
+       ],
+       [
+        "Krakkó",
+        "1364"
+       ],
+       [
+        "Pécs",
+        "1367"
+       ]
+      ],
+      "explain": "Közép-Európa korai egyetemei.",
+      "ref": "tanári vázlat",
+      "more": "A pécsi volt Magyarország első egyeteme; Nagy Lajos idején alapították."
+     },
+     {
+      "id": "h2n3",
+      "type": "mc",
+      "q": "Kinek a személye kapcsolta össze Lengyelországot és Magyarországot 1370 és 1382 között?",
+      "options": [
+       "I. (Nagy) Lajos királyé",
+       "IV. (Kun) László királyé",
+       "Zsigmond királyé",
+       "Mátyás királyé"
+      ],
+      "answer": 0,
+      "explain": "Ez perszonálunió volt: közös uralkodó, külön országok.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h2n4",
+      "type": "mc",
+      "q": "Melyik országgal lépett unióra Lengyelország 1385–86-tól?",
+      "options": [
+       "Litvániával",
+       "Oroszországgal",
+       "Csehországgal",
+       "Ausztriával"
+      ],
+      "answer": 0,
+      "explain": "Jagelló litván nagyfejedelem lett a lengyel király.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h2n5",
+      "type": "mc",
+      "q": "Kit győzött le a lengyel–litván sereg 1410-ben Grünwaldnál?",
+      "options": [
+       "A Német Lovagrendet",
+       "A tatárokat",
+       "A huszitákat",
+       "Az oszmánokat"
+      ],
+      "answer": 0,
+      "explain": "A lovagrend hatalma ettől kezdve hanyatlott.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h2n6",
+      "type": "mc",
+      "q": "Ki volt Husz János?",
+      "options": [
+       "Prágai egyetemi tanár, az egyház reformját hirdette",
+       "Lengyel király",
+       "A konstanzi zsinat elnöke",
+       "Német lovagrendi nagymester"
+      ],
+      "answer": 0,
+      "explain": "1415-ben Konstanzban máglyán elégették.",
+      "ref": "órai prezentáció",
+      "more": "Husz a cseh helyesírás megújításában is szerepet játszott: hozzá kötik a mellékjeles betűket."
+     },
+     {
+      "id": "h2n7",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Husz menlevelet kapott Zsigmondtól, mégis kivégezték.",
+      "answer": true,
+      "explain": "Ez mélyen felháborította a cseheket.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h2n8",
+      "type": "mc",
+      "q": "Mi volt a huszita harcmód jellegzetes eszköze?",
+      "options": [
+       "A szekérvár",
+       "A hosszúíj",
+       "A hadihajó",
+       "Az ostromtorony"
+      ],
+      "answer": 0,
+      "explain": "Az összekapcsolt szekerek mozgó erődöt alkottak.",
+      "ref": "órai prezentáció",
+      "more": "Vezérük, Jan Žižka fél szemére vak volt, később teljesen elvesztette a látását.",
+      "img": "img/h_zizka.jpg"
+     }
+    ],
+    "source": [
+     {
+      "id": "h2s1",
+      "type": "mc",
+      "q": "Kiről szól ez az utasítás?",
+      "options": [
+       "Egy elítélt eretnekről",
+       "Egy megkoronázandó királyról",
+       "Egy hadvezér kinevezéséről",
+       "Egy követ fogadásáról"
+      ],
+      "answer": 0,
+      "explain": "Husz Jánost az egyházi zsinat ítélte el, a kivégzést a világi hatalom hajtotta végre.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Az ítélet végrehajtásának elrendelése, 1415",
+       "text": "„Vigyétek Husz Jánost, s legkegyelmesebb király urunk döntésére és parancsára égessétek meg eretnekként.”",
+       "cite": "Konstanz, 1415"
+      }
+     },
+     {
+      "id": "h2s2",
+      "type": "mc",
+      "q": "Mit akartak a forrás szerzői?",
+      "options": [
+       "A kiváltságos urak hatalmának megdöntését",
+       "A király hatalmának növelését",
+       "A pápa visszahívását Avignonba",
+       "A lovagrend megerősítését"
+      ],
+      "answer": 0,
+      "explain": "A táboriták a husziták radikális irányzata voltak.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "A táboriták követeléseiből",
+       "text": "„… a kormányzást a nép kezébe kell átadni: hogy minden uraságot, nemest, lovagot le kell dönteni…”",
+       "cite": "a táboriták követelései"
+      }
+     },
+     {
+      "id": "h2s3",
+      "type": "mc",
+      "q": "Melyik eseményt írja le a szöveg?",
+      "options": [
+       "A prágai defenesztációt (1419)",
+       "A grünwaldi csatát",
+       "A konstanzi zsinat megnyitását",
+       "A krakkói egyetem alapítását"
+      ],
+      "answer": 0,
+      "explain": "A defenesztáció ablakon való kihajítást jelent.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Zavargás Prágában",
+       "text": "A feldühödött huszita tömeg behatolt a városházára, és a tanács tagjait kidobta az ablakon.",
+       "cite": "tanári összefoglalás"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "h2b1",
+      "type": "mc",
+      "q": "Meddig tartottak a huszita háborúk?",
+      "options": [
+       "1434-ig",
+       "1415-ig",
+       "1453-ig",
+       "1492-ig"
+      ],
+      "answer": 0,
+      "explain": "1419-től 1434-ig.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h2b2",
+      "type": "mc",
+      "q": "Mi volt a husziták jelképe?",
+      "options": [
+       "A kehely",
+       "A vörös rózsa",
+       "A félhold",
+       "A kétfejű sas"
+      ],
+      "answer": 0,
+      "explain": "Két szín alatt áldoztak: a hívek a kelyhet is megkapták.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h2b3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Csehország a 13. századtól önálló királyság volt, erős német befolyással.",
+      "answer": true,
+      "explain": "Ércbányái és német telepesei fontos szerepet játszottak.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h2b4",
+      "type": "mc",
+      "q": "Melyik uralkodó alapította a prágai egyetemet?",
+      "options": [
+       "IV. Károly",
+       "Zsigmond",
+       "Jagelló",
+       "II. Ottokár"
+      ],
+      "answer": 0,
+      "explain": "1348-ban; az egyetem ma is az ő nevét viseli.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "h2h1",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Prágai egyetem → grünwaldi csata → Husz kivégzése",
+       "Grünwaldi csata → prágai egyetem → Husz kivégzése",
+       "Husz kivégzése → prágai egyetem → grünwaldi csata",
+       "Prágai egyetem → Husz kivégzése → grünwaldi csata"
+      ],
+      "answer": 0,
+      "explain": "1348 → 1410 → 1415.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h2h2",
+      "type": "multi",
+      "q": "Melyek igazak a lengyel uniókra? (Jelöld be az összes igazat!)",
+      "options": [
+       "Magyarországgal közös király volt 1370–82 között",
+       "Litvániával 1385–86-tól alakult unió",
+       "Csehországgal 966-ban egyesült",
+       "Oroszországgal 1410-ben egyesült"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "explain": "A két unió közül a litván bizonyult tartósnak.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h2h3",
+      "type": "mc",
+      "q": "Hol tartották azt a zsinatot, amely Huszt elítélte?",
+      "options": [
+       "Konstanzban",
+       "Prágában",
+       "Rómában",
+       "Trentóban"
+      ],
+      "answer": 0,
+      "explain": "Ugyanez a zsinat állította helyre az egyházszakadás utáni egységet.",
+      "ref": "órai prezentáció"
+     }
+    ]
+   },
+   "tag": "1415: Husz",
+   "icon": "cross"
+  },
+  {
+   "id": "h3",
+   "title": "Oroszország felemelkedése",
+   "subtitle": "Kijevtől Moszkváig",
+   "bank": {
+    "normal": [
+     {
+      "id": "h3n1",
+      "type": "mc",
+      "q": "Melyik évben vette fel Nagy Vlagyimir a bizánci kereszténységet?",
+      "options": [
+       "988",
+       "966",
+       "1054",
+       "1480"
+      ],
+      "answer": 0,
+      "explain": "Ezért kötődik Oroszország a keleti egyházhoz.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h3n2",
+      "type": "mc",
+      "q": "Kiknek a főhatalma alatt éltek az orosz fejedelemségek a 13. századtól?",
+      "options": [
+       "A tatároké (mongoloké)",
+       "A törököké",
+       "A bizánciaké",
+       "A lengyeleké"
+      ],
+      "answer": 0,
+      "explain": "Adót fizettek az Arany Horda kánjának.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h3n3",
+      "type": "mc",
+      "q": "Minek köszönhette Moszkva a felemelkedését?",
+      "options": [
+       "A tatárok adószedője lett",
+       "A pápa koronát küldött neki",
+       "Egyetemet alapított",
+       "Unióra lépett Litvániával"
+      ],
+      "answer": 0,
+      "explain": "Az adószedés pénzt és hatalmat adott.",
+      "ref": "órai prezentáció",
+      "more": "I. Iván ragadványneve Kalita, vagyis pénzeszsák."
+     },
+     {
+      "id": "h3n4",
+      "type": "mc",
+      "q": "Ki rázta le a tatár igát 1480-ban?",
+      "options": [
+       "III. Iván",
+       "I. Iván",
+       "Nagy Vlagyimir",
+       "IV. Iván"
+      ],
+      "answer": 0,
+      "explain": "Az orosz fejedelemségeket is egyesítette.",
+      "ref": "órai prezentáció",
+      "more": "Egy legenda szerint széttépte a kán levelét; ez a jelenet 19. századi festményen is szerepel."
+     },
+     {
+      "id": "h3n5",
+      "type": "mc",
+      "q": "Kit vett feleségül III. Iván?",
+      "options": [
+       "Az utolsó bizánci császár unokahúgát, Zoét",
+       "Kasztíliai Izabellát",
+       "Lengyel Hedviget",
+       "Aquitániai Eleonórát"
+      ],
+      "answer": 0,
+      "explain": "Ezzel Bizánc örökösének tekinthette magát.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h3n6",
+      "type": "mc",
+      "q": "Mit jelent, hogy Moszkva a „harmadik Róma”?",
+      "options": [
+       "Róma és Konstantinápoly örökösének tartotta magát",
+       "Ide költözött a pápa",
+       "Itt tartották a harmadik zsinatot",
+       "Harmadik legnagyobb város volt Európában"
+      ],
+      "answer": 0,
+      "explain": "Konstantinápoly 1453-as eleste után erősödött meg ez a gondolat.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h3n7",
+      "type": "tf",
+      "q": "Igaz vagy hamis? III. Iván idején a Kreml építésén itáliai mesterek is dolgoztak.",
+      "answer": true,
+      "explain": "A ma látható falak jelentős része ebből a korból való.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h3n8",
+      "type": "mc",
+      "q": "Kik ellen harcoltak még az oroszok a 13. században?",
+      "options": [
+       "A svédek és a Német Lovagrend ellen",
+       "Az arabok és a normannok ellen",
+       "A husziták ellen",
+       "Az angolok ellen"
+      ],
+      "answer": 0,
+      "explain": "Nyugatról is támadás érte őket.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "source": [
+     {
+      "id": "h3s1",
+      "type": "mc",
+      "q": "Melyik városról szól a leírás?",
+      "options": [
+       "Moszkváról",
+       "Kijevről",
+       "Krakkóról",
+       "Konstantinápolyról"
+      ],
+      "answer": 0,
+      "explain": "Adószedőből lett birodalmi központ.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy város útja",
+       "text": "Fejedelme először a kán számára gyűjtötte az adót, unokái utódai pedig már a kán ellen fordultak.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "h3s2",
+      "type": "mc",
+      "q": "Melyik uralkodóról szól a leírás?",
+      "options": [
+       "III. Ivánról",
+       "Nagy Vlagyimirról",
+       "I. Iván Kalitáról",
+       "IV. Károlyról"
+      ],
+      "answer": 0,
+      "explain": "1462 és 1505 között uralkodott.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Az egyesítő",
+       "text": "Egyesítette az orosz fejedelemségeket, bizánci hercegnőt vett feleségül, és megszüntette a tatár adófizetést.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "h3s3",
+      "type": "mc",
+      "q": "Honnan vette át Oroszország a kereszténységét a leírás szerint?",
+      "options": [
+       "Bizáncból",
+       "Rómából",
+       "Prágából",
+       "Jeruzsálemből"
+      ],
+      "answer": 0,
+      "explain": "Ez a keleti (ortodox) egyház.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Hitválasztás",
+       "text": "A kijevi fejedelem a görög szertartást követő császárváros egyházához csatlakozott.",
+       "cite": "tanári összefoglalás"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "h3b1",
+      "type": "mc",
+      "q": "Mikor uralkodott III. Iván?",
+      "options": [
+       "1462–1505",
+       "1370–1382",
+       "1285–1314",
+       "1520–1566"
+      ],
+      "answer": 0,
+      "explain": "Uralkodása alatt szűnt meg a tatár főség.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h3b2",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Moszkva a kezdetektől a legerősebb orosz város volt.",
+      "answer": false,
+      "explain": "Kijev volt a korai központ; Moszkva csak később emelkedett fel.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h3b3",
+      "type": "mc",
+      "q": "Hogyan nevezik a mongolok európai utódállamát?",
+      "options": [
+       "Arany Horda",
+       "Német Hansa",
+       "Lombard Liga",
+       "Szent Liga"
+      ],
+      "answer": 0,
+      "explain": "Az orosz fejedelmek ennek adóztak.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h3b4",
+      "type": "mc",
+      "q": "Hogyan nevezték az orosz nagybirtokos előkelőket?",
+      "options": [
+       "Bojároknak",
+       "Szpáhiknak",
+       "Vazallusoknak",
+       "Janicsároknak"
+      ],
+      "answer": 0,
+      "explain": "III. Iván a szolgáló nemesekre is támaszkodott velük szemben.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "h3h1",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Vlagyimir megkeresztelkedése → tatár főség → III. Iván",
+       "Tatár főség → Vlagyimir megkeresztelkedése → III. Iván",
+       "III. Iván → tatár főség → Vlagyimir megkeresztelkedése",
+       "Vlagyimir megkeresztelkedése → III. Iván → tatár főség"
+      ],
+      "answer": 0,
+      "explain": "988 → 13. század → 1462.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "h3h2",
+      "type": "multi",
+      "q": "Melyek erősítették III. Iván hatalmát? (Jelöld be az összes igazat!)",
+      "options": [
+       "a fejedelemségek egyesítése",
+       "a tatár adó megszüntetése",
+       "a bizánci házasság",
+       "a lengyel királyi cím",
+       "a pápai koronázás"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Ezekre épült az önálló orosz állam.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "h3h3",
+      "type": "mc",
+      "q": "Mi a közös Spanyolország és Oroszország történetében ebben a korban?",
+      "options": [
+       "Idegen uralom lerázása után erős állam jött létre",
+       "Mindkettő a pápa hűbérese volt",
+       "Mindkettőt a törökök foglalták el",
+       "Mindkettőben a rendek választottak királyt"
+      ],
+      "answer": 0,
+      "explain": "Hispániában a mór, Oroszországban a tatár uralom ért véget.",
+      "ref": "órai prezentáció"
+     }
+    ]
+   },
+   "tag": "1480: III. Iván",
+   "icon": "key"
+  }
+ ]
+}

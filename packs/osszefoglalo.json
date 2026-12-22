@@ -1,0 +1,498 @@
+{
+ "id": "osszefoglalo",
+ "title": "Összefoglaló",
+ "grade": "9. évfolyam",
+ "draw": {
+  "normal": 3,
+  "source": 1,
+  "bonus": 1,
+  "hard": 1
+ },
+ "points": {
+  "normal": 1,
+  "bonus": 1,
+  "hard": 2
+ },
+ "modules": [
+  {
+   "id": "z1",
+   "title": "Nagy körutazás",
+   "subtitle": "Ismétlés mind az öt óráról",
+   "bank": {
+    "normal": [
+     {
+      "id": "z1n1",
+      "type": "mc",
+      "q": "Melyik országban korlátozta a királyt a Magna Charta?",
+      "options": [
+       "Angliában",
+       "Franciaországban",
+       "Oroszországban",
+       "Hispániában"
+      ],
+      "answer": 0,
+      "explain": "1215-ben adta ki János király.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n2",
+      "type": "mc",
+      "q": "Hol koronázták hagyományosan a francia királyokat?",
+      "options": [
+       "Reimsben",
+       "Aachenben",
+       "Krakkóban",
+       "Westminsterben"
+      ],
+      "answer": 0,
+      "explain": "Jeanne d’Arc ide kísérte VII. Károlyt.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n3",
+      "type": "mc",
+      "q": "Ki győzött 1066-ban Hastingsnál?",
+      "options": [
+       "Hódító Vilmos",
+       "Harold",
+       "I. Ottó",
+       "Habsburg Rudolf"
+      ],
+      "answer": 0,
+      "explain": "Ezután angol király lett.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n4",
+      "type": "mc",
+      "q": "Melyik okmány rögzítette a 7 német választófejedelmet?",
+      "options": [
+       "Az 1356-os Aranybulla",
+       "A wormsi konkordátum",
+       "A Magna Charta",
+       "A Dictatus papae"
+      ],
+      "answer": 0,
+      "explain": "IV. Károly adta ki.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n5",
+      "type": "mc",
+      "q": "Melyik itáliai város élén állt dózse?",
+      "options": [
+       "Velence",
+       "Firenze",
+       "Róma",
+       "Nápoly"
+      ],
+      "answer": 0,
+      "explain": "A köztársaságot a tengeri kereskedelem tette gazdaggá.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n6",
+      "type": "mc",
+      "q": "Melyik városhoz kötődik a Medici család?",
+      "options": [
+       "Firenzéhez",
+       "Velencéhez",
+       "Genovához",
+       "Milánóhoz"
+      ],
+      "answer": 0,
+      "explain": "Bankárok és mecénások voltak.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n7",
+      "type": "mc",
+      "q": "Melyik évben esett el Granada?",
+      "options": [
+       "1492",
+       "1453",
+       "1410",
+       "1526"
+      ],
+      "answer": 0,
+      "explain": "Ezzel véget ért a reconquista.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n8",
+      "type": "mc",
+      "q": "Hol égették el Husz Jánost 1415-ben?",
+      "options": [
+       "Konstanzban",
+       "Prágában",
+       "Rouenban",
+       "Rómában"
+      ],
+      "answer": 0,
+      "explain": "A kivégzés huszita háborúkhoz vezetett.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n9",
+      "type": "mc",
+      "q": "Ki rázta le a tatár igát?",
+      "options": [
+       "III. Iván",
+       "Nagy Vlagyimir",
+       "Jagelló",
+       "II. Mehmed"
+      ],
+      "answer": 0,
+      "explain": "1480-ban.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n10",
+      "type": "mc",
+      "q": "Melyik évben esett el Konstantinápoly?",
+      "options": [
+       "1453",
+       "1402",
+       "1389",
+       "1492"
+      ],
+      "answer": 0,
+      "explain": "Vége lett a Bizánci Birodalomnak.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1n11",
+      "type": "match",
+      "q": "Párosítsd a látnivalót a várossal!",
+      "pairs": [
+       [
+        "Tower",
+        "London"
+       ],
+       [
+        "Alhambra",
+        "Granada"
+       ],
+       [
+        "Dózse-palota",
+        "Velence"
+       ],
+       [
+        "Topkapi",
+        "Isztambul"
+       ]
+      ],
+      "explain": "Útravaló a nyári utazásokhoz.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "z1n12",
+      "type": "match",
+      "q": "Párosítsd a személyt az országgal!",
+      "pairs": [
+       [
+        "Jeanne d’Arc",
+        "Franciaország"
+       ],
+       [
+        "Machiavelli",
+        "Itália"
+       ],
+       [
+        "Husz János",
+        "Csehország"
+       ],
+       [
+        "Kasztíliai Izabella",
+        "Hispánia"
+       ]
+      ],
+      "explain": "Négy ország, négy meghatározó alak.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "z1n13",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A középkor végén Németország és Itália egységes állam volt.",
+      "answer": false,
+      "explain": "Mindkettő széttagolt maradt.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "z1n14",
+      "type": "mc",
+      "q": "Melyik uralkodóhoz kötődik a pécsi egyetem alapítása?",
+      "options": [
+       "I. (Nagy) Lajoshoz",
+       "IV. Károlyhoz",
+       "Zsigmondhoz",
+       "Mátyáshoz"
+      ],
+      "answer": 0,
+      "explain": "1367-ben alapították.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "source": [
+     {
+      "id": "z1s1",
+      "type": "mc",
+      "q": "Melyik országról szól a leírás?",
+      "options": [
+       "Angliáról",
+       "Franciaországról",
+       "Itáliáról",
+       "Lengyelországról"
+      ],
+      "answer": 0,
+      "explain": "A rendek a királyt korlátozták.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Melyik ország? (1)",
+       "text": "A király adót csak a rendek beleegyezésével szedhet, a parlamentnek pedig idővel két háza lesz.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "z1s2",
+      "type": "mc",
+      "q": "Melyik országról szól a leírás?",
+      "options": [
+       "Franciaországról",
+       "Angliáról",
+       "Oroszországról",
+       "Ausztriáról"
+      ],
+      "answer": 0,
+      "explain": "A gyenge királyból erős lett.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Melyik ország? (2)",
+       "text": "A király eleinte csak egy kis vidéket ural, évszázadok alatt mégis ő lesz az ország valódi ura.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "z1s3",
+      "type": "mc",
+      "q": "Melyik területről szól a leírás?",
+      "options": [
+       "Itáliáról",
+       "Hispániáról",
+       "Csehországról",
+       "Angliáról"
+      ],
+      "answer": 0,
+      "explain": "Városállamok, Pápai Állam, déli királyság.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Melyik ország? (3)",
+       "text": "Gazdag városköztársaságok vetélkednek egymással, középen pedig a pápa uralkodik.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "z1s4",
+      "type": "mc",
+      "q": "Melyik birodalomról szól a leírás?",
+      "options": [
+       "Az Oszmán Birodalomról",
+       "A Német-római Császárságról",
+       "Az Arany Hordáról",
+       "A Bizánci Birodalomról"
+      ],
+      "answer": 0,
+      "explain": "Szultán, szpáhik, janicsárok.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Melyik birodalom?",
+       "text": "Egy kis határvidéki emírségből nőtt ki, fizetett gyalogsága keresztény családoktól elvett fiúkból állt.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "z1s5",
+      "type": "mc",
+      "q": "Kit idéznek a szavak: a törvények nem elegendők, erős kéz kell?",
+      "options": [
+       "Machiavellit",
+       "Husz Jánost",
+       "Adalbéron érseket",
+       "II. Piust"
+      ],
+      "answer": 0,
+      "explain": "A fejedelem szerzője.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "A rendről",
+       "text": "„… a törvények nem elegendők az indulatok féken tartására, ott nagyobb erő szükséges a rend biztosításához …”",
+       "cite": "16. századi itáliai szerző"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "z1b1",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Hastings → Magna Charta → százéves háború → Granada eleste",
+       "Magna Charta → Hastings → százéves háború → Granada eleste",
+       "Hastings → százéves háború → Magna Charta → Granada eleste",
+       "Hastings → Magna Charta → Granada eleste → százéves háború"
+      ],
+      "answer": 0,
+      "explain": "1066 → 1215 → 1337 → 1492.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1b2",
+      "type": "mc",
+      "q": "Mi történt a háborúkkal a 15. század közepén?",
+      "options": [
+       "Véget ért a százéves háború, majd kitört a rózsák háborúja",
+       "Véget ért a huszita háború, majd kitört a százéves háború",
+       "Véget ért a reconquista, majd kitört a huszita háború",
+       "Véget ért a rózsák háborúja, majd kitört a százéves háború"
+      ],
+      "answer": 0,
+      "explain": "1453, illetve 1455.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1b3",
+      "type": "multi",
+      "q": "Melyek születtek uniók, házasságok révén? (Jelöld be az összes igazat!)",
+      "options": [
+       "Spanyolország",
+       "a lengyel–litván állam",
+       "a svájci szövetség",
+       "az Oszmán Birodalom"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "explain": "Svájc szövetségből, az oszmán állam hódításból nőtt ki.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "z1b4",
+      "type": "mc",
+      "q": "Melyik zsinat zárta le a nyugati egyházszakadást?",
+      "options": [
+       "A konstanzi",
+       "A clermont-i",
+       "A nicaeai",
+       "A trentói"
+      ],
+      "answer": 0,
+      "explain": "1414–1418.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1b5",
+      "type": "mc",
+      "q": "Ki adta ki a prágai egyetem alapítólevelét?",
+      "options": [
+       "IV. Károly",
+       "Jagelló",
+       "Habsburg Rudolf",
+       "II. Ottokár"
+      ],
+      "answer": 0,
+      "explain": "1348-ban.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1b6",
+      "type": "mc",
+      "q": "Melyik eseménynek volt köze a magyar királyhoz?",
+      "options": [
+       "A morvamezei csatának",
+       "A hastingsi csatának",
+       "A crécyi csatának",
+       "Granada ostromának"
+      ],
+      "answer": 0,
+      "explain": "IV. (Kun) László segítette Habsburg Rudolfot.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "z1h1",
+      "type": "multi",
+      "q": "Mely események történtek 1453 után? (Jelöld be az összes igazat!)",
+      "options": [
+       "a rózsák háborúja",
+       "Granada eleste",
+       "III. Iván szakítása a tatárokkal",
+       "a grünwaldi csata",
+       "Husz kivégzése"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Grünwald 1410, Husz 1415.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "z1h2",
+      "type": "mc",
+      "q": "Hol volt erősebb a rendekkel szemben a király a korszak végén?",
+      "options": [
+       "Franciaországban",
+       "Angliában",
+       "A Német-római Császárságban",
+       "Lengyelországban"
+      ],
+      "answer": 0,
+      "explain": "Franciaországban a rendek a királyt támogatták.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1h3",
+      "type": "mc",
+      "q": "Mi a közös Konstantinápoly és Granada elestében?",
+      "options": [
+       "Egy évszázados állam szűnt meg, és megváltozott a terület vallási arculata",
+       "Mindkettőt keresztények foglalták el",
+       "Mindkettőt muszlimok foglalták el",
+       "Mindkettő 1453-ban történt"
+      ],
+      "answer": 0,
+      "explain": "Konstantinápolyt muszlim, Granadát keresztény hódító foglalta el.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "z1h4",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A forint neve a firenzei aranypénzre vezethető vissza.",
+      "answer": true,
+      "explain": "A fiorino szóból ered.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "z1h5",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Rigómező → Grünwald → Nándorfehérvár",
+       "Grünwald → Rigómező → Nándorfehérvár",
+       "Nándorfehérvár → Grünwald → Rigómező",
+       "Rigómező → Nándorfehérvár → Grünwald"
+      ],
+      "answer": 0,
+      "explain": "1389 → 1410 → 1456.",
+      "ref": "órai prezentáció"
+     }
+    ]
+   },
+   "tag": "Összefoglaló",
+   "icon": "book"
+  }
+ ]
+}

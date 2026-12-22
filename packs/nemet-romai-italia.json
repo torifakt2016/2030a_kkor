@@ -1,0 +1,913 @@
+{
+ "id": "nemet-romai-italia",
+ "title": "Német-római Császárság és Itália",
+ "grade": "9. évfolyam",
+ "draw": {
+  "normal": 3,
+  "source": 1,
+  "bonus": 1,
+  "hard": 1
+ },
+ "points": {
+  "normal": 1,
+  "bonus": 1,
+  "hard": 2
+ },
+ "modules": [
+  {
+   "id": "g1",
+   "title": "Császárok a pápák ellen",
+   "subtitle": "I. Ottótól II. Frigyesig",
+   "bank": {
+    "normal": [
+     {
+      "id": "g1n1",
+      "type": "mc",
+      "q": "Ki győzte le a magyarokat 955-ben Augsburg mellett?",
+      "options": [
+       "I. Ottó",
+       "IV. Henrik",
+       "I. (Barbarossa) Frigyes",
+       "Habsburg Rudolf"
+      ],
+      "answer": 0,
+      "explain": "A vereség lezárta a nyugati kalandozásokat.",
+      "ref": "órai prezentáció",
+      "more": "A csata augusztus 10-én, Szent Lőrinc napján volt."
+     },
+     {
+      "id": "g1n2",
+      "type": "mc",
+      "q": "Melyik évben koronázták császárrá I. Ottót?",
+      "options": [
+       "962",
+       "800",
+       "1077",
+       "1356"
+      ],
+      "answer": 0,
+      "explain": "Ettől számítjuk a Német-római Császárságot.",
+      "ref": "órai prezentáció",
+      "more": "A birodalom 1806-ig állt fenn, vagyis több mint 800 évig."
+     },
+     {
+      "id": "g1n3",
+      "type": "mc",
+      "q": "Miről szólt az invesztitúraharc?",
+      "options": [
+       "Ki nevezheti ki a püspököket: a császár vagy a pápa",
+       "Ki szedheti be a városok adóit",
+       "Ki örökölheti Ausztriát",
+       "Ki vezesse a keresztes hadjáratot"
+      ],
+      "answer": 0,
+      "explain": "A püspökök egyszerre voltak egyházi vezetők és nagy birtokosok.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g1n4",
+      "type": "match",
+      "q": "Párosítsd az évszámot az eseménnyel!",
+      "pairs": [
+       [
+        "1077",
+        "Canossa"
+       ],
+       [
+        "1122",
+        "wormsi konkordátum"
+       ],
+       [
+        "955",
+        "augsburgi csata"
+       ],
+       [
+        "962",
+        "I. Ottó császárrá koronázása"
+       ]
+      ],
+      "explain": "955 → 962 → 1077 → 1122.",
+      "ref": "tanári vázlat",
+      "more": "A „canossajárás” ma is megalázó bocsánatkérést jelent."
+     },
+     {
+      "id": "g1n5",
+      "type": "mc",
+      "q": "Kikkel harcolt I. (Barbarossa) Frigyes Itáliában?",
+      "options": [
+       "Az észak-itáliai városokkal",
+       "A dél-itáliai arabokkal",
+       "A velencei dózse testőreivel",
+       "A svájci kantonokkal"
+      ],
+      "answer": 0,
+      "explain": "A gazdag városok nem akarták elfogadni a császár adóit és hatalmát.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g1n6",
+      "type": "mc",
+      "q": "Honnan kormányzott II. (Hohenstaufen) Frigyes?",
+      "options": [
+       "Szicíliából",
+       "Aachenből",
+       "Bécsből",
+       "Prágából"
+      ],
+      "answer": 0,
+      "explain": "Közben a német fejedelmek megerősödtek.",
+      "ref": "órai prezentáció",
+      "more": "II. Frigyes több nyelven beszélt, és könyvet írt a solymászatról."
+     },
+     {
+      "id": "g1n7",
+      "type": "tf",
+      "q": "Igaz vagy hamis? II. Frigyes idején a német fejedelmek hatalma meggyengült.",
+      "answer": false,
+      "explain": "Éppen megerősödtek, mert a császár Itáliával volt elfoglalva.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "g1n8",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A középkor végén a német terület egységes, erős királyi hatalom alatt álló állam volt.",
+      "answer": false,
+      "explain": "A császár címe nagy volt, a valódi hatalma kicsi.",
+      "ref": "tanári vázlat"
+     }
+    ],
+    "source": [
+     {
+      "id": "g1s1",
+      "type": "mc",
+      "q": "Mit állít a forrás a pápa jogairól?",
+      "options": [
+       "A pápa a császárokat is leteheti",
+       "A császár nevezi ki a pápát",
+       "A pápa felett a zsinat ítél",
+       "A pápa csak egyházi ügyekben dönthet"
+      ],
+      "answer": 0,
+      "explain": "Ez a császári hatalom nyílt kétségbe vonása volt.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Dictatus papae (VII. Gergely, 1075)",
+       "text": "„Szabad neki császárokat letenni.” „Őt senki sem ítélheti meg.”",
+       "cite": "részletek, latinból fordítva"
+      }
+     },
+     {
+      "id": "g1s2",
+      "type": "mc",
+      "q": "Mit olvashatunk ki a táblázatból?",
+      "options": [
+       "Az itáliai városok sokkal többet fizettek, mint a délnémetek",
+       "A délnémet városok fizettek többet",
+       "Minden város ugyanannyit fizetett",
+       "Milánó adója idővel csökkent"
+      ],
+      "answer": 0,
+      "explain": "Ezért volt Itália olyan fontos a császároknak.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Városok évi adója a császárnak",
+       "table": {
+        "head": [
+         "Város (év)",
+         "Márka ezüst"
+        ],
+        "rows": [
+         [
+          "Milánó (1158)",
+          "9 000"
+         ],
+         [
+          "Milánó (1160)",
+          "10 000"
+         ],
+         [
+          "Piacenza (1164)",
+          "11 000"
+         ],
+         [
+          "Frankfurt (1241)",
+          "250"
+         ],
+         [
+          "Strassburg (1241)",
+          "200"
+         ]
+        ]
+       },
+       "cite": "órai prezentáció"
+      }
+     },
+     {
+      "id": "g1s3",
+      "type": "mc",
+      "q": "Melyik uralkodóról szól ez a leírás?",
+      "options": [
+       "II. (Hohenstaufen) Frigyesről",
+       "I. Ottóról",
+       "IV. Henrikről",
+       "I. (Barbarossa) Frigyesről"
+      ],
+      "answer": 0,
+      "explain": "Szicília és a solymászkönyv II. Frigyesre utal.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy uralkodó röviden",
+       "text": "Délről, Szicíliából kormányzott, több nyelven beszélt, könyvet írt a sólyomról, és egész életében harcolt a pápákkal.",
+       "cite": "tanári összefoglalás"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "g1b1",
+      "type": "mc",
+      "q": "Ki térdepelt Canossában VII. Gergely előtt?",
+      "options": [
+       "IV. Henrik",
+       "I. Ottó",
+       "II. Frigyes",
+       "V. Henrik"
+      ],
+      "answer": 0,
+      "explain": "A kiközösítés feloldását kérte.",
+      "ref": "órai prezentáció",
+      "more": "Henrik politikailag nyert vele: feloldozták, és később a pápa ellen fordult."
+     },
+     {
+      "id": "g1b2",
+      "type": "mc",
+      "q": "Hogyan halt meg I. (Barbarossa) Frigyes?",
+      "options": [
+       "A keresztes hadjáraton egy folyóba fulladt",
+       "Csatában esett el a lombardok ellen",
+       "Pestisben halt meg Rómában",
+       "Fogságban halt meg Ausztriában"
+      ],
+      "answer": 0,
+      "explain": "1190-ben, a harmadik keresztes hadjáraton.",
+      "ref": "órai prezentáció",
+      "more": "A monda szerint egy hegy mélyén alszik, és egyszer visszatér."
+     },
+     {
+      "id": "g1b3",
+      "type": "mc",
+      "q": "Melyik német városhoz kötődik a német királyok koronázása?",
+      "options": [
+       "Aachenhez",
+       "Speyerhez",
+       "Kölnhöz",
+       "Canossához"
+      ],
+      "answer": 0,
+      "explain": "Az aacheni dómban nyugszik Nagy Károly is.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g1b4",
+      "type": "mc",
+      "q": "Melyik dómban vannak császársírok, köztük IV. Henriké?",
+      "options": [
+       "A speyeri dómban",
+       "A kölni dómban",
+       "A firenzei dómban",
+       "A velencei Szent Márk-székesegyházban"
+      ],
+      "answer": 0,
+      "explain": "A speyeri dóm a középkori császárok temetkezőhelye.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "g1h1",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "I. Ottó → IV. Henrik → Barbarossa → II. Frigyes",
+       "IV. Henrik → I. Ottó → II. Frigyes → Barbarossa",
+       "I. Ottó → Barbarossa → IV. Henrik → II. Frigyes",
+       "Barbarossa → I. Ottó → IV. Henrik → II. Frigyes"
+      ],
+      "answer": 0,
+      "explain": "10., 11., 12., majd 13. század.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g1h2",
+      "type": "multi",
+      "q": "Melyek igazak a wormsi konkordátumra? (Jelöld be az összes igazat!)",
+      "options": [
+       "1122-ben kötötték",
+       "kompromisszum volt a császár és a pápa között",
+       "az invesztitúraharcot zárta le",
+       "a császárt letette a trónról",
+       "a 7 választófejedelmet jelölte ki"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "A választófejedelmeket az 1356-os Aranybulla rögzítette.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "g1h3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A Német-római Császárság 1806-ban szűnt meg.",
+      "answer": true,
+      "explain": "Napóleon korában ért véget.",
+      "ref": "tanári vázlat"
+     }
+    ]
+   },
+   "tag": "962: császárkoronázás",
+   "icon": "crown"
+  },
+  {
+   "id": "g2",
+   "title": "Habsburgok, Svájc, Aranybulla",
+   "subtitle": "A császárság a 13–15. században",
+   "bank": {
+    "normal": [
+     {
+      "id": "g2n1",
+      "type": "mc",
+      "q": "Kit győzött le Habsburg Rudolf 1278-ban a morvamezei csatában?",
+      "options": [
+       "II. Ottokár cseh királyt",
+       "IV. (Kun) László magyar királyt",
+       "IV. Károlyt",
+       "II. Frigyest"
+      ],
+      "answer": 0,
+      "explain": "A győzelemmel a Habsburgok megszerezték Ausztriát.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g2n2",
+      "type": "mc",
+      "q": "Ki segítette döntően Rudolfot Morvamezőn?",
+      "options": [
+       "IV. (Kun) László magyar király",
+       "A francia király",
+       "A velencei dózse",
+       "A pápa svájci gárdája"
+      ],
+      "answer": 0,
+      "explain": "Magyar csapatok harcoltak Rudolf oldalán.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g2n3",
+      "type": "mc",
+      "q": "Hány svájci kanton kötött szövetséget 1291-ben?",
+      "options": [
+       "Három",
+       "Kettő",
+       "Hét",
+       "Tizenkettő"
+      ],
+      "answer": 0,
+      "explain": "A szövetség a Habsburgok ellen irányult.",
+      "ref": "órai prezentáció",
+      "more": "Ebből nőtt ki a mai Svájc; a nemzeti ünnepet augusztus 1-jén tartják az 1291-es szövetség emlékére."
+     },
+     {
+      "id": "g2n4",
+      "type": "mc",
+      "q": "Mivel verte a svájci gyalogság a lovagokat?",
+      "options": [
+       "Alabárddal",
+       "Hosszúíjjal",
+       "Ágyúval",
+       "Lovassági kopjával"
+      ],
+      "answer": 0,
+      "explain": "Az alabárd szúrásra, vágásra és a lovas lerántására is jó volt.",
+      "ref": "órai prezentáció",
+      "more": "A pápai svájci gárda máig viseli az alabárdot.",
+      "img": "img/g_alabard.jpg"
+     },
+     {
+      "id": "g2n5",
+      "type": "mc",
+      "q": "Mit szabályozott az 1356-os Német Aranybulla?",
+      "options": [
+       "Hogy 7 választófejedelem választja a királyt",
+       "A püspökök beiktatását",
+       "A városok adómentességét",
+       "A magyar nemesek jogait"
+      ],
+      "answer": 0,
+      "explain": "IV. Károly császár adta ki.",
+      "ref": "órai prezentáció",
+      "more": "Nevét az aranypecsétről kapta, ahogy a magyar Aranybulla is."
+     },
+     {
+      "id": "g2n6",
+      "type": "multi",
+      "q": "Kik voltak a választófejedelmek között? (Jelöld be az összes igazat!)",
+      "options": [
+       "a mainzi érsek",
+       "a cseh király",
+       "a szász herceg",
+       "a pápa",
+       "a francia király"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "A 7 választó: három érsek (mainzi, trieri, kölni), a cseh király, a rajnai palotagróf, a szász herceg és a brandenburgi őrgróf.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "g2n7",
+      "type": "tf",
+      "q": "Igaz vagy hamis? 1438-tól a császári cím szinte végig a Habsburgoké volt.",
+      "answer": true,
+      "explain": "Egészen a birodalom megszűnéséig, rövid megszakítással.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "g2n8",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A Habsburgok névadó vára a mai Ausztriában áll.",
+      "answer": false,
+      "explain": "A Habichtsburg a mai Svájcban van.",
+      "ref": "tanári vázlat",
+      "more": "A név jelentése körülbelül „héjavár”."
+     }
+    ],
+    "source": [
+     {
+      "id": "g2s1",
+      "type": "mc",
+      "q": "Kik NEM szerepelnek a forrásban felsorolt választók között?",
+      "options": [
+       "Az itáliai városok vezetői",
+       "Egyházi fejedelmek",
+       "Világi fejedelmek",
+       "Egy király"
+      ],
+      "answer": 0,
+      "explain": "Itália nem vett részt a választásban.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Az Aranybulla választói (1356)",
+       "text": "mainzi, trieri és kölni érsek · cseh király · rajnai palotagróf · szász herceg · brandenburgi őrgróf",
+       "cite": "az 1356-os Aranybulla alapján"
+      }
+     },
+     {
+      "id": "g2s2",
+      "type": "mc",
+      "q": "Melyik csatáról szól a leírás?",
+      "options": [
+       "A morvamezei csatáról",
+       "Az augsburgi csatáról",
+       "A morgarteni csatáról",
+       "A legnanói csatáról"
+      ],
+      "answer": 0,
+      "explain": "Ottokár, Rudolf és a magyar segítség Morvamezőre utal.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy ütközet röviden",
+       "text": "Egy cseh király és egy új német uralkodó küzdött Ausztriáért; a győzelemhez magyar lovasok is kellettek.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "g2s3",
+      "type": "mc",
+      "q": "Melyik országról szól a leírás?",
+      "options": [
+       "Svájcról",
+       "Ausztriáról",
+       "Csehországról",
+       "Itáliáról"
+      ],
+      "answer": 0,
+      "explain": "Gyakorlatilag 1499-től független, 1648-ban ismerték el.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy ország születése",
+       "text": "Hegyvidéki közösségek szövetkeztek az uraik ellen, gyalogosaik lovagseregeket győztek le, és lassan önálló állammá váltak.",
+       "cite": "tanári összefoglalás"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "g2b1",
+      "type": "mc",
+      "q": "Melyik évben ismerték el hivatalosan Svájc függetlenségét?",
+      "options": [
+       "1648",
+       "1291",
+       "1315",
+       "1499"
+      ],
+      "answer": 0,
+      "explain": "1499-től gyakorlatilag független volt, az elismerés 1648-ban jött el.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g2b2",
+      "type": "mc",
+      "q": "Melyik győzelmet aratták a svájciak 1315-ben?",
+      "options": [
+       "A morgarteni csatát",
+       "A morvamezei csatát",
+       "A legnanói csatát",
+       "Az azincourt-i csatát"
+      ],
+      "answer": 0,
+      "explain": "Gyalogosok győzték le a Habsburg lovagsereget.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g2b3",
+      "type": "mc",
+      "q": "Melyik városhoz kötődik a német király megválasztása?",
+      "options": [
+       "Frankfurthoz",
+       "Bécshez",
+       "Aachenhez",
+       "Speyerhez"
+      ],
+      "answer": 0,
+      "explain": "Frankfurt a választás, Aachen a koronázás hagyományos helye.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g2b4",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A kölni dóm építése több mint 600 évig tartott.",
+      "answer": true,
+      "explain": "1248-ban kezdték, 1880-ban fejezték be.",
+      "ref": "tanári vázlat"
+     }
+    ],
+    "hard": [
+     {
+      "id": "g2h1",
+      "type": "multi",
+      "q": "Mely területek vagy jogok kötődnek a Habsburgokhoz ebben a korban? (Jelöld be az összes igazat!)",
+      "options": [
+       "Ausztria megszerzése",
+       "a császári cím 1438-tól",
+       "a Szicíliai Királyság alapítása",
+       "a svájci kantonok szövetségének vezetése"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "explain": "A svájci szövetség éppen a Habsburgok ellen jött létre.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "g2h2",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Morvamező → svájci szövetség → Aranybulla",
+       "Aranybulla → Morvamező → svájci szövetség",
+       "Svájci szövetség → Aranybulla → Morvamező",
+       "Morvamező → Aranybulla → svájci szövetség"
+      ],
+      "answer": 0,
+      "explain": "1278 → 1291 → 1356.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g2h3",
+      "type": "mc",
+      "q": "Ki adta ki a Német Aranybullát?",
+      "options": [
+       "IV. Károly",
+       "Habsburg Rudolf",
+       "I. (Barbarossa) Frigyes",
+       "Zsigmond"
+      ],
+      "answer": 0,
+      "explain": "Luxemburgi IV. Károly cseh király és császár volt.",
+      "ref": "órai prezentáció"
+     }
+    ]
+   },
+   "tag": "1278: Morvamező",
+   "icon": "shield"
+  },
+  {
+   "id": "g3",
+   "title": "Itália: városok, pápák, reneszánsz",
+   "subtitle": "Velence, Firenze, Róma",
+   "bank": {
+    "normal": [
+     {
+      "id": "g3n1",
+      "type": "mc",
+      "q": "Melyik állítás igaz a középkori Itáliára?",
+      "options": [
+       "Nem volt egységes állam",
+       "Egyetlen király uralta",
+       "A francia király tartománya volt",
+       "Az egész a Pápai Államhoz tartozott"
+      ],
+      "answer": 0,
+      "explain": "Az Olasz Királyság csak 1861-ben született meg.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g3n2",
+      "type": "multi",
+      "q": "Melyek voltak gazdag itáliai városköztársaságok? (Jelöld be az összes igazat!)",
+      "options": [
+       "Velence",
+       "Genova",
+       "Firenze",
+       "Aachen",
+       "Avignon"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Gazdagságuk a kereskedelemből, az iparból és a bankokból eredt.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "g3n3",
+      "type": "mc",
+      "q": "Ki állt a Velencei Köztársaság élén?",
+      "options": [
+       "A dózse",
+       "A pápa",
+       "A nádor",
+       "A császár"
+      ],
+      "answer": 0,
+      "explain": "A valódi hatalom azonban a Nagytanácsé és a Tízek Tanácsáé volt.",
+      "ref": "órai prezentáció",
+      "img": "img/g_velence.jpg"
+     },
+     {
+      "id": "g3n4",
+      "type": "mc",
+      "q": "Melyik magyar pénz neve származik a firenzei aranypénztől?",
+      "options": [
+       "A forint",
+       "A dénár",
+       "A garas",
+       "A tallér"
+      ],
+      "answer": 0,
+      "explain": "A firenzei aranypénz neve fiorino volt.",
+      "ref": "órai prezentáció",
+      "more": "Magyarországon Károly Róbert kezdte veretni az aranyforintot."
+     },
+     {
+      "id": "g3n5",
+      "type": "mc",
+      "q": "Melyik család volt Firenze leghíresebb mecénása?",
+      "options": [
+       "A Medici család",
+       "A Sforza család",
+       "A Habsburg család",
+       "A Capet család"
+      ],
+      "answer": 0,
+      "explain": "Bankárokként gazdagodtak meg.",
+      "ref": "órai prezentáció",
+      "more": "A Sforzák Milánó urai és szintén nagy mecénások voltak.",
+      "img": "img/g_firenze.jpg"
+     },
+     {
+      "id": "g3n6",
+      "type": "match",
+      "q": "Párosítsd a személyt azzal, amiről ismert!",
+      "pairs": [
+       [
+        "Dante",
+        "Isteni színjáték"
+       ],
+       [
+        "Machiavelli",
+        "A fejedelem"
+       ],
+       [
+        "Michelangelo",
+        "a Sixtus-kápolna mennyezete"
+       ],
+       [
+        "Brunelleschi",
+        "a firenzei dóm kupolája"
+       ]
+      ],
+      "explain": "Irodalom, politika, festészet, építészet.",
+      "ref": "tanári vázlat",
+      "more": "Dante nem latinul, hanem olasz népnyelven írta fő művét."
+     },
+     {
+      "id": "g3n7",
+      "type": "mc",
+      "q": "Mi állította helyre az egyház egységét 1414–18 között?",
+      "options": [
+       "A konstanzi zsinat",
+       "A wormsi konkordátum",
+       "Az avignoni zsinat",
+       "A canossai találkozó"
+      ],
+      "answer": 0,
+      "explain": "1378 és 1417 között egyszerre több pápa is volt.",
+      "ref": "órai prezentáció",
+      "more": "A zsinat összehívásában Zsigmond magyar királynak nagy szerepe volt."
+     },
+     {
+      "id": "g3n8",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A humanizmus érdeklődése az ember és az antik kultúra felé fordult.",
+      "answer": true,
+      "explain": "Fontos alakjai: Dante, Petrarca, Boccaccio.",
+      "ref": "tanári vázlat"
+     }
+    ],
+    "source": [
+     {
+      "id": "g3s1",
+      "type": "mc",
+      "q": "Mit mond a forrás Cosimo de’ Mediciről?",
+      "options": [
+       "Valójában ő uralkodik, bár nem király",
+       "Törvényesen megkoronázott király",
+       "Nincs semmi hatalma",
+       "A pápa alattvalója és szolgája"
+      ],
+      "answer": 0,
+      "explain": "A Mediciek a pénzükkel és kapcsolataikkal irányították a köztársaságot.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "II. Pius pápa Cosimo de’ Mediciről",
+       "text": "„Minden tekintetben király, csak nevében nem az.”",
+       "cite": "II. Pius pápa"
+      }
+     },
+     {
+      "id": "g3s2",
+      "type": "mc",
+      "q": "Mit tart szükségesnek Machiavelli a rend biztosításához?",
+      "options": [
+       "Erős, korlátlan királyi hatalmat",
+       "A törvények önmagukban elegendők",
+       "A pápa irányítását",
+       "A nép gyakori szavazását"
+      ],
+      "answer": 0,
+      "explain": "Szerinte a törvények egyedül nem elegek.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Machiavelli a rendről",
+       "text": "„… a törvények nem elegendők az indulatok féken tartására, ott nagyobb erő szükséges a rend biztosításához …”",
+       "cite": "Niccolò Machiavelli (1469–1527)"
+      }
+     },
+     {
+      "id": "g3s3",
+      "type": "mc",
+      "q": "Mire utal II. Gyula pápa fenyegetése?",
+      "options": [
+       "Hogy megtöri Velence gazdagságát és hatalmát",
+       "Hogy halászni tanítja a velenceieket",
+       "Hogy Velencébe költözteti a pápai udvart",
+       "Hogy templomot építtet egy halászfaluban"
+      ],
+      "answer": 0,
+      "explain": "A velenceiek hasonlóan csípősen vágtak vissza.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Szóváltás a reneszánsz pápaság idejéből",
+       "text": "II. Gyula: „Halászfalut csinálok Velencéből.” A velenceiek: „Mi meg falusi plébánost a Szentatyából.”",
+       "cite": "II. Gyula és a velenceiek"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "g3b1",
+      "type": "mc",
+      "q": "Hol székeltek a pápák 1309 és 1377 között?",
+      "options": [
+       "Avignonban",
+       "Firenzében",
+       "Konstanzban",
+       "Velencében"
+      ],
+      "answer": 0,
+      "explain": "Ezt avignoni fogságnak is nevezik.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g3b2",
+      "type": "mc",
+      "q": "Honnan kerültek a velencei Szent Márk-székesegyház bronzlovai 1204-ben?",
+      "options": [
+       "Konstantinápolyból",
+       "Rómából",
+       "Jeruzsálemből",
+       "Athénból"
+      ],
+      "answer": 0,
+      "explain": "A negyedik keresztes hadjárat zsákmányaként.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g3b3",
+      "type": "mc",
+      "q": "Melyik pápa kezdte el az új Szent Péter-bazilika építését?",
+      "options": [
+       "II. Gyula",
+       "VI. Sándor",
+       "X. Leó",
+       "VII. Gergely"
+      ],
+      "answer": 0,
+      "explain": "Ő bízta meg Michelangelót is a Sixtus-kápolna mennyezetével.",
+      "ref": "órai prezentáció",
+      "more": "A pápai svájci gárdát is ő alapította, 1506-ban."
+     },
+     {
+      "id": "g3b4",
+      "type": "tf",
+      "q": "Igaz vagy hamis? „A cél szentesíti az eszközt” Machiavelli szó szerinti mondata.",
+      "answer": false,
+      "explain": "Ez gondolatainak későbbi összegzése.",
+      "ref": "tanári vázlat"
+     }
+    ],
+    "hard": [
+     {
+      "id": "g3h1",
+      "type": "multi",
+      "q": "Mely uralmak váltották egymást Dél-Itáliában és Szicíliában? (Jelöld be az összes igazat!)",
+      "options": [
+       "normann",
+       "Hohenstaufen",
+       "Anjou",
+       "aragóniai",
+       "svájci"
+      ],
+      "answers": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explain": "Ezért olyan sokszínű a déli országrész öröksége.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "g3h2",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Avignoni korszak → egyházszakadás → konstanzi zsinat",
+       "Konstanzi zsinat → avignoni korszak → egyházszakadás",
+       "Egyházszakadás → avignoni korszak → konstanzi zsinat",
+       "Avignoni korszak → konstanzi zsinat → egyházszakadás"
+      ],
+      "answer": 0,
+      "explain": "1309 → 1378 → 1414.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "g3h3",
+      "type": "mc",
+      "q": "Ki írta: „Velencét kevesen kormányozták, de ezek a kevesek szokatlanul sokan voltak”?",
+      "options": [
+       "Peter Burke történész",
+       "II. Pius pápa",
+       "Machiavelli",
+       "Dante"
+      ],
+      "answer": 0,
+      "explain": "A köztársaságot sok nemes család együtt irányította, de a lakosságnak csak kis része.",
+      "ref": "órai prezentáció"
+     }
+    ]
+   },
+   "tag": "Reneszánsz",
+   "icon": "coin"
+  }
+ ]
+}

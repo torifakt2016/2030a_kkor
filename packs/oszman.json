@@ -1,0 +1,589 @@
+{
+ "id": "oszman",
+ "title": "Az Oszmán Birodalom",
+ "grade": "9. évfolyam",
+ "draw": {
+  "normal": 3,
+  "source": 1,
+  "bonus": 1,
+  "hard": 1
+ },
+ "points": {
+  "normal": 1,
+  "bonus": 1,
+  "hard": 2
+ },
+ "modules": [
+  {
+   "id": "t1",
+   "title": "Emírségből birodalom",
+   "subtitle": "Előzmények és hódítások",
+   "bank": {
+    "normal": [
+     {
+      "id": "t1n1",
+      "type": "mc",
+      "q": "Ki állt az arab birodalom élén?",
+      "options": [
+       "A kalifa",
+       "A szultán",
+       "A kán",
+       "A dózse"
+      ],
+      "answer": 0,
+      "explain": "A kalifa Mohamed próféta utódának számított.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t1n2",
+      "type": "mc",
+      "q": "Melyik török népcsoport vonult be Bagdadba 1055-ben?",
+      "options": [
+       "A szeldzsukok",
+       "Az oszmánok",
+       "A tatárok",
+       "A mamelukok"
+      ],
+      "answer": 0,
+      "explain": "Az oszmánok csak jóval később emelkedtek fel.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t1n3",
+      "type": "mc",
+      "q": "Kiről kapta nevét az oszmán dinasztia?",
+      "options": [
+       "Oszmánról",
+       "Mehmedről",
+       "Bajezidről",
+       "Murádról"
+      ],
+      "answer": 0,
+      "explain": "1300 körül egy kis kis-ázsiai emírség ura volt.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t1n4",
+      "type": "match",
+      "q": "Párosítsd az évszámot az eseménnyel!",
+      "pairs": [
+       [
+        "1354",
+        "Gallipoli elfoglalása"
+       ],
+       [
+        "1389",
+        "rigómezei csata"
+       ],
+       [
+        "1402",
+        "ankarai csata"
+       ],
+       [
+        "1453",
+        "Konstantinápoly eleste"
+       ]
+      ],
+      "explain": "1354 → 1389 → 1402 → 1453.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "t1n5",
+      "type": "mc",
+      "q": "Ki győzte le I. Bajezid szultánt Ankaránál?",
+      "options": [
+       "Timur Lenk",
+       "Hunyadi János",
+       "Zsigmond király",
+       "XI. Konstantin"
+      ],
+      "answer": 0,
+      "explain": "A terjeszkedés egy időre megtorpant.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t1n6",
+      "type": "mc",
+      "q": "Melyik szultán foglalta el Konstantinápolyt?",
+      "options": [
+       "II. Mehmed",
+       "I. Murád",
+       "I. Bajezid",
+       "Oszmán"
+      ],
+      "answer": 0,
+      "explain": "Ezért „Hódítónak” nevezik.",
+      "ref": "órai prezentáció",
+      "more": "Az itáliai Gentile Bellini festette meg a portréját.",
+      "img": "img/t_mehmed.jpg"
+     },
+     {
+      "id": "t1n7",
+      "type": "mc",
+      "q": "Ki győzött Nándorfehérvárnál 1456-ban a törökök ellen?",
+      "options": [
+       "Hunyadi János",
+       "Hunyadi Mátyás",
+       "Dobó István",
+       "Zrínyi Miklós"
+      ],
+      "answer": 0,
+      "explain": "A győzelem évtizedekre megállította az előrenyomulást.",
+      "ref": "órai prezentáció",
+      "more": "A déli harangszót a pápa még az ostrom előtt rendelte el imára; később a győzelem emlékeként terjedt el."
+     },
+     {
+      "id": "t1n8",
+      "type": "tf",
+      "q": "Igaz vagy hamis? 1453-ban a törökök hajókat vontattak át a szárazföldön az Aranyszarv-öbölbe.",
+      "answer": true,
+      "explain": "Az öböl bejáratát lánc zárta le, ezt kerülték meg.",
+      "ref": "tanári vázlat"
+     }
+    ],
+    "source": [
+     {
+      "id": "t1s1",
+      "type": "mc",
+      "q": "Mit hangsúlyoz a forrás az oszmánok kezdeteiről?",
+      "options": [
+       "Nagyon kicsi közösségből indultak",
+       "Azonnal hatalmas sereggel érkeztek",
+       "Bizánci császároktól származtak",
+       "Gazdag kereskedők voltak"
+      ],
+      "answer": 0,
+      "explain": "A krónikák adata legendás, de jól mutatja a szerény kezdetet.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Oszmán krónikák a kezdetekről",
+       "text": "„… mindössze négyszáz családból álló törzs …”",
+       "cite": "oszmán krónikák legendás adata"
+      }
+     },
+     {
+      "id": "t1s2",
+      "type": "mc",
+      "q": "Milyen hangon ír Timur a szultánnak?",
+      "options": [
+       "Gőgösen és fenyegetően",
+       "Alázatosan kér segítséget",
+       "Baráti szövetséget ajánl",
+       "Békét kér bármi áron"
+      ],
+      "answer": 0,
+      "explain": "A levél az 1402-es ankarai csata előzményeihez tartozik.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Timur Lenk levele I. Bajezid szultánnak",
+       "text": "„Hitvány hangya, … miképp merészelted az elefántokat ingerelni és kihívni a fejed fölött cikázó villámot?”",
+       "cite": "Timur Lenk levele"
+      }
+     },
+     {
+      "id": "t1s3",
+      "type": "mc",
+      "q": "Melyik eseményt írja le a szöveg?",
+      "options": [
+       "Konstantinápoly ostromát (1453)",
+       "Nándorfehérvár ostromát",
+       "A rigómezei csatát",
+       "Granada átadását"
+      ],
+      "answer": 0,
+      "explain": "A hatalmas ágyúk és a szárazon vontatott hajók erre utalnak.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy tavaszi ostrom",
+       "text": "Óriáságyúk törik a falakat, a támadók pedig hajóikat a dombokon át húzzák a védett öbölbe.",
+       "cite": "tanári összefoglalás"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "t1b1",
+      "type": "mc",
+      "q": "Melyik városnál vetették meg lábukat a törökök Európában 1354-ben?",
+      "options": [
+       "Gallipolinál",
+       "Nándorfehérvárnál",
+       "Ankaránál",
+       "Bursánál"
+      ],
+      "answer": 0,
+      "explain": "A Dardanellák partján fekszik.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t1b2",
+      "type": "mc",
+      "q": "Melyik ország lett a törökök hűbérese a rigómezei csata után?",
+      "options": [
+       "Szerbia",
+       "Magyarország",
+       "Lengyelország",
+       "Itália"
+      ],
+      "answer": 0,
+      "explain": "A csatában I. Murád szultán is meghalt.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t1b3",
+      "type": "mc",
+      "q": "Hogyan nevezik ma Konstantinápolyt?",
+      "options": [
+       "Isztambulnak",
+       "Ankarának",
+       "Bursának",
+       "Izmirnek"
+      ],
+      "answer": 0,
+      "explain": "A név egy görög kifejezésből ered, jelentése: „a városba”.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t1b4",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Az Orbán nevű ágyúöntő magyar származása teljesen bizonyított.",
+      "answer": false,
+      "explain": "Gyakran mondják magyarnak, de a származása bizonytalan.",
+      "ref": "tanári vázlat"
+     }
+    ],
+    "hard": [
+     {
+      "id": "t1h1",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Szeldzsukok Bagdadban → Oszmán emírsége → Ankara",
+       "Oszmán emírsége → szeldzsukok Bagdadban → Ankara",
+       "Ankara → Oszmán emírsége → szeldzsukok Bagdadban",
+       "Szeldzsukok Bagdadban → Ankara → Oszmán emírsége"
+      ],
+      "answer": 0,
+      "explain": "1055 → 1300 körül → 1402.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t1h2",
+      "type": "multi",
+      "q": "Melyek segítették az oszmánok terjeszkedését? (Jelöld be az összes igazat!)",
+      "options": [
+       "a meggyengült Bizánc szomszédsága",
+       "a balkáni államok megosztottsága",
+       "az erős hadsereg",
+       "a pápa támogatása",
+       "a mongol szövetség 1402-ben"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "1402-ben éppen a Timur vezette sereg mért rájuk vereséget.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "t1h3",
+      "type": "mc",
+      "q": "Miért tekintik sokan 1453-at a középkor egyik záró dátumának?",
+      "options": [
+       "Megszűnt a Bizánci Birodalom",
+       "Ekkor fedezték fel Amerikát",
+       "Ekkor kezdődött a reformáció",
+       "Ekkor bukott meg a Nyugatrómai Birodalom"
+      ],
+      "answer": 0,
+      "explain": "Ugyanebben az évben ért véget a százéves háború is.",
+      "ref": "órai prezentáció"
+     }
+    ]
+   },
+   "tag": "1453",
+   "icon": "flame"
+  },
+  {
+   "id": "t2",
+   "title": "Hogyan működött a birodalom?",
+   "subtitle": "Szultán, szpáhik, janicsárok",
+   "bank": {
+    "normal": [
+     {
+      "id": "t2n1",
+      "type": "mc",
+      "q": "Ki volt az oszmán birodalom korlátlan ura?",
+      "options": [
+       "A szultán",
+       "A nagyvezír",
+       "A kán",
+       "A basák tanácsa"
+      ],
+      "answer": 0,
+      "explain": "Minden hatalom tőle eredt.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t2n2",
+      "type": "mc",
+      "q": "Mit kaptak a szpáhik a szolgálatukért?",
+      "options": [
+       "Birtokot (javadalmat), amely nem volt a tulajdonuk",
+       "Örökölhető hűbérbirtokot teljes tulajdonnal",
+       "Csak napi zsoldot",
+       "Nemesi címet és várat"
+      ],
+      "answer": 0,
+      "explain": "Ha nem szolgáltak, elveszíthették.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t2n3",
+      "type": "mc",
+      "q": "Milyen katonák voltak a janicsárok?",
+      "options": [
+       "Fizetett, állandó gyalogság",
+       "Nehézlovasság birtok fejében",
+       "Alkalmi népfelkelők",
+       "Tengerészek"
+      ],
+      "answer": 0,
+      "explain": "A szultán elit alakulata volt.",
+      "ref": "órai prezentáció",
+      "more": "A név jelentése: „új sereg”."
+     },
+     {
+      "id": "t2n4",
+      "type": "mc",
+      "q": "Honnan származott sok janicsár?",
+      "options": [
+       "Keresztény családoktól elvett fiúk voltak",
+       "Arab nemesi családokból",
+       "Mongol zsoldosok voltak",
+       "Itáliai kereskedőcsaládokból"
+      ],
+      "answer": 0,
+      "explain": "Ezt nevezik „gyermekadónak”.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t2n5",
+      "type": "mc",
+      "q": "Kik voltak a ráják?",
+      "options": [
+       "Az adót fizető, nem muszlim alattvalók",
+       "A szultán testőrei",
+       "A lovas katonák",
+       "A muszlim vallástudósok"
+      ],
+      "answer": 0,
+      "explain": "Vallásukat megtarthatták.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t2n6",
+      "type": "mc",
+      "q": "Mi volt a harádzs?",
+      "options": [
+       "Az alattvalók által fizetett adó",
+       "A szultán palotája",
+       "A janicsárok fegyvere",
+       "A lovasbirtok neve"
+      ],
+      "answer": 0,
+      "explain": "A nem muszlimok terhei közé tartozott.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t2n7",
+      "type": "mc",
+      "q": "Mi volt a Topkapi?",
+      "options": [
+       "A szultánok palotája Isztambulban",
+       "Egy mecset Pécsett",
+       "A janicsárok laktanyája Budán",
+       "Bizánc császári koronája"
+      ],
+      "answer": 0,
+      "explain": "Innen kormányozták a birodalmat.",
+      "ref": "órai prezentáció",
+      "more": "Ma múzeum.",
+      "img": "img/t_topkapi.jpg"
+     },
+     {
+      "id": "t2n8",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A nem muszlim alattvalókat mindig kötelezték az iszlám felvételére.",
+      "answer": false,
+      "explain": "Adófizetés fejében megtarthatták vallásukat.",
+      "ref": "tanári vázlat"
+     }
+    ],
+    "source": [
+     {
+      "id": "t2s1",
+      "type": "mc",
+      "q": "Melyik katonákról szól a leírás?",
+      "options": [
+       "A janicsárokról",
+       "A szpáhikról",
+       "A lovagokról",
+       "A huszitákról"
+      ],
+      "answer": 0,
+      "explain": "A gyermekadóval elvett fiúkból lettek.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "A szultán gyalogosai",
+       "text": "Gyerekként szakították el őket családjuktól, szigorúan nevelték őket, zsoldot kaptak, és a szultánhoz voltak hűségesek.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "t2s2",
+      "type": "mc",
+      "q": "Kikről szól a leírás?",
+      "options": [
+       "A szpáhikról",
+       "A janicsárokról",
+       "A rájákról",
+       "A bojárokról"
+      ],
+      "answer": 0,
+      "explain": "A javadalombirtok a szolgálathoz kötődött.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Birtok a szolgálatért",
+       "text": "Lóháton vonulnak hadba; a földjük jövedelmét addig élvezhetik, amíg szolgálnak.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "t2s3",
+      "type": "mc",
+      "q": "Melyik épületről szól a leírás?",
+      "options": [
+       "A Hagia Sophiáról",
+       "A Topkapiról",
+       "A córdobai mecsetről",
+       "A pécsi dzsámiról"
+      ],
+      "answer": 0,
+      "explain": "Bizánci templomból lett mecset 1453-ban.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy kupola két világban",
+       "text": "Justinianus császár templomaként épült, a hódító szultán minareteket kapcsolt hozzá.",
+       "cite": "tanári összefoglalás"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "t2b1",
+      "type": "mc",
+      "q": "Melyik magyar városban áll Gázi Kászim pasa dzsámija?",
+      "options": [
+       "Pécsett",
+       "Egerben",
+       "Szegeden",
+       "Sopronban"
+      ],
+      "answer": 0,
+      "explain": "Ma katolikus templom; tetején kereszt és félhold is látható.",
+      "ref": "órai prezentáció",
+      "more": "A hódoltság egyik legjelentősebb magyarországi emléke.",
+      "img": "img/t_pecs.jpg"
+     },
+     {
+      "id": "t2b2",
+      "type": "mc",
+      "q": "Mit nevezünk khász-birtoknak?",
+      "options": [
+       "A szultán és a főméltóságok jövedelmét adó birtokot",
+       "A janicsárok közös földjét",
+       "A parasztok saját telkét",
+       "Az egyház birtokát"
+      ],
+      "answer": 0,
+      "explain": "A legnagyobb jövedelmű birtokok voltak.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t2b3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Az oszmánok a kalifa címet inkább 1517, Egyiptom meghódítása után hangsúlyozták.",
+      "answer": true,
+      "explain": "Előtte elsősorban szultánként uralkodtak.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "t2b4",
+      "type": "mc",
+      "q": "Melyik császár építtette a Hagia Sophiát a 6. században?",
+      "options": [
+       "Justinianus",
+       "Constantinus",
+       "Nagy Károly",
+       "XI. Konstantin"
+      ],
+      "answer": 0,
+      "explain": "537-ben szentelték fel.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "t2h1",
+      "type": "multi",
+      "q": "Melyek igazak a szpáhik birtokára? (Jelöld be az összes igazat!)",
+      "options": [
+       "katonai szolgálat járt érte",
+       "nem volt a tulajdonuk",
+       "szabadon örökíthették és eladhatták",
+       "csak keresztények kaphatták"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "explain": "Ebben különbözött a nyugati örökölhető hűbérbirtoktól.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "t2h2",
+      "type": "mc",
+      "q": "Mi volt a janicsárok „gyermekadójának” célja?",
+      "options": [
+       "A szultánhoz hű katonák és tisztviselők nevelése",
+       "A falvak benépesítése",
+       "A keresztény egyház támogatása",
+       "A hajóépítés munkaerejének biztosítása"
+      ],
+      "answer": 0,
+      "explain": "A családjuktól elszakítva a szultán szolgái lettek.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "t2h3",
+      "type": "mc",
+      "q": "Mi volt a fő különbség a janicsárok és a szpáhik között?",
+      "options": [
+       "A janicsár zsoldot kapott, a szpáhi birtokjövedelmet",
+       "A janicsár lovas, a szpáhi gyalogos volt",
+       "A szpáhi keresztény, a janicsár arab volt",
+       "Nem volt köztük különbség"
+      ],
+      "answer": 0,
+      "explain": "A janicsárok gyalogosok, a szpáhik lovasok voltak.",
+      "ref": "órai prezentáció"
+     }
+    ]
+   },
+   "tag": "Janicsárok",
+   "icon": "crown"
+  }
+ ]
+}

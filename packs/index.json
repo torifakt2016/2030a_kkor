@@ -18,5 +18,25 @@
   "id": "anglia-franciaorszag",
   "file": "packs/anglia-franciaorszag.json",
   "title": "Anglia és Franciaország"
+ },
+ {
+  "id": "nemet-romai-italia",
+  "file": "packs/nemet-romai-italia.json",
+  "title": "Német-római Császárság és Itália"
+ },
+ {
+  "id": "hispania-kozep-europa",
+  "file": "packs/hispania-kozep-europa.json",
+  "title": "Hispánia és Közép-Európa"
+ },
+ {
+  "id": "oszman",
+  "file": "packs/oszman.json",
+  "title": "Az Oszmán Birodalom"
+ },
+ {
+  "id": "osszefoglalo",
+  "file": "packs/osszefoglalo.json",
+  "title": "Összefoglaló"
  }
 ]
