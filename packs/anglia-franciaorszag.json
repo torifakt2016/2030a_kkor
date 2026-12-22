@@ -1,0 +1,1138 @@
+{
+ "id": "anglia-franciaorszag",
+ "title": "Anglia és Franciaország",
+ "grade": "9. évfolyam",
+ "draw": {
+  "normal": 3,
+  "source": 1,
+  "bonus": 1,
+  "hard": 1
+ },
+ "points": {
+  "normal": 1,
+  "bonus": 1,
+  "hard": 2
+ },
+ "modules": [
+  {
+   "id": "a1",
+   "title": "Hódítók és királyok",
+   "subtitle": "Normannok és Plantagenetek",
+   "bank": {
+    "normal": [
+     {
+      "id": "a1n1",
+      "type": "mc",
+      "q": "Ki győzött 1066-ban a hastingsi csatában?",
+      "options": [
+       "Vilmos, Normandia hercege",
+       "Harold angol király",
+       "Oroszlánszívű Richárd",
+       "II. Henrik"
+      ],
+      "answer": 0,
+      "explain": "Vilmos legyőzte Haroldot, és I. Vilmos néven Anglia királya lett (1066–87).",
+      "ref": "órai prezentáció",
+      "more": "Vilmost Westminsterben koronázták meg, és ő kezdte építtetni a londoni Towert."
+     },
+     {
+      "id": "a1n2",
+      "type": "mc",
+      "q": "Mi volt az új az angliai hűbériségben a normann hódítás után?",
+      "options": [
+       "A hűbéresek közvetlenül a királynak is esküt tettek",
+       "A vazallus csak a saját urának esküdött",
+       "A hűbérbirtokokat eltörölték",
+       "A királyt a hűbéresek választották"
+      ],
+      "answer": 0,
+      "explain": "Ezért lett Angliában erős a központi hatalom.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a1n3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Az angol király a franciaországi birtokai után a francia király hűbérese volt.",
+      "answer": true,
+      "explain": "Ebből évszázados konfliktus lett a két ország között.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a1n4",
+      "type": "mc",
+      "q": "Kivel kötött házasságot II. Henrik, amellyel óriási francia birtokokat szerzett?",
+      "options": [
+       "Aquitániai Eleonórával",
+       "Jeanne d’Arckal",
+       "Yorki Erzsébettel",
+       "Kasztíliai Izabellával"
+      ],
+      "answer": 0,
+      "explain": "Eleonóra Aquitánia örököse volt.",
+      "ref": "órai prezentáció",
+      "more": "Eleonóra előbb a francia király, VII. Lajos felesége volt. Két ország királynéja is lett, és két fia, Richárd és János angol király."
+     },
+     {
+      "id": "a1n5",
+      "type": "mc",
+      "q": "Kit öltek meg 1170-ben a canterburyi székesegyházban?",
+      "options": [
+       "Becket Tamás érseket",
+       "VIII. Bonifác pápát",
+       "Harold királyt",
+       "Adalbéron érseket"
+      ],
+      "answer": 0,
+      "explain": "Becket a király és az egyház vitájában szembefordult II. Henrikkel.",
+      "ref": "órai prezentáció",
+      "more": "Sírja híres zarándokhely lett: Chaucer Canterbury mesék című művének zarándokai is oda tartanak."
+     },
+     {
+      "id": "a1n6",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Oroszlánszívű Richárd uralkodása nagy részét Angliában töltötte.",
+      "answer": false,
+      "explain": "Alig tartózkodott az országban: hadjáratokon volt, majd fogságba esett.",
+      "ref": "tanári vázlat",
+      "more": "A kiváltásáért 150 000 ezüstmárka váltságdíjat kértek."
+     },
+     {
+      "id": "a1n7",
+      "type": "match",
+      "q": "Párosítsd az uralkodót azzal, amiről ismert!",
+      "pairs": [
+       [
+        "I. (Hódító) Vilmos",
+        "hastingsi győzelem"
+       ],
+       [
+        "II. Henrik",
+        "a Plantagenet-ház első királya"
+       ],
+       [
+        "I. Richárd",
+        "lovagkirály, keresztes hadjárat"
+       ],
+       [
+        "I. János",
+        "Magna Charta"
+       ]
+      ],
+      "explain": "Vilmos 1066, II. Henrik 1154, Richárd 1189, János 1215.",
+      "ref": "tanári vázlat",
+      "more": "A Plantagenet név a rekettye latin nevéből (planta genista) ered: a család egyik őse ilyen ágat tűzött a sisakjára."
+     },
+     {
+      "id": "a1n8",
+      "type": "mc",
+      "q": "Melyik ma is látható emlék meséli el képekben a normann hódítást?",
+      "options": [
+       "A bayeux-i kárpit",
+       "A Magna Charta",
+       "A canterburyi üvegablakok",
+       "A londoni Tower"
+      ],
+      "answer": 0,
+      "explain": "A kárpit jelenetek sorában mutatja be az 1066-os eseményeket.",
+      "ref": "órai prezentáció",
+      "more": "Valójában nem szőtt kárpit, hanem hímzés, és körülbelül 70 méter hosszú.",
+      "img": "img/a_bayeux.jpg"
+     }
+    ],
+    "source": [
+     {
+      "id": "a1s1",
+      "type": "mc",
+      "q": "Mit vár a király a forrás szerint a környezetétől?",
+      "options": [
+       "Hogy valaki bosszút álljon a papon",
+       "Hogy a papot püspökké tegyék",
+       "Hogy kérjenek bocsánatot a paptól",
+       "Hogy a papot küldjék keresztes hadjáratra"
+      ],
+      "answer": 0,
+      "explain": "A „nyomorult pap” Becket Tamás: a király kifakadását lovagjai parancsnak vették.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "II. Henriknek tulajdonított kifakadás",
+       "text": "„Hogyan, hát senki sincs e gyávák között, kiket én tápláltam, ki értem e nyomorult papon bosszút állna?”",
+       "cite": "II. Henriknek tulajdonított szavak, 1170"
+      }
+     },
+     {
+      "id": "a1s2",
+      "type": "mc",
+      "q": "Milyen véleménnyel van a forrás írója Jánosról?",
+      "options": [
+       "Rendkívül elítélő",
+       "Csodálattal ír róla",
+       "Közömbös",
+       "Sajnálja a sorsát"
+      ],
+      "answer": 0,
+      "explain": "A szerző szerint János még a poklot is bemocskolná.",
+      "ref": "órai prezentáció",
+      "more": "János ragadványneve Földnélküli: fiatalabb fiúként apja eredetileg nem szánt neki birtokot.",
+      "source": {
+       "title": "Egykorú jellemzés Jánosról",
+       "text": "„Bármily undorító a pokol, Jánosnak csupán jelenléte elég volna, hogy azt mocskossá tegye.”",
+       "cite": "Egykorú jellemzés"
+      }
+     },
+     {
+      "id": "a1s3",
+      "type": "mc",
+      "q": "Kiről szólhat ez a leírás?",
+      "options": [
+       "I. (Oroszlánszívű) Richárdról",
+       "I. (Hódító) Vilmosról",
+       "II. Henrikről",
+       "I. (Földnélküli) Jánosról"
+      ],
+      "answer": 0,
+      "explain": "A keresztes hadjárat, a fogság és a váltságdíj Richárdra utal.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Összefoglaló",
+       "text": "Lovagkirály, aki keresztes hadjáratot vezetett, hazafelé fogságba esett, és hatalmas váltságdíjat kellett érte fizetni.",
+       "cite": "tanári összefoglalás"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "a1b1",
+      "type": "mc",
+      "q": "Melyik király korához kapcsolta a későbbi hagyomány Robin Hoodot?",
+      "options": [
+       "I. (Oroszlánszívű) Richárdéhoz",
+       "I. (Hódító) Vilmoséhoz",
+       "VII. Henrikéhez",
+       "III. Edwardéhoz"
+      ],
+      "answer": 0,
+      "explain": "A történetet csak jóval később kapcsolták Richárd korához.",
+      "ref": "órai prezentáció",
+      "more": "Robin Hood nevét először a 14. század második felében említik."
+     },
+     {
+      "id": "a1b2",
+      "type": "mc",
+      "q": "Ki követte Hitvalló Edwardot az angol trónon 1066 elején?",
+      "options": [
+       "Harold",
+       "Vilmos",
+       "Richárd",
+       "István"
+      ],
+      "answer": 0,
+      "explain": "Harold lett a király, de többen is igényt tartottak a trónra.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a1b3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A normann hódítás után az angol udvarban sokáig franciául beszéltek.",
+      "answer": true,
+      "explain": "Az angol csak a 14. században lett újra az irodalom és a hivatalok nyelve.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a1b4",
+      "type": "mc",
+      "q": "Hol temették el Oroszlánszívű Richárd szívét?",
+      "options": [
+       "A roueni székesegyházban",
+       "A londoni Towerben",
+       "A reimsi székesegyházban",
+       "Canterburyben"
+      ],
+      "answer": 0,
+      "explain": "Testét és szívét külön temették el, ami akkoriban uralkodóknál előfordult.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "a1h1",
+      "type": "multi",
+      "q": "Melyek igazak a normann hódításra? (Jelöld be az összes igazat!)",
+      "options": [
+       "1066-ban történt",
+       "Erős királyi hatalmat hozott",
+       "A hódító Normandiából érkezett",
+       "Harold győzelmével ért véget",
+       "A franciaországi angol birtokok megszűnésével járt"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Éppen ellenkezőleg: a hódítással az angol királynak francia földön is voltak birtokai.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a1h2",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Hastings → Becket halála → Magna Charta",
+       "Becket halála → Hastings → Magna Charta",
+       "Magna Charta → Hastings → Becket halála",
+       "Hastings → Magna Charta → Becket halála"
+      ],
+      "answer": 0,
+      "explain": "1066 → 1170 → 1215.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a1h3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? II. Henrik a saját fiait is maga ellen fordította, akik fellázadtak ellene.",
+      "answer": true,
+      "explain": "A fiai, köztük Richárd, fegyverrel is szembefordultak vele.",
+      "ref": "tanári vázlat"
+     }
+    ]
+   },
+   "tag": "1066: Hastings",
+   "icon": "swords"
+  },
+  {
+   "id": "a2",
+   "title": "Magna Charta és parlament",
+   "subtitle": "A király hatalmát korlátozzák",
+   "bank": {
+    "normal": [
+     {
+      "id": "a2n1",
+      "type": "mc",
+      "q": "Melyik évben adta ki János király a Magna Chartát?",
+      "options": [
+       "1215",
+       "1066",
+       "1265",
+       "1337"
+      ],
+      "answer": 0,
+      "explain": "A főurak kényszerítették ki a királyból.",
+      "ref": "órai prezentáció",
+      "more": "Az 1215-ös oklevélből négy eredeti példány ma is megvan."
+     },
+     {
+      "id": "a2n2",
+      "type": "mc",
+      "q": "Mit mond ki a Magna Charta az adókról?",
+      "options": [
+       "Adót csak a tanács beleegyezésével lehet kivetni",
+       "Adót csak a pápa vethet ki",
+       "A nemesek semmilyen adót nem fizetnek soha",
+       "Az adót a városok szedik be"
+      ],
+      "answer": 0,
+      "explain": "Ez a gondolat lett a parlamenti adómegszavazás alapja.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a2n3",
+      "type": "mc",
+      "q": "Mit mond ki a Magna Charta a szabad emberek bebörtönzéséről?",
+      "options": [
+       "Ítélet nélkül senkit nem lehet bebörtönözni",
+       "Csak a király parancsára lehet",
+       "Egyáltalán nem lehet bebörtönözni",
+       "Csak az egyház engedélyével lehet"
+      ],
+      "answer": 0,
+      "explain": "A törvényes ítélet követelménye ma is a jogállam alapja.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a2n4",
+      "type": "tf",
+      "q": "Igaz vagy hamis? János király elvesztette franciaországi birtokainak nagy részét.",
+      "answer": true,
+      "explain": "A vereségek és a magas adók fordították ellene a főurakat.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a2n5",
+      "type": "mc",
+      "q": "Kiknek a küldöttei kaptak meghívást 1265-ben a főurak és főpapok mellett?",
+      "options": [
+       "A megyék és a városok küldöttei",
+       "A jobbágyok küldöttei",
+       "A francia rendek küldöttei",
+       "A lovagrendek nagymesterei"
+      ],
+      "answer": 0,
+      "explain": "Ez a rendi képviselet kezdete Angliában.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a2n6",
+      "type": "mc",
+      "q": "Miért hívta össze I. Edward az 1295-ös „mintaparlamentet”?",
+      "options": [
+       "Pénzre volt szüksége a háborúihoz",
+       "Új királyt akart választani",
+       "A pápát akarta letenni",
+       "A Magna Chartát akarta eltörölni"
+      ],
+      "answer": 0,
+      "explain": "Adót csak beleegyezéssel szedhetett, ezért tanácskoznia kellett a rendekkel.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a2n7",
+      "type": "match",
+      "q": "Párosítsd a parlament házát a tagjaival!",
+      "pairs": [
+       [
+        "Lordok Háza",
+        "névre szóló meghívót kapó főurak és főpapok"
+       ],
+       [
+        "Közösségek Háza",
+        "megyék és városok követei"
+       ]
+      ],
+      "explain": "A kétkamarás rendszer később alakult ki.",
+      "ref": "tanári vázlat",
+      "more": "A brit parlament ma is e két házból áll, és Westminsterben ülésezik."
+     },
+     {
+      "id": "a2n8",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Angliában a rendek a király hatalmát korlátozták.",
+      "answer": true,
+      "explain": "Franciaországban ezzel szemben a rendek többnyire a megerősödő királyt támogatták.",
+      "ref": "tanári vázlat"
+     }
+    ],
+    "source": [
+     {
+      "id": "a2s1",
+      "type": "mc",
+      "q": "Mire ad jogot ez a cikkely?",
+      "options": [
+       "Ellenállásra, ha a király nem orvosolja a jogsértést",
+       "A király örökös kizárására a trónról",
+       "Adómentességre a városoknak",
+       "A pápa beavatkozására"
+      ],
+      "answer": 0,
+      "explain": "A 25 báróból álló testület felléphetett a király ellen.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "A Magna Charta ellenállási cikkelyéből",
+       "text": "„Ezek a 25-en pedig az egész ország közösségével nyugtalanítsanak és sanyargassanak bennünket minden módon, ahogyan csak bírják … amíg véleményük szerint az orvoslás meg nem történt.”",
+       "cite": "Magna Charta, 1215"
+      }
+     },
+     {
+      "id": "a2s2",
+      "type": "mc",
+      "q": "Mit kér a király a meghívottól?",
+      "options": [
+       "Jöjjön Westminsterbe tanácskozni",
+       "Küldjön katonákat Franciaországba",
+       "Fizessen váltságdíjat",
+       "Mondjon le a birtokairól"
+      ],
+      "answer": 0,
+      "explain": "Az angol meghívó tanácskozásra és döntésre hív.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "I. Edward meghívója",
+       "text": "„… önnel, valamint országunk többi főuraival tanácskozást és értekezést akarunk tartani … személyesen jelenjék meg a Westminsterben, hogy velünk … megvitassa, elrendelje és végrehajtsa …”",
+       "cite": "I. Edward angol király meghívója"
+      }
+     },
+     {
+      "id": "a2s3",
+      "type": "mc",
+      "q": "Ki beszél „bennünket” néven ebben a szövegben, vagyis ki ellen léphetnek fel a 25-en?",
+      "options": [
+       "Maga a király",
+       "A pápa",
+       "A francia király",
+       "A parlament"
+      ],
+      "answer": 0,
+      "explain": "Az oklevelet a király nevében adták ki: ő ismeri el, hogy vele szemben is fel lehet lépni.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "A Magna Charta ellenállási cikkelyéből",
+       "text": "„… sanyargassanak bennünket minden módon, ahogyan csak bírják … amíg véleményük szerint az orvoslás meg nem történt.”",
+       "cite": "Magna Charta, 1215"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "a2b1",
+      "type": "mc",
+      "q": "Mit jelent a „Magna Charta Libertatum” név?",
+      "options": [
+       "Nagy Szabadságlevél",
+       "Nagy Törvénykönyv",
+       "Királyi Adólevél",
+       "Nagy Békeszerződés"
+      ],
+      "answer": 0,
+      "explain": "Latin szavak: magna = nagy, charta = oklevél, libertas = szabadság.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a2b2",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A pápa még 1215-ben érvénytelenítette a Magna Chartát.",
+      "answer": true,
+      "explain": "Polgárháború tört ki; a később újra kiadott szöveg maradt érvényben.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a2b3",
+      "type": "mc",
+      "q": "Hány követet küldött a parlamentbe egy-egy megye és város?",
+      "options": [
+       "Kettőt",
+       "Egyet",
+       "Ötöt",
+       "Tizenkettőt"
+      ],
+      "answer": 0,
+      "explain": "A megyék és városok 2–2 követet küldtek.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a2b4",
+      "type": "mc",
+      "q": "Melyik magyar oklevelet szokás a Magna Chartával párhuzamba állítani?",
+      "options": [
+       "Az 1222-es Aranybullát",
+       "A tihanyi alapítólevelet",
+       "Az 1351-es törvényeket",
+       "A Szent István-i Intelmeket"
+      ],
+      "answer": 0,
+      "explain": "Mindkettő korlátozta a királyt, és ellenállási záradékot tartalmazott.",
+      "ref": "órai prezentáció",
+      "more": "Mindössze hét év választja el a kettőt: 1215 és 1222."
+     }
+    ],
+    "hard": [
+     {
+      "id": "a2h1",
+      "type": "multi",
+      "q": "Melyek szerepelnek a Magna Charta elvei között? (Jelöld be az összes igazat!)",
+      "options": [
+       "adó csak beleegyezéssel",
+       "nincs börtön ítélet nélkül",
+       "a király ellen jogsértés esetén fel lehet lépni",
+       "a jobbágyok felszabadítása",
+       "általános választójog"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Az oklevél elsősorban a szabad emberek, főleg az előkelők jogait védte.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a2h2",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Magna Charta → városi küldöttek meghívása → mintaparlament",
+       "Mintaparlament → Magna Charta → városi küldöttek meghívása",
+       "Városi küldöttek meghívása → Magna Charta → mintaparlament",
+       "Magna Charta → mintaparlament → városi küldöttek meghívása"
+      ],
+      "answer": 0,
+      "explain": "1215 → 1265 → 1295.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a2h3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? 1265-ben a városi küldöttek egy békés, királyi ünnepségre kaptak meghívást.",
+      "answer": false,
+      "explain": "A meghívás egy főnemesi felkelés idején történt.",
+      "ref": "tanári vázlat"
+     }
+    ]
+   },
+   "tag": "1215 és 1295",
+   "icon": "crown"
+  },
+  {
+   "id": "a3",
+   "title": "A francia királyság",
+   "subtitle": "Capet-ház, rendek, pápák",
+   "bank": {
+    "normal": [
+     {
+      "id": "a3n1",
+      "type": "mc",
+      "q": "Melyik dinasztia uralkodott Franciaországban 987-től?",
+      "options": [
+       "A Capet-ház",
+       "A Plantagenet-ház",
+       "A Tudor-ház",
+       "A Lancaster-ház"
+      ],
+      "answer": 0,
+      "explain": "Capet Hugót 987-ben választották királlyá.",
+      "ref": "órai prezentáció",
+      "more": "A Capet-ház főága 1328-ig uralkodott, oldalágai még évszázadokig."
+     },
+     {
+      "id": "a3n2",
+      "type": "tf",
+      "q": "Igaz vagy hamis? Az első Capet-királyok egész Franciaországot erős kézzel irányították.",
+      "answer": false,
+      "explain": "Eleinte csak Párizs környékét uralták; a nagy hűbérurak erősebbek lehettek náluk.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a3n3",
+      "type": "mc",
+      "q": "Melyik király sokszorozta meg a királyi birtokot (1180–1223)?",
+      "options": [
+       "II. (Fülöp) Ágost",
+       "IV. (Szép) Fülöp",
+       "Capet Hugó",
+       "VI. Károly"
+      ],
+      "answer": 0,
+      "explain": "Az angoloktól és az albigens eretnekek földjén is szerzett területeket.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a3n4",
+      "type": "mc",
+      "q": "Mikor tartották az első francia általános rendi gyűlést?",
+      "options": [
+       "1302",
+       "987",
+       "1215",
+       "1453"
+      ],
+      "answer": 0,
+      "explain": "IV. (Szép) Fülöp hívta össze a pápával folytatott vitája idején.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a3n5",
+      "type": "multi",
+      "q": "Mely rendek tanácskoztak a francia rendi gyűlésben? (Jelöld be az összes igazat!)",
+      "options": [
+       "papság",
+       "nemesség",
+       "polgárság",
+       "jobbágyság",
+       "külföldi követek"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "A három rend külön tanácskozott.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a3n6",
+      "type": "mc",
+      "q": "Hová költözött a pápák székhelye 1309 és 1377 között?",
+      "options": [
+       "Avignonba",
+       "Párizsba",
+       "Reimsbe",
+       "Londonba"
+      ],
+      "answer": 0,
+      "explain": "A pápák ekkor erős francia befolyás alatt álltak.",
+      "ref": "órai prezentáció",
+      "more": "Az avignoni pápai palota ma is látogatható: Európa egyik legnagyobb gótikus épülete.",
+      "img": "img/a_avignon.jpg"
+     },
+     {
+      "id": "a3n7",
+      "type": "mc",
+      "q": "Melyik lovagrendet számoltatta fel IV. (Szép) Fülöp nyomására a pápa?",
+      "options": [
+       "A templomos rendet",
+       "A johannita rendet",
+       "A német lovagrendet",
+       "A ferences rendet"
+      ],
+      "answer": 0,
+      "explain": "A templomosok a király hitelezői voltak; a nagymestert 1314-ben máglyán égették el.",
+      "ref": "órai prezentáció",
+      "more": "A letartóztatásuk 1307. október 13-án, egy pénteki napon történt. Sokan innen eredeztetik a péntek 13-át, de ez nem bizonyított."
+     },
+     {
+      "id": "a3n8",
+      "type": "tf",
+      "q": "Igaz vagy hamis? IV. (Szép) Fülöp megpróbálta megadóztatni az egyházat.",
+      "answer": true,
+      "explain": "Ebből lett a nagy vita VIII. Bonifác pápával.",
+      "ref": "tanári vázlat"
+     }
+    ],
+    "source": [
+     {
+      "id": "a3s1",
+      "type": "mc",
+      "q": "Mi alapján kell királyt emelni a trónra a forrás szerint?",
+      "options": [
+       "Az alkalmasság alapján",
+       "Az öröklés alapján",
+       "A pápa kijelölése alapján",
+       "A hadsereg nagysága alapján"
+      ],
+      "answer": 0,
+      "explain": "Ez az idoneitas (alkalmasság) elve: így választották meg Capet Hugót.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Adalbéron reimsi érsek, 987",
+       "text": "„A trónt nem lehet örökség módjára megszerezni. Csak azt emelhetjük fel oda, aki kitűnik … szellemének bölcsességével.”",
+       "cite": "Adalbéron reimsi érsek beszéde"
+      }
+     },
+     {
+      "id": "a3s2",
+      "type": "mc",
+      "q": "Milyen hangot üt meg a király a meghívottakkal szemben?",
+      "options": [
+       "Parancsol, és eljárással fenyeget",
+       "Kérve kéri a segítségüket",
+       "Ajándékot ígér",
+       "Lemond a döntés jogáról"
+      ],
+      "answer": 0,
+      "explain": "Hasonlítsd össze az angol meghívóval: ott tanácskozásra hívnak.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "IV. Fülöp levele, 1302",
+       "text": "„Fülöp, Isten kegyelméből a franciák királya … Figyelmeztesse őket, hogy máskülönben – ha e parancs szerint nem jelennek meg előttünk – … eljárás fog megindulni ellenük …”",
+       "cite": "IV. Fülöp francia király levele"
+      }
+     },
+     {
+      "id": "a3s3",
+      "type": "mc",
+      "q": "Melyik helyzetben hangozhattak el ezek a szavak?",
+      "options": [
+       "A király emberei elfogták a pápát",
+       "A pápát Rómában megválasztották",
+       "A pápa keresztes hadjáratot hirdetett",
+       "A pápa megkoronázta a királyt"
+      ],
+      "answer": 0,
+      "explain": "VIII. Bonifácot 1303-ban fogták el Anagniban.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "VIII. Bonifác, 1303",
+       "text": "„Itt a fejem, itt a nyakam, legalább pápaként halok meg.”",
+       "cite": "VIII. Bonifác szavai elfogatásakor"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "a3b1",
+      "type": "mc",
+      "q": "Kiket neveztek albigenseknek?",
+      "options": [
+       "Egy dél-franciaországi eretnek mozgalom híveit",
+       "A pápa testőreit",
+       "Az angol hosszúíjászokat",
+       "A párizsi egyetem tanárait"
+      ],
+      "answer": 0,
+      "explain": "Ellenük keresztes hadjáratot indítottak; a földjük a francia királyhoz került.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a3b2",
+      "type": "mc",
+      "q": "Melyik város székesegyházában koronázták hagyományosan a francia királyokat?",
+      "options": [
+       "Reims",
+       "Saint-Denis",
+       "Avignon",
+       "Rouen"
+      ],
+      "answer": 0,
+      "explain": "A koronázás helye Reims, a királyi temetkezőhely Saint-Denis volt.",
+      "ref": "órai prezentáció",
+      "more": "A reimsi székesegyház kapuján áll a híres Mosolygó angyal szobra."
+     },
+     {
+      "id": "a3b3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A francia királyokat hagyományosan Saint-Denis-ben temették el.",
+      "answer": true,
+      "explain": "A Párizs melletti apátsági templom ma is a királysírok helye.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a3b4",
+      "type": "mc",
+      "q": "Hol fogták el VIII. Bonifác pápát?",
+      "options": [
+       "Anagniban",
+       "Avignonban",
+       "Canossában",
+       "Párizsban"
+      ],
+      "answer": 0,
+      "explain": "Az itáliai Anagni a pápa szülővárosa volt.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "a3h1",
+      "type": "mc",
+      "q": "Mi a fő különbség az angol és a francia rendiség között?",
+      "options": [
+       "Angliában a rendek korlátozták, Franciaországban inkább erősítették a királyt",
+       "Angliában nem volt parlament, Franciaországban igen",
+       "Franciaországban a rendek választották minden évben a királyt",
+       "Angliában csak a papság ülhetett a parlamentben"
+      ],
+      "answer": 0,
+      "explain": "Ez a két óra egyik vezérgondolata.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a3h2",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Capet Hugó → Fülöp Ágost → Szép Fülöp",
+       "Fülöp Ágost → Capet Hugó → Szép Fülöp",
+       "Szép Fülöp → Fülöp Ágost → Capet Hugó",
+       "Capet Hugó → Szép Fülöp → Fülöp Ágost"
+      ],
+      "answer": 0,
+      "explain": "987 → 1180 → 1285.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a3h3",
+      "type": "multi",
+      "q": "Melyek kötődnek IV. (Szép) Fülöp uralkodásához? (Jelöld be az összes igazat!)",
+      "options": [
+       "az első általános rendi gyűlés",
+       "a pápák avignoni korszakának kezdete",
+       "a templomosok felszámolása",
+       "a Magna Charta",
+       "a százéves háború vége"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "Fülöp 1285 és 1314 között uralkodott.",
+      "ref": "tanári vázlat"
+     }
+    ]
+   },
+   "tag": "987-től Capet",
+   "icon": "key"
+  },
+  {
+   "id": "a4",
+   "title": "Száz év háború, két rózsa",
+   "subtitle": "1337–1453 és 1455–1485",
+   "bank": {
+    "normal": [
+     {
+      "id": "a4n1",
+      "type": "mc",
+      "q": "Meddig tartott a százéves háború?",
+      "options": [
+       "1337–1453",
+       "1066–1166",
+       "1302–1402",
+       "1455–1485"
+      ],
+      "answer": 0,
+      "explain": "Hosszú szünetekkel, összesen 116 évig.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a4n2",
+      "type": "mc",
+      "q": "Mire hivatkozva tartott igényt III. Edward a francia trónra?",
+      "options": [
+       "Anyja révén Szép Fülöp unokája volt",
+       "A pápa neki adta a koronát",
+       "A francia rendek megválasztották",
+       "Hódító Vilmos végrendelete alapján"
+      ],
+      "answer": 0,
+      "explain": "A franciák elutasították a nőági öröklést, és Valois VI. Fülöpöt választották.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a4n3",
+      "type": "mc",
+      "q": "Melyik iparág miatt volt fontos Flandria az angoloknak?",
+      "options": [
+       "A posztóipar, amely angol gyapjúból dolgozott",
+       "A hajóépítés, amely angol fát használt",
+       "A fegyvergyártás, amely angol vasat használt",
+       "A sóbányászat"
+      ],
+      "answer": 0,
+      "explain": "A gyapjú volt Anglia legfontosabb kiviteli cikke.",
+      "ref": "órai prezentáció",
+      "more": "A Lordok Háza elnöke hagyományosan egy gyapjúval tömött ülőpárnán, a „gyapjúzsákon” ült."
+     },
+     {
+      "id": "a4n4",
+      "type": "mc",
+      "q": "Melyik fegyver döntötte el a crécyi csatát (1346)?",
+      "options": [
+       "Az angol hosszúíj",
+       "A francia ágyú",
+       "A lovagi kopja",
+       "A számszeríj"
+      ],
+      "answer": 0,
+      "explain": "A hosszúíjászok legyőzték a francia lovagsereget.",
+      "ref": "órai prezentáció",
+      "more": "A hosszúíjjal percenként körülbelül 10 lövést lehetett leadni, a számszeríjjal ennek csak a töredékét."
+     },
+     {
+      "id": "a4n5",
+      "type": "mc",
+      "q": "Ki vezetésével szabadult fel Orléans 1429-ben?",
+      "options": [
+       "Jeanne d’Arc",
+       "Aquitániai Eleonóra",
+       "VI. Károly",
+       "III. Edward"
+      ],
+      "answer": 0,
+      "explain": "Ezután VII. Károlyt Reimsben megkoronázták.",
+      "ref": "órai prezentáció",
+      "more": "Jeanne körülbelül 17 éves volt ekkor.",
+      "img": "img/a_jeanne.jpg"
+     },
+     {
+      "id": "a4n6",
+      "type": "tf",
+      "q": "Igaz vagy hamis? A háború végén, 1453-ban az angoloknak Franciaországban csak Calais maradt.",
+      "answer": true,
+      "explain": "Calais 1558-ig maradt angol kézen.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a4n7",
+      "type": "mc",
+      "q": "Melyik két család harcolt a rózsák háborújában?",
+      "options": [
+       "A Lancaster- és a York-ház",
+       "A Capet- és a Valois-ház",
+       "A Tudor- és a Plantagenet-ház",
+       "A Habsburg- és a Luxemburgi-ház"
+      ],
+      "answer": 0,
+      "explain": "A Lancaster-ház jelképe a vörös, a York-házé a fehér rózsa.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a4n8",
+      "type": "mc",
+      "q": "Melyik dinasztia került hatalomra 1485-ben?",
+      "options": [
+       "A Tudor-dinasztia",
+       "A York-dinasztia",
+       "A Valois-dinasztia",
+       "A Stuart-dinasztia"
+      ],
+      "answer": 0,
+      "explain": "VII. Henrik lett a király; a család 1603-ig uralkodott.",
+      "ref": "órai prezentáció",
+      "more": "A Tudor-rózsa a vöröset és a fehéret egyesíti: VII. Henrik York Erzsébetet vette feleségül."
+     }
+    ],
+    "source": [
+     {
+      "id": "a4s1",
+      "type": "mc",
+      "q": "Mit mutat be a forrás?",
+      "options": [
+       "A háború pusztítását a parasztok szemszögéből",
+       "A lovagi tornák pompáját",
+       "A pápaválasztás rendjét",
+       "A gyapjúkereskedelem virágzását"
+      ],
+      "answer": 0,
+      "explain": "A katonák és a saját uraik is sanyargatták a falvak népét.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Jean de Venette krónikájából",
+       "text": "„A földeken nem vetettek, nem arattak, a legelőkön nem maradt szarvasmarha és juh. … uraik, amennyire csak lehetett, sanyargatták őket és kicsikarták tőlük mindenüket.”",
+       "cite": "Jean de Venette francia szerzetes"
+      }
+     },
+     {
+      "id": "a4s2",
+      "type": "mc",
+      "q": "Kit ír le ez a rövid összefoglalás?",
+      "options": [
+       "Jeanne d’Arcot",
+       "Aquitániai Eleonórát",
+       "York Erzsébetet",
+       "Izabella angol királynét"
+      ],
+      "answer": 0,
+      "explain": "1431-ben Rouenban égették el, 1456-ban rehabilitálták.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy élet röviden",
+       "text": "Parasztlány, aki hangokat hallott, sereg élén felszabadított egy várost, majd az ellenség kezén máglyára került.",
+       "cite": "tanári összefoglalás"
+      }
+     },
+     {
+      "id": "a4s3",
+      "type": "mc",
+      "q": "Ki lehet a forrásban említett „nevető harmadik”?",
+      "options": [
+       "A Tudor-ház",
+       "A Lancaster-ház",
+       "A York-ház",
+       "A Valois-ház"
+      ],
+      "answer": 0,
+      "explain": "Két család harcolt, a harmadik került a trónra.",
+      "ref": "órai prezentáció",
+      "source": {
+       "title": "Egy szólás a háborúhoz",
+       "text": "Lancaster a York ellen, York a Lancaster ellen küzdött harminc évig, a végén pedig a nevető harmadik ült a trónra.",
+       "cite": "tanári összefoglalás"
+      }
+     }
+    ],
+    "bonus": [
+     {
+      "id": "a4b1",
+      "type": "mc",
+      "q": "Melyik városban végezték ki Jeanne d’Arcot?",
+      "options": [
+       "Rouenban",
+       "Orléans-ban",
+       "Reimsben",
+       "Párizsban"
+      ],
+      "answer": 0,
+      "explain": "1431-ben égették el máglyán.",
+      "ref": "órai prezentáció",
+      "more": "1920-ban szentté avatták, ma Franciaország egyik védőszentje."
+     },
+     {
+      "id": "a4b2",
+      "type": "mc",
+      "q": "Melyik nagy járvány sújtotta Európát a háború idején (1347–51)?",
+      "options": [
+       "A pestis",
+       "A kolera",
+       "A himlő",
+       "A spanyolnátha"
+      ],
+      "answer": 0,
+      "explain": "A lakosság nagy része elpusztult.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a4b3",
+      "type": "tf",
+      "q": "Igaz vagy hamis? 1415-ben Azincourt-nál a franciák nagy győzelmet arattak.",
+      "answer": false,
+      "explain": "Azincourt nagy angol győzelem volt.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a4b4",
+      "type": "mc",
+      "q": "Melyik angol király csontjait találták meg 2012-ben egy parkoló alatt?",
+      "options": [
+       "III. Richárdét",
+       "I. Richárdét",
+       "III. Edwardét",
+       "VII. Henrikét"
+      ],
+      "answer": 0,
+      "explain": "A rózsák háborújának utolsó York-királyát 2015-ben újratemették Leicesterben.",
+      "ref": "órai prezentáció"
+     }
+    ],
+    "hard": [
+     {
+      "id": "a4h1",
+      "type": "mc",
+      "q": "Melyik a helyes időrend?",
+      "options": [
+       "Crécy → Azincourt → Orléans felszabadítása",
+       "Azincourt → Crécy → Orléans felszabadítása",
+       "Orléans felszabadítása → Crécy → Azincourt",
+       "Crécy → Orléans felszabadítása → Azincourt"
+      ],
+      "answer": 0,
+      "explain": "1346 → 1415 → 1429.",
+      "ref": "órai prezentáció"
+     },
+     {
+      "id": "a4h2",
+      "type": "multi",
+      "q": "Melyek voltak a százéves háború okai? (Jelöld be az összes igazat!)",
+      "options": [
+       "vita a francia trónöröklésről",
+       "Flandria gazdasági jelentősége",
+       "az angol királyok franciaországi birtokai",
+       "a rózsák háborúja",
+       "a templomos rend felszámolása"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "explain": "A rózsák háborúja a százéves háború után tört ki.",
+      "ref": "tanári vázlat"
+     },
+     {
+      "id": "a4h3",
+      "type": "mc",
+      "q": "Milyen fegyvernemnek volt nagy szerepe a háború utolsó nagy csatájában (Castillon, 1453)?",
+      "options": [
+       "A francia tüzérségnek",
+       "Az angol hosszúíjászoknak",
+       "A francia hajóhadnak",
+       "A svájci zsoldosoknak"
+      ],
+      "answer": 0,
+      "explain": "Az ágyúk már a háború végén döntő szerephez jutottak.",
+      "ref": "órai prezentáció"
+     }
+    ]
+   },
+   "tag": "Jeanne d’Arc",
+   "icon": "shield"
+  }
+ ]
+}
